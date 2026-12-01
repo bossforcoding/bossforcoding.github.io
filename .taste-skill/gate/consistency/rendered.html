@@ -83,11 +83,11 @@
   .hero__tools { margin-top: var(--s-6); padding-top: var(--s-5); border-top: 1px solid var(--line); }
   .hero__tools .t-label { margin: 0 0 var(--s-4); color: var(--muted); }
   .hero--statement h1 { max-width: 24ch; }
-  .hero__tools ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-4) var(--gutter); }
-  .hero__tools li { display: flex; align-items: center; gap: var(--s-3); font-weight: 500; font-size: var(--t-body); }
+  .hero__tools ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--s-4) var(--gutter); }
+  .hero__tools li { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-2); font-weight: 500; font-size: var(--t-body); }
   .hero__tools img { height: 44px; width: auto; max-width: 84px; }
   @media (min-width: 640px) and (max-width: 1279px) { .hero__tools ul { grid-template-columns: repeat(8, minmax(0, 1fr)); } .hero__tools li { flex-direction: column; align-items: flex-start; gap: var(--s-2); font-size: var(--t-small); } .hero__tools img { max-width: 100%; } }
-  @media (min-width: 1024px) and (max-height: 860px) { .hero__tools ul { grid-template-columns: repeat(8, minmax(0, 1fr)); } .hero__tools li span { display: none; } .hero__tools { margin-top: var(--s-5); padding-top: var(--s-4); } .hero__tools img { height: 32px; } }
+  @media (min-width: 1024px) and (max-height: 860px) { .hero__tools .t-label { display: none; } .hero__tools ul { grid-template-columns: repeat(8, minmax(0, 1fr)); } .hero__tools li span { display: none; } .hero__tools { margin-top: var(--s-5); padding-top: var(--s-4); } .hero__tools img { height: 32px; } }
   #profiles .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
   #profiles .profiles-paper { margin-bottom: var(--s-7); }
   #profiles .profiles-paper > li { border: 0; padding-bottom: 0; }
@@ -217,13 +217,6 @@
     </div></div>
   </section>
 
-  <section class="section statement mo-wh" id="statement" data-moment="word-highlight" aria-label="Software" data-moment-mounted="1">
-    <div class="wrap">
-      <p class="t-label">Software</p>
-      <p class="mo-wh__text" aria-label="Python and Java back ends with FastAPI and Spring, React front ends, containers on Docker and Kubernetes: I build the whole system, from a research idea to working software."><span class="mo-w" aria-hidden="true"><span class="mo-i">Python</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">and</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">Java</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">back</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">ends</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">with</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">FastAPI</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">and</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">Spring,</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">React</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">front</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">ends,</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">containers</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">on</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">Docker</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">and</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">Kubernetes:</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">I</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">build</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">the</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">whole</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">system,</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">from</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">a</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">research</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">idea</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">to</span></span> <strong><span class="mo-w" aria-hidden="true"><span class="mo-i">working</span></span> <span class="mo-w" aria-hidden="true"><span class="mo-i">software</span></span></strong><span class="mo-w" aria-hidden="true"><span class="mo-i">.</span></span></p>
-    </div>
-  </section>
-
   <section class="section ground-inverse" id="experience" aria-labelledby="experience-h">
     <div class="wrap">
       <div class="section-head"><h2 id="experience-h">Work history in detail</h2></div>
@@ -327,6 +320,13 @@
           <img src="assets/img/photo-f127932941.jpg" width="1280" height="948" alt="The Saxion University of Applied Sciences building in Deventer, across the water" decoding="async" data-source="stand-in" data-subject="Saxion campus, Deventer">
         </figure>
       </div>
+    </div>
+  </section>
+
+  <section class="section statement mo-wh" id="statement" data-moment="word-highlight" aria-label="Software" data-moment-mounted="1">
+    <div class="wrap">
+      <p class="t-label">Software</p>
+      <p class="mo-wh__text" aria-label="Python and Java back ends with FastAPI and Spring, React front ends, containers on Docker and Kubernetes: I build the whole system, from a research idea to working software."><span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Python</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">and</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Java</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">back</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">ends</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">with</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">FastAPI</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">and</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Spring,</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">React</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">front</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">ends,</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">containers</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">on</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Docker</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">and</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Kubernetes:</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">I</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">build</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">the</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">whole</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">system,</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">from</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">a</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">research</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">idea</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">to</span></span> <strong><span class="mo-w is-on" aria-hidden="true"><span class="mo-i">working</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">software</span></span></strong><span class="mo-w is-on" aria-hidden="true"><span class="mo-i">.</span></span></p>
     </div>
   </section>
 

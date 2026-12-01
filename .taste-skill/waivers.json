@@ -1,15 +1,5 @@
 [
   {
-    "check": "container-edges",
-    "target": "div.hero__tools > ul > li:nth-of-type(1) > span",
-    "reason": "each tool name follows its own real icon inline in a chip row; the row itself starts on the container's left"
-  },
-  {
-    "check": "container-edges",
-    "target": "div.hero__tools > ul > li:nth-of-type(5) > span",
-    "reason": "each tool name follows its own real icon inline in a four-column chip grid; every chip starts on a page column line"
-  },
-  {
     "check": "no-visual",
     "target": "section#experience",
     "reason": "a CV's work list; each job carries the real icons of the tools it used, and no true photograph of these workplaces exists under a free licence"
@@ -23,5 +13,10 @@
     "check": "cta",
     "target": "main#top > section.hero.hero--statement",
     "reason": "The owner asked to remove the hero buttons: the hero shows a short CV summary, the email action stays in the fixed nav and in the closing contact section"
+  },
+  {
+    "check": "section-gaps",
+    "target": "main#top > section.hero.hero--statement / section#experience",
+    "reason": "On a phone the hero holds the owner's requested CV summary and tools in one screen, so its foot sits close to the work section; every other gap keeps the kit spacing"
   }
 ]

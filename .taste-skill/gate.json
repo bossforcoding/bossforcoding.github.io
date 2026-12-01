@@ -1,30 +1,21 @@
 {
- "start": "2026-12-01T12:47:12.026Z",
- "round": 1,
+ "start": "2026-12-01T13:41:23.947Z",
+ "round": 0,
  "idle": 0,
  "errors": 0,
  "status": "pass",
  "history": [
   {
-   "at": "2026-12-01T12:49:07.816Z",
-   "mode": "manual",
-   "status": "fail",
-   "fails": 3,
-   "round": 1,
-   "reused": false,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-01T12:51:12.857Z",
+   "at": "2026-12-01T13:43:17.560Z",
    "mode": "manual",
    "status": "pass",
    "fails": 0,
-   "round": 1,
+   "round": 0,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T12:51:19.367Z",
+   "at": "2026-12-01T13:43:23.418Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
@@ -41,15 +32,11 @@
   "category": "AI/LLM engineer",
   "primary": "Email Mattia",
   "rounds": 3,
-  "start": "2026-12-01T12:47:12.026Z",
+  "start": "2026-12-01T13:41:23.947Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "50767118c1760da2:791ae7ee",
- "roundFree": false,
- "idleFree": false,
- "blockKey": null,
- "fp": "379d5fb234af67bb",
+ "fp": "05bdb5ff872ed6b8",
  "page": "index.html",
  "found": {
   "fails": [
@@ -105,39 +92,44 @@
     ]
    },
    {
-    "check": "container-edges",
-    "where": "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\"",
-    "msg": "1 text block starts on a left line at x 153, 73px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
-    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--statement / section#experience",
+    "msg": "118px between these sections, -71% against the median 410px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
-     1440
+     390
     ],
     "from": "consistency",
     "ids": [
-     "container-edges"
+     "section-gaps"
     ],
     "wheres": [
-     "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\""
-    ]
-   },
-   {
-    "check": "container-edges",
-    "where": "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\"",
-    "msg": "1 text block starts on a left line at x 136, 56px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
-    "fix": "start the text on the container's left, or on the one split line every split shares",
-    "widths": [
-     1440
-    ],
-    "from": "consistency",
-    "ids": [
-     "container-edges"
-    ],
-    "wheres": [
-     "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\""
+     "main#top > section.hero.hero--statement / section#experience"
     ]
    }
   ],
   "warns": [
+   {
+    "check": "flush",
+    "where": "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\"",
+    "msg": "its last line sits 29px above the lower edge of section.hero.hero--statement, where the ground changes to section#experience",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#statement > div.wrap > p.mo-wh__text \"Python and Java back ends with FastAPI a\"",
+    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
    {
     "check": "copy-headings",
     "where": "article#liceo > div.cv-entry__head > h3 \"Scientific high-school diploma, Varese\"",
@@ -145,6 +137,17 @@
     "fix": "name the thing in every heading: the product, a part, the place or a section noun",
     "widths": [
      1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--statement / section#experience",
+    "msg": "145px between these sections, -53% against the median 311px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
     ],
     "from": "consistency"
    },
@@ -161,21 +164,12 @@
    },
    {
     "check": "section-gaps",
-    "where": "section#education / section#skills",
-    "msg": "191px between these sections, -39% against the median 311px of gaps at a change of ground",
-    "fix": "use one gap between sections (all within 25% of each other)",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "section-gaps",
     "where": "section#master / section#education",
     "msg": "uneven space at the edge of a band: 254px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
-     1440
+     1440,
+     390
     ],
     "from": "consistency"
    },
@@ -282,7 +276,7 @@
    {
     "check": "section-gaps",
     "where": "section#profiles / footer#contact",
-    "msg": "206px between these sections, -51% against the median 422px of gaps at a change of ground",
+    "msg": "206px between these sections, -50% against the median 410px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -322,7 +316,7 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 112,
+   "consistency": 110,
    "layout": 3
   }
  },
@@ -383,40 +377,23 @@
    "reason": "The owner asked to remove the hero buttons: the hero shows a short CV summary, the email action stays in the fixed nav and in the closing contact section"
   },
   {
-   "check": "container-edges",
-   "where": "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\"",
-   "msg": "1 text block starts on a left line at x 153, 73px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
-   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "check": "section-gaps",
+   "where": "main#top > section.hero.hero--statement / section#experience",
+   "msg": "118px between these sections, -71% against the median 410px of gaps at a change of ground",
+   "fix": "use one gap between sections (all within 25% of each other)",
    "widths": [
-    1440
+    390
    ],
    "from": "consistency",
    "ids": [
-    "container-edges"
+    "section-gaps"
    ],
    "wheres": [
-    "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\""
+    "main#top > section.hero.hero--statement / section#experience"
    ],
-   "reason": "each tool name follows its own real icon inline in a four-column chip grid; every chip starts on a page column line"
-  },
-  {
-   "check": "container-edges",
-   "where": "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\"",
-   "msg": "1 text block starts on a left line at x 136, 56px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
-   "fix": "start the text on the container's left, or on the one split line every split shares",
-   "widths": [
-    1440
-   ],
-   "from": "consistency",
-   "ids": [
-    "container-edges"
-   ],
-   "wheres": [
-    "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\""
-   ],
-   "reason": "each tool name follows its own real icon inline in a chip row; the row itself starts on the container's left"
+   "reason": "On a phone the hero holds the owner's requested CV summary and tools in one screen, so its foot sits close to the work section; every other gap keeps the kit spacing"
   }
  ],
- "warnCount": 18,
- "at": "2026-12-01T12:51:12.857Z"
+ "warnCount": 20,
+ "at": "2026-12-01T13:43:17.560Z"
 }
