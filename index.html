@@ -92,8 +92,6 @@
   .cv-group { font-size: var(--t-small); font-weight: 500; color: var(--muted); margin: var(--s-8) 0 0; }
   .cv-thesis-head { font-size: var(--t-card); font-weight: 500; margin-top: var(--s-6) !important; }
   .cv-thesis-text > .cv-thesis-head:first-child { margin-top: 0 !important; }
-  #master > .wrap > h2 { margin-bottom: var(--s-6); }
-  @media (max-width: 1023px) { .cv-theses > .cv-thesis-text { grid-column: 1 / -1; } .cv-theses > .cv-thesis-text + .cv-thesis-text { margin-top: var(--s-7); } }
   .hero__tools .t-label { margin: 0 0 var(--s-4); color: var(--muted); }
   .hero--statement h1 { max-width: 24ch; }
   .hero__tools ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--s-4) var(--gutter); }
@@ -118,9 +116,9 @@
   .cv-stack-row { margin: var(--s-4) 0 0; }
   .cv-stack { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); }
   .cv-stack img { height: 28px; width: auto; max-width: 64px; }
-  .ground-inverse .cv-stack img { box-sizing: content-box; height: 24px; max-width: 56px; padding: 6px; background: #f3f6f8; border-radius: var(--r-sm, 8px); }
   .cv-list { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--s-2); }
   .cv-thesis { font-weight: 500; }
+  .cv-entry__head .cv-thesis { margin: var(--s-3) 0 0; max-width: 40ch; }
   .cv-thesis-meta { font-weight: 500; }
   .cv-entry__body > * + * { margin-top: var(--s-3); }
   .cv-thesis-text > * + * { margin-top: var(--s-3); }
@@ -133,6 +131,7 @@
   @media (min-width: 640px) { #skills .rows__name { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem; align-items: center; gap: var(--s-4); } #skills .rows__name .cv-stack { margin: 0; justify-content: flex-start; } }
   @media (max-width: 1279px) { .cv-entry { padding-block: var(--s-5); } .hero__tools img { height: 36px; } }
   #experience { --h: 2; }
+  @media (min-width: 1024px) { #master { --h: 2; } }
   @media (max-width: 639px) { #experience, #master, #skills { --hm: 2; } }
   @media (max-width: 1023px) {
     .cv-entry__head { grid-column: 1 / -1; margin-bottom: var(--s-4); }
@@ -155,7 +154,7 @@
     #experience .cv-stack-row, #msc-degree .cv-entry__body, #bsc-degree .cv-entry__body { display: none; }
     #experience .cv-group { margin-top: var(--s-6); }
     #skills .rows > li { padding-block: var(--s-4); }
-      #experience .cv-entry__body, #master .cv-thesis-text p, #master .cv-list { font-size: var(--t-small); }
+      #experience .cv-entry__body, #master .cv-entry__body { font-size: var(--t-small); }
     #experience .cv-entry { padding-block: var(--s-4); }
     #experience .cv-entry__head { margin-bottom: var(--s-2); }
     .cv-thesis-text > * + * { margin-top: var(--s-3); }
@@ -173,7 +172,7 @@
 <body>
 <!-- type: service (a person's CV: a researcher people hire or work with)
      deal: hero statement (photo and film dealt first, re-dealt: the one photograph is a 400px portrait),
-     nav nav-split (no panel: no photographs), close close-type, footer footer-dark, rhythm dark-band (#experience),
+     nav nav-split (no panel: no photographs), close close-type, footer footer-dark, rhythm space (one light ground, by request),
      buttons block, mark arc, palette swap-pastels, type schibsted, grounds none (kind other)
      moments: none (the owner asked for the Software line in the hero) -->
 
@@ -234,7 +233,7 @@
     </div></div>
   </section>
 
-  <section class="section ground-inverse" id="experience" aria-labelledby="experience-h">
+  <section class="section" id="experience" aria-labelledby="experience-h">
     <div class="wrap">
       <div class="section-head"><h2 id="experience-h">Work and education history</h2></div>
         <article class="cv-entry" id="isteps">
@@ -244,12 +243,12 @@
             <p class="cv-stack-row"><span class="cv-stack"><img class="ic" src="assets/icons/python.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/java.svg" alt="" loading="lazy" width="30" height="40"><img class="ic" src="assets/icons/spring.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/fastapi.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/react.svg" alt="" loading="lazy" width="40" height="36"><img class="ic" src="assets/icons/docker.svg" alt="" loading="lazy" width="40" height="29"><img class="ic" src="assets/icons/kubernetes.svg" alt="" loading="lazy" width="40" height="39"><img class="ic" src="assets/icons/ollama.svg" alt="" loading="lazy" width="30" height="40"></span></p>
           </div>
           <div class="cv-entry__body">
-            <ul class="cv-list">
+          <ul class="cv-list">
               <li>Design and build of LLM agent pipelines that extract data automatically from environmental product declarations (EPDs).</li>
               <li>RAG systems for decision support in LCA analysis.</li>
               <li>Back ends in Python and Java, with REST APIs in FastAPI and Spring, and front ends in React.</li>
               <li>Containerised applications on Docker, orchestrated on Kubernetes clusters; LLMs run locally with Ollama and vLLM.</li>
-            </ul>
+          </ul>
           </div>
         </article>
         <article class="cv-entry" id="hanzenet">
@@ -304,32 +303,39 @@
 
   <section class="section" id="master" aria-labelledby="master-h">
     <div class="wrap">
-      <h2 id="master-h">Master’s and Bachelor’s thesis history</h2>
-      <div class="grid grid--top cv-theses">
-        <article class="span-7 cv-thesis-text" id="msc">
-          <h3 class="cv-thesis-head">Master’s thesis, Data Science, 2026</h3>
-        <p class="cv-thesis">Thesis: “An Advisory Framework for Environmental Product Declarations”</p>
-        <p>EPDs are standardised by ISO 14025 and EN 15804, but most are still published as PDFs, each with its own template and tables. That keeps their verified data out of LCA and BIM work. The framework turns existing EPDs into structured inputs for modelling composite products.</p>
-        <ul class="cv-list">
-          <li>An extraction workflow of specialised AI agents, each held to a narrow output schema, turns EPD PDFs into structured, machine-readable data.</li>
-          <li>A RAG advisory system built on Product Category Rules and related standards finds and explains the rules behind each modelling decision.</li>
-          <li>Both run on self-hosted models inside an existing LCA platform, so unpublished declaration data stays in the organisation.</li>
-          <li>Tested on 30 real EPDs from four programme operators: vLLM with AWQ ran about twice as fast as Ollama, and 252 retrieval pipelines were compared with an LLM-as-judge protocol.</li>
-          <li>Domain knowledge comes from schemas, agent decomposition and PCR-aware retrieval, not fine-tuning, so a general open-weight model reads EPDs without task training.</li>
-        </ul>
-        </article>
-        <article class="span-5 start-8 cv-thesis-text">
-          <h3 class="cv-thesis-head" id="bsc">Bachelor’s thesis, Computer Engineering, 2023</h3>
-
-          <p class="cv-thesis">Thesis: “Optimization algorithm to determine the best sustainable product”</p>
+      <div class="section-head"><h2 id="master-h">Master’s and Bachelor’s thesis history</h2></div>
+      <article class="cv-entry" id="msc">
+        <div class="cv-entry__head">
+          <h3>Master’s thesis, Data Science</h3>
+          <p class="cv-entry__meta">SUPSI, Lugano<br>2026</p>
+          <p class="cv-thesis">“An Advisory Framework for Environmental Product Declarations”</p>
+        </div>
+        <div class="cv-entry__body">
+          <p>EPDs are standardised by ISO 14025 and EN 15804, but most are still published as PDFs, each with its own template and tables. That keeps their verified data out of LCA and BIM work. The framework turns existing EPDs into structured inputs for modelling composite products.</p>
+          <ul class="cv-list">
+              <li>An extraction workflow of specialised AI agents, each held to a narrow output schema, turns EPD PDFs into structured, machine-readable data.</li>
+              <li>A RAG advisory system built on Product Category Rules and related standards finds and explains the rules behind each modelling decision.</li>
+              <li>Both run on self-hosted models inside an existing LCA platform, so unpublished declaration data stays in the organisation.</li>
+              <li>Tested on 30 real EPDs from four programme operators: vLLM with AWQ ran about twice as fast as Ollama, and 252 retrieval pipelines were compared with an LLM-as-judge protocol.</li>
+              <li>Domain knowledge comes from schemas, agent decomposition and PCR-aware retrieval, not fine-tuning, so a general open-weight model reads EPDs without task training.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="cv-entry" id="bsc">
+        <div class="cv-entry__head">
+          <h3>Bachelor’s thesis, Computer Engineering</h3>
+          <p class="cv-entry__meta">SUPSI, Lugano<br>2023</p>
+          <p class="cv-thesis">“Optimization algorithm to determine the best sustainable product”</p>
+        </div>
+        <div class="cv-entry__body">
           <p>An algorithm that finds how a company can change its processes and products to be more sustainable: the product customisation scenario that best balances environmental impact, profit and the company’s own priorities.</p>
           <ul class="cv-list">
-            <li>A service of GRETA (GREen Targets), a micro-services platform on Kubernetes that computes a product’s impacts across its life cycle and supply chain.</li>
-            <li>A review of optimisation algorithms in the literature, then a comparison to pick the best one for the problem.</li>
-            <li>Deployed with a GitOps approach for continuous deployment in the cluster.</li>
+              <li>A service of GRETA (GREen Targets), a micro-services platform on Kubernetes that computes a product’s impacts across its life cycle and supply chain.</li>
+              <li>A review of optimisation algorithms in the literature, then a comparison to pick the best one for the problem.</li>
+              <li>Deployed with a GitOps approach for continuous deployment in the cluster.</li>
           </ul>
-        </article>
-      </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -349,7 +355,7 @@
       </ul>
     </div>
   </section>
-  <section class="section ground-surface" id="profiles" aria-labelledby="profiles-h">
+  <section class="section" id="profiles" aria-labelledby="profiles-h">
     <div class="wrap">
       <div class="section-head"><h2 id="profiles-h">Papers, profiles and contact</h2></div>
       <ul class="rows profiles-paper">
@@ -367,7 +373,7 @@
   </section>
 </main>
 
-<footer class="footer footer--dark ground-inverse" id="contact" aria-label="Contact and links">
+<footer class="footer" id="contact" aria-label="Contact and links">
   <div class="wrap">
     <div class="closing__links">
       <div class="grid">
