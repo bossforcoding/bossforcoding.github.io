@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mattia Bosetti: AI programmer for sustainability, LCA and EPD data at SUPSI</title>
+<meta name="description" content="CV of Mattia Bosetti: LLM agents and RAG systems for environmental product declarations and LCA at the ISTePS institute, SUPSI. Work, education, tools and profiles.">
+<meta name="author" content="Mattia Bosetti">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Mattia Bosetti: AI programmer for sustainability">
+<meta property="og:description" content="LLM agents and RAG for EPDs and LCA at ISTePS, SUPSI. CV and profiles.">
+<meta property="og:url" content="https://bossforcoding.github.io/">
+<meta property="og:image" content="https://bossforcoding.github.io/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="foto.jpg">
+<meta name="theme-color" content="#c3d7e5">
+<link rel="canonical" href="https://bossforcoding.github.io/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mattia Bosetti",
+  "jobTitle": "Programmer, AI for Sustainability",
+  "worksFor": { "@type": "Organization", "name": "ISTePS, SUPSI" },
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "SUPSI" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "SUPSI" },
+  "knowsAbout": ["Large language models", "AI agents", "Retrieval-augmented generation", "Environmental Product Declarations", "Life Cycle Assessment", "Machine learning", "Python", "Java", "FastAPI", "Spring", "React", "Docker", "Kubernetes"],
+  "image": "https://bossforcoding.github.io/foto.jpg",
+  "url": "https://bossforcoding.github.io/",
+  "sameAs": [
+    "https://orcid.org/0009-0006-8725-4557",
+    "https://scholar.google.com/citations?user=ZazukiIAAAAJ",
+    "https://www.researchgate.net/profile/Mattia-Bosetti",
+    "https://www.linkedin.com/in/mattia-bosetti-a93572223/",
+    "https://github.com/bossforcoding"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #c3d7e5; --p-surface: #d0e0eb; --p-ink: #141414; --p-muted: #4a5068;
+  --p-accent: #0f5257; --p-accent-ink: #ffffff; --p-action: #0f5257; --p-action-ink: #ffffff;
+  --p-inv-bg: #141414; --p-inv-surface: #1e1f20; --p-inv-ink: #c3d7e5; --p-inv-muted: #808b94;
+  --p-inv-accent: #c3d7e5; --p-inv-accent-ink: #141414; --p-inv-action: #c3d7e5; --p-inv-action-ink: #141414;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+</style>
+<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<!-- page CSS: inside visuals and lists only -->
+<style>
+  #research .frame--split { --ratio: 0px; min-height: 520px; display: grid; place-items: center; padding: var(--s-6); }
+  #research .dg { width: 100%; }
+  :is(#work, #education) .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
+  :is(#work, #education) .rows > li { padding-block: var(--s-5); }
+  :is(#work, #education) .rows > li:first-child { padding-top: 0; }
+  #work .rows__name a { color: inherit; }
+  #work .cv-photo { margin: 0; display: flex; justify-content: flex-end; align-items: flex-start; }
+  #work .cv-photo img { width: 100%; max-width: 410px; height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: var(--r-lg); }
+  #education .cv-sub { font-size: var(--t-card); font-weight: 500; margin: 0 0 var(--s-4); }
+  #links .ic-grid + .t-label { margin-top: var(--s-7); }
+  #links .t-label { margin-bottom: var(--s-4); color: var(--muted); }
+  @media (min-width: 1024px) and (max-width: 1279px) { #links .ic-cell__meta { display: none; } }
+  @media (max-width: 639px) {
+    #links .ic-cell__meta { display: none; }
+    #links .ic-grid + .t-label { margin-top: var(--s-5); }
+    #links .ic-cell { grid-template-columns: auto 1fr; align-items: center; padding: var(--s-4); }
+    #work .cv-photo { display: none; }
+    :is(#work, #education) .rows > li { padding-block: var(--s-3); }
+    :is(#work, #education) .span-7 .rows > li { grid-template-columns: minmax(0, 1fr); }
+    :is(#work, #education) .span-7 .rows__value { grid-column: 1; grid-row: auto; order: -1; text-align: left; max-width: none; font-size: var(--t-small); color: var(--muted); }
+    #education .span-5 { margin-top: var(--s-5); }
+    #education .cv-place, #education .cv-sub { display: none; }
+    #education .rows > li { padding-block: var(--s-2); }
+    .closing__links .footer__col--page, .closing__links .grid > .span-4 { display: none; }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #research .frame--split { min-height: 340px; }
+    :is(#work, #education) .rows > li { padding-block: var(--s-7); }
+    :is(#work, #education) .rows > li:first-child { padding-top: 0; }
+    :is(#work, #education) .grid > .span-7 { grid-column: 1 / span 7; }
+    :is(#work, #education) .grid > .span-5 { grid-column: 8 / -1; }
+  }
+</style>
+</head>
+<body>
+<!-- type: service (a person's CV: a researcher people hire or work with)
+     deal: hero statement (photo and film dealt first, re-dealt: the one photograph is a 400px portrait),
+     nav nav-split (no panel: no photographs), close close-type, footer footer-dark, rhythm dark-band (#work),
+     buttons block, mark arc, palette swap-pastels, type schibsted, grounds none (kind other)
+     moments: word-highlight in #statement (picture-develops dealt first, re-dealt: no photograph large enough) -->
+
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
+      <div class="nav__item"><a class="nav__link" href="#work">Work</a></div>
+      <div class="nav__item"><a class="nav__link" href="#education">Education</a></div>
+      <div class="nav__item"><a class="nav__link" href="#links">Profiles</a></div>
+    </nav>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--statement" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div>
+        <h1 id="hero-h">AI programmer for LCA and EPD data at SUPSI</h1>
+        <p class="hero__lead">Computer engineer with a Master’s in Data Science. At the ISTePS institute I build LLM agents and RAG systems that turn environmental product declarations into data for LCA.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#work">See work history</a></div>
+      </div>
+      <dl class="hero__facts">
+        <div><dt>Now</dt><dd>ISTePS, SUPSI, since 2023</dd></div>
+        <div><dt>Master’s</dt><dd>Data Science, 2026</dd></div>
+        <div><dt>Bachelor’s</dt><dd>Computer Engineering, 2023</dd></div>
+        <div><dt>Languages</dt><dd>Italian, English B2</dd></div>
+      </dl>
+    </div></div>
+  </section>
+
+  <section class="section" id="research" style="--hm: 2" aria-labelledby="research-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6 stack-5">
+          <h2 id="research-h">Research on LLM agents for EPDs</h2>
+          <p class="t-lead">Environmental product declarations hold a product’s impact data in long PDF files. My agent pipelines read them and extract the figures, and RAG systems answer LCA questions from them.</p>
+          <ul class="rows">
+            <li><span class="rows__name">Agent pipelines that extract data from EPDs</span></li>
+            <li><span class="rows__name">RAG decision support for LCA analysis</span></li>
+            <li><span class="rows__name">Local LLMs served with Ollama and vLLM</span></li>
+            <li><span class="rows__name">RAG evaluation with RAGAS and DeepEval</span></li>
+          </ul>
+          <p><a class="link" href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ">See papers on Google Scholar</a></p>
+        </div>
+        <div class="frame frame--split span-5 start-8">
+          <div class="dg" data-dg-still data-diagram='{"layout":"fanin","alt":"EPD files, a local LLM and a vector index feed an agent pipeline whose data drives an LCA advisor.","ground":"none","motion":{"pulse":"none"},"sources":[{"label":"EPD files","icon":"pdf","sub":"PDF"},{"label":"Ollama","icon":"ollama","sub":"Local LLM"},{"label":"Vector index","icon":"ui:database","sub":"RAG"}],"target":{"label":"Agent pipeline","icon":"ui:bot"},"then":{"label":"LCA advisor","icon":"ui:leaf","meta":"answers"}}'></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="statement" data-moment="word-highlight" aria-label="Software">
+    <div class="wrap">
+      <p class="t-label">Software</p>
+      <p class="mo-wh__text">Python and Java back ends with FastAPI and Spring, React front ends, containers on Docker and Kubernetes: I build the whole system, from a research idea to <strong>working software</strong>.</p>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-7 cv-text">
+          <div class="section-head"><h2 id="work-h">Work history, 2021 to now</h2></div>
+          <ul class="rows">
+            <li><span class="rows__name">Programmer, AI for Sustainability<small>ISTePS institute, SUPSI. LLM agents for EPDs, RAG for LCA.</small></span><span class="rows__value">2023 to now</span></li>
+            <li><span class="rows__name"><a href="https://doi.org/10.1007/978-3-032-39395-1_23">Do Multi-agent Systems Make Better Software?</a><small>Co-author. Lecture Notes in Computer Science, Springer.</small></span><span class="rows__value">2026</span></li>
+            <li><span class="rows__name">Data scientist, project for Hanzenet<small>Deventer, NL. Recognising appliances from energy use.</small></span><span class="rows__value">2022–2023</span></li>
+            <li><span class="rows__name">Software engineer, practice year<small>eXgineering SA, Manno. Cassandra, Solr, Django, Docker.</small></span><span class="rows__value">2021–2022</span></li>
+          </ul>
+        </div>
+        <figure class="cv-photo span-5 start-8">
+          <img src="foto.jpg" alt="Portrait of Mattia Bosetti" width="400" height="400" loading="lazy" data-source="client" data-subject="portrait of Mattia Bosetti">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="education" aria-labelledby="education-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="education-h">Education, 2020 to 2026</h2></div>
+      <div class="grid grid--top">
+        <div class="span-7">
+          <ul class="rows">
+          <li><span class="rows__name">MSc in Engineering, Data Science<small class="cv-place">SUPSI, Lugano</small><small>Thesis: “An Advisory Framework for Environmental Product Declarations”</small></span><span class="rows__value">2023–2026</span></li>
+          <li><span class="rows__name">BSc in Computer Engineering<small class="cv-place">SUPSI, Lugano</small><small>Thesis: “Optimization algorithm to determine the best sustainable product”</small></span><span class="rows__value">2020–2023</span></li>
+          <li><span class="rows__name">Exchange semester, Big Data Technologies<small>Saxion University of Applied Sciences, Deventer, NL.</small></span></li>
+          <li><span class="rows__name">Scientific high-school diploma<small>Liceo G. Ferraris, Varese.</small></span><span class="rows__value">76/100</span></li>
+        </ul>
+        </div>
+        <div class="span-5 start-8">
+          <h3 class="cv-sub">Languages</h3>
+          <ul class="rows">
+              <li><span class="rows__name">Italian</span><span class="rows__value">Native</span></li>
+              <li><span class="rows__name">English</span><span class="rows__value">B2</span></li>
+            </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="links" aria-labelledby="links-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="links-h">Tools and public profiles</h2></div>
+      <p class="t-label">Tools I build with</p>
+      <div class="ic-grid ic-grid--mosaic ic-grid--cols-4">
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/python.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">Python</div><div class="ic-cell__meta">Agents, RAG, scikit-learn</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-tall" src="assets/icons/java.svg" alt="" loading="lazy" width="30" height="40"></span><div><div class="ic-cell__name">Java and Spring</div><div class="ic-cell__meta">REST back ends</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/fastapi.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">FastAPI</div><div class="ic-cell__meta">REST APIs</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/react.svg" alt="" loading="lazy" width="40" height="36"></span><div><div class="ic-cell__name">React</div><div class="ic-cell__meta">Front ends</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-land" src="assets/icons/docker.svg" alt="" loading="lazy" width="40" height="29"></span><div><div class="ic-cell__name">Docker and Kubernetes</div><div class="ic-cell__meta">Containers and clusters</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-tall ic-ink" src="assets/icons/ollama.svg" alt="" loading="lazy" width="30" height="40"></span><div><div class="ic-cell__name">Ollama and vLLM</div><div class="ic-cell__meta">Local LLMs</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40 ic-tile--wide"><img class="ic ic-40 ic-wide" src="assets/icons/neo4j.svg" alt="" loading="lazy" width="40" height="13"></span><div><div class="ic-cell__name">Neo4j</div><div class="ic-cell__meta">Graph database</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/gitlab.svg" alt="" loading="lazy" width="40" height="39"></span><div><div class="ic-cell__name">GitLab and GitHub</div><div class="ic-cell__meta">Team work with Git</div></div></div>
+      </div>
+      <p class="t-label">Profiles</p>
+      <div class="ic-grid ic-grid--mosaic ic-grid--cols-4">
+        <a class="ic-cell" href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/googlescholar.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">Google Scholar</div><div class="ic-cell__meta">Papers and citations</div></div></a>
+        <a class="ic-cell" href="https://orcid.org/0009-0006-8725-4557"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/orcid.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">ORCID</div><div class="ic-cell__meta">0009-0006-8725-4557</div></div></a>
+        <a class="ic-cell" href="https://www.linkedin.com/in/mattia-bosetti-a93572223/"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/linkedin.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">LinkedIn</div><div class="ic-cell__meta">Work history</div></div></a>
+        <a class="ic-cell" href="https://github.com/bossforcoding"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-ink" src="assets/icons/github.svg" alt="" loading="lazy" width="40" height="39"></span><div><div class="ic-cell__name">GitHub</div><div class="ic-cell__meta">Code</div></div></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Write about research or a project</h2>
+        <p>LLM agents, RAG or AI for sustainability.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
+          <p class="footer__lede">Programmer and researcher at ISTePS, SUPSI, Lugano.</p>
+        </div>
+        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#research">Research</a></li><li><a href="#work">Work</a></li><li><a href="#education">Education</a></li><li><a href="#links">Tools</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Papers</h3><ul><li><a href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ">Google Scholar</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">ResearchGate</a></li><li><a href="https://orcid.org/0009-0006-8725-4557">ORCID</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="https://www.linkedin.com/in/mattia-bosetti-a93572223/">LinkedIn</a></li><li><a href="https://github.com/bossforcoding">GitHub</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:mattia.bosetti.15@gmail.com">Email</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">Message on ResearchGate</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Mattia Bosetti. Product names and logos are trademarks of their owners.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/diagrams/mount.js"></script>
+</body>
+</html>

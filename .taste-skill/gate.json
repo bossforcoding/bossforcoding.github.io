@@ -1,0 +1,318 @@
+{
+ "start": "2026-11-30T17:04:45.924Z",
+ "round": 0,
+ "idle": 0,
+ "errors": 0,
+ "status": "pass",
+ "history": [
+  {
+   "at": "2026-11-30T17:29:44.889Z",
+   "mode": "manual",
+   "status": "pass",
+   "fails": 0,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-30T17:30:58.604Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "service",
+  "category": "AI programmer",
+  "primary": "Email Mattia",
+  "rounds": 3,
+  "start": "2026-11-30T17:04:45.924Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "fp": "454e337efaab867a",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "no-visual",
+    "where": "section#education \"Education, 2020 to 2026\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#education \"Education, 2020 to 2026\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#links \"Tools and public profiles\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#links \"Tools and public profiles\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\"",
+    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on div.dg-node.dg-node--core",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#work \"Work history, 2021 to now\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#work \"Work history, 2021 to now\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--statement / section#research",
+    "msg": "491px between these sections, +85% against the median 266px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "main#top > section.hero.hero--statement / section#research"
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#statement > div.wrap > p.mo-wh__text \"Python and Java back ends with FastAPI a\"",
+    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headline",
+    "where": "h1#hero-h \"AI programmer for LCA and EPD data at SU\"",
+    "msg": "the h1 has 9 words (2 to 8 read at a glance)",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#links-h \"Tools and public profiles\"",
+    "msg": "\"Tools and public profiles\" names no product, part, place or section (the one brand line a page may have)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--statement / section#research",
+    "msg": "183px between these sections, -45% against the median 333px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#work / section#education",
+    "msg": "449px between these sections, +35% against the median 333px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo \"Mattia Bosetti\"",
+    "msg": "\"Mattia Bosetti\" opens a section headed \"AI programmer for LCA and EPD data at SUPSI\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav.nav--split",
+    "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"email mattia\"",
+    "msg": "\"email mattia\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#work \"Work history, 2021 to now Programmer, AI\"",
+    "msg": "the content fills 50.1% of the section's height (451 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 95,
+   "layout": 3
+  }
+ },
+ "open": [],
+ "waived": [
+  {
+   "check": "no-visual",
+   "where": "section#education \"Education, 2020 to 2026\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#education \"Education, 2020 to 2026\""
+   ],
+   "reason": "a CV's education list is a specs-style table; no real photograph of the SUPSI DTI campus exists under a free licence and a stand-in would misrepresent the school"
+  },
+  {
+   "check": "no-visual",
+   "where": "section#links \"Tools and public profiles\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#links \"Tools and public profiles\""
+   ],
+   "reason": "the section's picture is the real full-colour tool and profile icons (sections.md section 1 lists real icons as a section's visual)"
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\"",
+   "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on div.dg-node.dg-node--core",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\""
+   ],
+   "reason": "the kit's diagram.js lights its core node when on screen; the diagram is held still (pulse none, data-dg-still) and no page script adds motion"
+  },
+  {
+   "check": "no-visual",
+   "where": "section#work \"Work history, 2021 to now\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#work \"Work history, 2021 to now\""
+   ],
+   "reason": "on the phone the portrait is hidden so the work list fits one screen; on desktop the portrait is this section's picture"
+  },
+  {
+   "check": "section-gaps",
+   "where": "main#top > section.hero.hero--statement / section#research",
+   "msg": "491px between these sections, +85% against the median 266px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "main#top > section.hero.hero--statement / section#research"
+   ],
+   "reason": "the statement hero is exactly one phone screen by design and its facts are hidden under 640px by layout.css, which leaves its foot empty"
+  }
+ ],
+ "warnCount": 9,
+ "at": "2026-11-30T17:29:44.890Z"
+}

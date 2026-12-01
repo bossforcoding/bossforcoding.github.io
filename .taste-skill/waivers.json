@@ -1,0 +1,7 @@
+[
+  { "check": "no-visual", "target": "section#links", "reason": "the section's picture is the real full-colour tool and profile icons (sections.md section 1 lists real icons as a section's visual)" },
+  { "check": "no-visual", "target": "section#education", "reason": "a CV's education list is a specs-style table; no real photograph of the SUPSI DTI campus exists under a free licence and a stand-in would misrepresent the school" },
+  { "check": "no-visual", "target": "section#work", "reason": "on the phone the portrait is hidden so the work list fits one screen; on desktop the portrait is this section's picture" },
+  { "check": "scroll-reveal", "target": "div.dg", "reason": "the kit's diagram.js lights its core node when on screen; the diagram is held still (pulse none, data-dg-still) and no page script adds motion" },
+  { "check": "section-gaps", "target": "section.hero.hero--statement", "reason": "the statement hero is exactly one phone screen by design and its facts are hidden under 640px by layout.css, which leaves its foot empty" }
+]

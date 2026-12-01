@@ -1,0 +1,25 @@
+{
+ "palettes": [
+  "swap-pastels"
+ ],
+ "types": [
+  "schibsted"
+ ],
+ "dealt": [
+  "schibsted",
+  "zilla",
+  "literata"
+ ],
+ "moments": [
+  {
+   "id": "picture-develops",
+   "at": "2026-11-30T16:06:56.038Z",
+   "seed": "73ee2b12"
+  },
+  {
+   "id": "word-highlight",
+   "at": "2026-11-30T16:06:59.826Z",
+   "seed": "8dbe8130"
+  }
+ ]
+}

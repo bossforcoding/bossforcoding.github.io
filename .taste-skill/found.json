@@ -1,0 +1,47 @@
+{
+ "note": "Live search results (photos.mjs search): candidates, each looked at full size before use and listed in the build report as a stand-in.",
+ "photos": [
+  {
+   "id": "f73581860",
+   "source": "commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/SUPSI_Dipartimento_ambiente_costruzioni_design_campus_Trevano_-_Blocco_B.jpg",
+   "width": 7496,
+   "height": 3880,
+   "ratio": 1.93,
+   "orientation": "landscape",
+   "by": "Giampaolo Ingarsia",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SUPSI_Dipartimento_ambiente_costruzioni_design_campus_Trevano_-_Blocco_B.jpg",
+   "alt": "SUPSI Dipartimento ambiente costruzioni design campus Trevano - Blocco B",
+   "subject": "stand-in",
+   "tone": "mid",
+   "calm": "none",
+   "standIn": true,
+   "query": "SUPSI campus",
+   "series": "supsi dipartimento ambiente",
+   "at": "2026-11-30T17:25:06.793Z"
+  },
+  {
+   "id": "f135743254",
+   "source": "commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Environmental_kits_and_data_01.jpg",
+   "width": 5616,
+   "height": 3744,
+   "ratio": 1.5,
+   "orientation": "landscape",
+   "by": "Project TAC Tecnologia Ambiente Competenze / Claudia Cossu",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Environmental_kits_and_data_01.jpg",
+   "alt": "Environmental kits and data 01",
+   "subject": "stand-in",
+   "tone": "mid",
+   "calm": "none",
+   "standIn": true,
+   "query": "SUPSI campus",
+   "series": "environmental kits and",
+   "at": "2026-11-30T17:25:06.793Z"
+  }
+ ]
+}

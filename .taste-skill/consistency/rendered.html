@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion="" class="m-enter mo-js m-enter-done mo-safe" data-tone="light" data-moments-ready="1" data-ready="1"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mattia Bosetti: AI programmer for sustainability, LCA and EPD data at SUPSI</title>
+<meta name="description" content="CV of Mattia Bosetti: LLM agents and RAG systems for environmental product declarations and LCA at the ISTePS institute, SUPSI. Work, education, tools and profiles.">
+<meta name="author" content="Mattia Bosetti">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Mattia Bosetti: AI programmer for sustainability">
+<meta property="og:description" content="LLM agents and RAG for EPDs and LCA at ISTePS, SUPSI. CV and profiles.">
+<meta property="og:url" content="https://bossforcoding.github.io/">
+<meta property="og:image" content="https://bossforcoding.github.io/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="foto.jpg">
+<meta name="theme-color" content="#c3d7e5">
+<link rel="canonical" href="https://bossforcoding.github.io/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mattia Bosetti",
+  "jobTitle": "Programmer, AI for Sustainability",
+  "worksFor": { "@type": "Organization", "name": "ISTePS, SUPSI" },
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "SUPSI" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "SUPSI" },
+  "knowsAbout": ["Large language models", "AI agents", "Retrieval-augmented generation", "Environmental Product Declarations", "Life Cycle Assessment", "Machine learning", "Python", "Java", "FastAPI", "Spring", "React", "Docker", "Kubernetes"],
+  "image": "https://bossforcoding.github.io/foto.jpg",
+  "url": "https://bossforcoding.github.io/",
+  "sameAs": [
+    "https://orcid.org/0009-0006-8725-4557",
+    "https://scholar.google.com/citations?user=ZazukiIAAAAJ",
+    "https://www.researchgate.net/profile/Mattia-Bosetti",
+    "https://www.linkedin.com/in/mattia-bosetti-a93572223/",
+    "https://github.com/bossforcoding"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #c3d7e5; --p-surface: #d0e0eb; --p-ink: #141414; --p-muted: #4a5068;
+  --p-accent: #0f5257; --p-accent-ink: #ffffff; --p-action: #0f5257; --p-action-ink: #ffffff;
+  --p-inv-bg: #141414; --p-inv-surface: #1e1f20; --p-inv-ink: #c3d7e5; --p-inv-muted: #808b94;
+  --p-inv-accent: #c3d7e5; --p-inv-accent-ink: #141414; --p-inv-action: #c3d7e5; --p-inv-action-ink: #141414;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+</style>
+<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<!-- page CSS: inside visuals and lists only -->
+<style>
+  #research .frame--split { --ratio: 0px; min-height: 520px; display: grid; place-items: center; padding: var(--s-6); }
+  #research .dg { width: 100%; }
+  :is(#work, #education) .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
+  :is(#work, #education) .rows > li { padding-block: var(--s-5); }
+  :is(#work, #education) .rows > li:first-child { padding-top: 0; }
+  #work .rows__name a { color: inherit; }
+  #work .cv-photo { margin: 0; display: flex; justify-content: flex-end; align-items: flex-start; }
+  #work .cv-photo img { width: 100%; max-width: 410px; height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: var(--r-lg); }
+  #education .cv-sub { font-size: var(--t-card); font-weight: 500; margin: 0 0 var(--s-4); }
+  #links .ic-grid + .t-label { margin-top: var(--s-7); }
+  #links .t-label { margin-bottom: var(--s-4); color: var(--muted); }
+  @media (min-width: 1024px) and (max-width: 1279px) { #links .ic-cell__meta { display: none; } }
+  @media (max-width: 639px) {
+    #links .ic-cell__meta { display: none; }
+    #links .ic-grid + .t-label { margin-top: var(--s-5); }
+    #links .ic-cell { grid-template-columns: auto 1fr; align-items: center; padding: var(--s-4); }
+    #work .cv-photo { display: none; }
+    :is(#work, #education) .rows > li { padding-block: var(--s-3); }
+    :is(#work, #education) .span-7 .rows > li { grid-template-columns: minmax(0, 1fr); }
+    :is(#work, #education) .span-7 .rows__value { grid-column: 1; grid-row: auto; order: -1; text-align: left; max-width: none; font-size: var(--t-small); color: var(--muted); }
+    #education .span-5 { margin-top: var(--s-5); }
+    #education .cv-place, #education .cv-sub { display: none; }
+    #education .rows > li { padding-block: var(--s-2); }
+    .closing__links .footer__col--page, .closing__links .grid > .span-4 { display: none; }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #research .frame--split { min-height: 340px; }
+    :is(#work, #education) .rows > li { padding-block: var(--s-7); }
+    :is(#work, #education) .rows > li:first-child { padding-top: 0; }
+    :is(#work, #education) .grid > .span-7 { grid-column: 1 / span 7; }
+    :is(#work, #education) .grid > .span-5 { grid-column: 8 / -1; }
+  }
+</style>
+<link rel="stylesheet" href="http://127.0.0.1:5200/assets/moments/word-highlight/moment.css"></head>
+<body>
+<!-- type: service (a person's CV: a researcher people hire or work with)
+     deal: hero statement (photo and film dealt first, re-dealt: the one photograph is a 400px portrait),
+     nav nav-split (no panel: no photographs), close close-type, footer footer-dark, rhythm dark-band (#work),
+     buttons block, mark arc, palette swap-pastels, type schibsted, grounds none (kind other)
+     moments: word-highlight in #statement (picture-develops dealt first, re-dealt: no photograph large enough) -->
+
+<header class="nav nav--split" data-m-nav="1">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
+      <div class="nav__item"><a class="nav__link" href="#work">Work</a></div>
+      <div class="nav__item"><a class="nav__link" href="#education">Education</a></div>
+      <div class="nav__item"><a class="nav__link" href="#links">Profiles</a></div>
+    </nav>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--statement is-still is-entered" data-enter="" aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div>
+        <h1 id="hero-h">AI programmer for LCA and EPD data at SUPSI</h1>
+        <p class="hero__lead">Computer engineer with a Master’s in Data Science. At the ISTePS institute I build LLM agents and RAG systems that turn environmental product declarations into data for LCA.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"></path><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"></path></svg></a><a class="btn btn--secondary" href="#work">See work history</a></div>
+      </div>
+      <dl class="hero__facts">
+        <div><dt>Now</dt><dd>ISTePS, SUPSI, since 2023</dd></div>
+        <div><dt>Master’s</dt><dd>Data Science, 2026</dd></div>
+        <div><dt>Bachelor’s</dt><dd>Computer Engineering, 2023</dd></div>
+        <div><dt>Languages</dt><dd>Italian, English B2</dd></div>
+      </dl>
+    </div></div>
+  </section>
+
+  <section class="section" id="research" style="--hm: 2" aria-labelledby="research-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6 stack-5">
+          <h2 id="research-h">LLM research for EPDs and LCA since 2023</h2>
+          <p class="t-lead">Environmental product declarations hold a product’s impact data in long PDF files. My agent pipelines read them and extract the figures, and RAG systems answer LCA questions from them.</p>
+          <ul class="rows">
+            <li><span class="rows__name">Agent pipelines that extract data from EPDs</span></li>
+            <li><span class="rows__name">RAG decision support for LCA analysis</span></li>
+            <li><span class="rows__name">Local LLMs served with Ollama and vLLM</span></li>
+            <li><span class="rows__name">RAG evaluation with RAGAS and DeepEval</span></li>
+          </ul>
+          <p><a class="link" href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ">See papers on Google Scholar</a></p>
+        </div>
+        <div class="frame frame--split span-5 start-8">
+          <div class="dg is-still" data-dg-still="" data-diagram="{&quot;layout&quot;:&quot;fanin&quot;,&quot;alt&quot;:&quot;EPD files, a local LLM and a vector index feed an agent pipeline whose data drives an LCA advisor.&quot;,&quot;ground&quot;:&quot;none&quot;,&quot;motion&quot;:{&quot;pulse&quot;:&quot;none&quot;},&quot;sources&quot;:[{&quot;label&quot;:&quot;EPD files&quot;,&quot;icon&quot;:&quot;pdf&quot;,&quot;sub&quot;:&quot;PDF&quot;},{&quot;label&quot;:&quot;Ollama&quot;,&quot;icon&quot;:&quot;ollama&quot;,&quot;sub&quot;:&quot;Local LLM&quot;},{&quot;label&quot;:&quot;Vector index&quot;,&quot;icon&quot;:&quot;ui:database&quot;,&quot;sub&quot;:&quot;RAG&quot;}],&quot;target&quot;:{&quot;label&quot;:&quot;Agent pipeline&quot;,&quot;icon&quot;:&quot;ui:bot&quot;},&quot;then&quot;:{&quot;label&quot;:&quot;LCA advisor&quot;,&quot;icon&quot;:&quot;ui:leaf&quot;,&quot;meta&quot;:&quot;answers&quot;}}" data-layout="fanin" role="img" aria-label="EPD files, a local LLM and a vector index feed an agent pipeline whose data drives an LCA advisor." data-tier="n" data-orient="h" data-ground="light" data-dg-ground="none" style="--dg-cx: 229.5px; --dg-cy: 259px;"><svg class="dg-svg" width="517" height="518" viewBox="0 0 517 518" aria-hidden="true" focusable="false"><defs><radialGradient id="dgh21"><stop offset="0" class="dg-halo__in"></stop><stop offset="1" class="dg-halo__out"></stop></radialGradient><linearGradient id="dgc22" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dg-c0"></stop><stop offset="0.55" class="dg-c1"></stop><stop offset="1" class="dg-c2"></stop></linearGradient><linearGradient id="dgc23" gradientUnits="userSpaceOnUse" x1="142" y1="259" x2="153.5" y2="259"><stop offset="0" class="dg-c0"></stop><stop offset="0.55" class="dg-c1"></stop><stop offset="1" class="dg-c2"></stop></linearGradient><linearGradient id="dgc24" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dg-c0"></stop><stop offset="0.55" class="dg-c1"></stop><stop offset="1" class="dg-c2"></stop></linearGradient><linearGradient id="dgc25" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dg-c0"></stop><stop offset="0.55" class="dg-c1"></stop><stop offset="1" class="dg-c2"></stop></linearGradient></defs><circle class="dg-halo" cx="229.5" cy="259" r="155.1" fill="url(#dgh21)"></circle><g class="dg-edges"><g class="dg-e"><path class="dg-line" d="M142 215C158 215 158 259 174 259"></path><path class="dg-lit" d="M142 215C158 215 158 259 174 259" stroke-dasharray="none" style="opacity: 0.735;"></path><path class="dg-glow" d="M142 215C158 215 158 259 174 259" stroke="url(#dgc22)" stroke-dasharray="16.5 157.6" stroke-dashoffset="157.6"></path><path class="dg-comet" d="M142 215C158 215 158 259 174 259" stroke="url(#dgc22)" stroke-dasharray="30 157.6" stroke-dashoffset="157.6"></path><circle class="dg-spark-halo" r="6" cx="-50" cy="-50"></circle><circle class="dg-spark" r="2.1" cx="-50" cy="-50"></circle></g><g class="dg-e is-run"><path class="dg-line" d="M142 259L174 259"></path><path class="dg-lit" d="M142 259L174 259" stroke-dasharray="11.5 34" style="opacity: 1;"></path><path class="dg-glow" d="M142 259L174 259" stroke="url(#dgc23)" stroke-dasharray="16.5 132" stroke-dashoffset="5"></path><path class="dg-comet" d="M142 259L174 259" stroke="url(#dgc23)" stroke-dasharray="30 132" stroke-dashoffset="18.5"></path><circle class="dg-spark-halo" r="6" cx="153.5" cy="259" style="opacity: 1;"></circle><circle class="dg-spark" r="2.1" cx="153.5" cy="259" style="opacity: 1;"></circle></g><g class="dg-e"><path class="dg-line" d="M142 303C158 303 158 259 174 259"></path><path class="dg-lit" d="M142 303C158 303 158 259 174 259" style="opacity: 0;"></path><path class="dg-glow" d="M142 303C158 303 158 259 174 259" stroke="url(#dgc24)" stroke-dasharray="16.5 157.6" stroke-dashoffset="157.6"></path><path class="dg-comet" d="M142 303C158 303 158 259 174 259" stroke="url(#dgc24)" stroke-dasharray="30 157.6" stroke-dashoffset="157.6"></path><circle class="dg-spark-halo" r="6" cx="-50" cy="-50"></circle><circle class="dg-spark" r="2.1" cx="-50" cy="-50"></circle></g><g class="dg-e"><path class="dg-line" d="M285 259L317 259"></path><path class="dg-lit" d="M285 259L317 259" style="opacity: 0;"></path><path class="dg-glow" d="M285 259L317 259" stroke="url(#dgc25)" stroke-dasharray="16.5 132" stroke-dashoffset="132"></path><path class="dg-comet" d="M285 259L317 259" stroke="url(#dgc25)" stroke-dasharray="30 132" stroke-dashoffset="132"></path><circle class="dg-spark-halo" r="6" cx="-50" cy="-50"></circle><circle class="dg-spark" r="2.1" cx="-50" cy="-50"></circle></g></g><g class="dg-ports"><circle class="dg-port" cx="142" cy="215" r="2"></circle><circle class="dg-port" cx="174" cy="259" r="2"></circle><circle class="dg-port" cx="142" cy="259" r="2"></circle><circle class="dg-port" cx="174" cy="259" r="2"></circle><circle class="dg-port" cx="142" cy="303" r="2"></circle><circle class="dg-port" cx="174" cy="259" r="2"></circle><circle class="dg-port" cx="285" cy="259" r="2"></circle><circle class="dg-port" cx="317" cy="259" r="2"></circle></g></svg><div class="dg-nodes" aria-hidden="true"><div class="dg-node dg-node--pill" data-id="epd-files" style="left: 41px; top: 199px;"><span class="dg-ic" data-icon="pdf"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="#909090" d="m24.1 2.072l5.564 5.8v22.056H8.879V30h20.856V7.945z"></path><path fill="#f4f4f4" d="M24.031 2H8.808v27.928h20.856V7.873z"></path><path fill="#7a7b7c" d="M8.655 3.5h-6.39v6.827h20.1V3.5z"></path><path fill="#dd2025" d="M22.472 10.211H2.395V3.379h20.077z"></path><path fill="#464648" d="M9.052 4.534H7.745v4.8h1.028V7.715L9 7.728a2 2 0 0 0 .647-.117a1.4 1.4 0 0 0 .493-.291a1.2 1.2 0 0 0 .335-.454a2.1 2.1 0 0 0 .105-.908a2.2 2.2 0 0 0-.114-.644a1.17 1.17 0 0 0-.687-.65a2 2 0 0 0-.409-.104a2 2 0 0 0-.319-.026m-.189 2.294h-.089v-1.48h.193a.57.57 0 0 1 .459.181a.92.92 0 0 1 .183.558c0 .246 0 .469-.222.626a.94.94 0 0 1-.524.114m3.671-2.306c-.111 0-.219.008-.295.011L12 4.538h-.78v4.8h.918a2.7 2.7 0 0 0 1.028-.175a1.7 1.7 0 0 0 .68-.491a1.9 1.9 0 0 0 .373-.749a3.7 3.7 0 0 0 .114-.949a4.4 4.4 0 0 0-.087-1.127a1.8 1.8 0 0 0-.4-.733a1.6 1.6 0 0 0-.535-.4a2.4 2.4 0 0 0-.549-.178a1.3 1.3 0 0 0-.228-.017m-.182 3.937h-.1V5.392h.013a1.06 1.06 0 0 1 .6.107a1.2 1.2 0 0 1 .324.4a1.3 1.3 0 0 1 .142.526c.009.22 0 .4 0 .549a3 3 0 0 1-.033.513a1.8 1.8 0 0 1-.169.5a1.1 1.1 0 0 1-.363.36a.67.67 0 0 1-.416.106m5.08-3.915H15v4.8h1.028V7.434h1.3v-.892h-1.3V5.43h1.4v-.892"></path><path fill="#dd2025" d="M21.781 20.255s3.188-.578 3.188.511s-1.975.646-3.188-.511m-2.357.083a7.5 7.5 0 0 0-1.473.489l.4-.9c.4-.9.815-2.127.815-2.127a14 14 0 0 0 1.658 2.252a13 13 0 0 0-1.4.288Zm-1.262-6.5c0-.949.307-1.208.546-1.208s.508.115.517.939a10.8 10.8 0 0 1-.517 2.434a4.4 4.4 0 0 1-.547-2.162Zm-4.649 10.516c-.978-.585 2.051-2.386 2.6-2.444c-.003.001-1.576 3.056-2.6 2.444M25.9 20.895c-.01-.1-.1-1.207-2.07-1.16a14 14 0 0 0-2.453.173a12.5 12.5 0 0 1-2.012-2.655a11.8 11.8 0 0 0 .623-3.1c-.029-1.2-.316-1.888-1.236-1.878s-1.054.815-.933 2.013a9.3 9.3 0 0 0 .665 2.338s-.425 1.323-.987 2.639s-.946 2.006-.946 2.006a9.6 9.6 0 0 0-2.725 1.4c-.824.767-1.159 1.356-.725 1.945c.374.508 1.683.623 2.853-.91a23 23 0 0 0 1.7-2.492s1.784-.489 2.339-.623s1.226-.24 1.226-.24s1.629 1.639 3.2 1.581s1.495-.939 1.485-1.035"></path><path fill="#909090" d="M23.954 2.077V7.95h5.633z"></path><path fill="#f4f4f4" d="M24.031 2v5.873h5.633z"></path><path fill="#fff" d="M8.975 4.457H7.668v4.8H8.7V7.639l.228.013a2 2 0 0 0 .647-.117a1.4 1.4 0 0 0 .493-.291a1.2 1.2 0 0 0 .332-.454a2.1 2.1 0 0 0 .105-.908a2.2 2.2 0 0 0-.114-.644a1.17 1.17 0 0 0-.687-.65a2 2 0 0 0-.411-.105a2 2 0 0 0-.319-.026m-.189 2.294h-.089v-1.48h.194a.57.57 0 0 1 .459.181a.92.92 0 0 1 .183.558c0 .246 0 .469-.222.626a.94.94 0 0 1-.524.114m3.67-2.306c-.111 0-.219.008-.295.011l-.235.006h-.78v4.8h.918a2.7 2.7 0 0 0 1.028-.175a1.7 1.7 0 0 0 .68-.491a1.9 1.9 0 0 0 .373-.749a3.7 3.7 0 0 0 .114-.949a4.4 4.4 0 0 0-.087-1.127a1.8 1.8 0 0 0-.4-.733a1.6 1.6 0 0 0-.535-.4a2.4 2.4 0 0 0-.549-.178a1.3 1.3 0 0 0-.228-.017m-.182 3.937h-.1V5.315h.013a1.06 1.06 0 0 1 .6.107a1.2 1.2 0 0 1 .324.4a1.3 1.3 0 0 1 .142.526c.009.22 0 .4 0 .549a3 3 0 0 1-.033.513a1.8 1.8 0 0 1-.169.5a1.1 1.1 0 0 1-.363.36a.67.67 0 0 1-.416.106m5.077-3.915h-2.43v4.8h1.028V7.357h1.3v-.892h-1.3V5.353h1.4v-.892"></path></svg></span><span class="dg-label">EPD files</span></div><div class="dg-node dg-node--pill" data-id="ollama" style="left: 51px; top: 243px;"><span class="dg-ic" data-icon="ollama"><svg data-ic="ink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 339" aria-hidden="true" focusable="false"><g>
+        <path d="M189.485253,144.651167 C186.040033,145.640751 183.179141,148.050463 181.618403,151.277367 L180.603325,153.363915 L180.617423,156.282263 C180.617423,159.003235 180.673817,159.341594 181.449223,161.258963 C182.520694,163.979934 183.592164,165.657632 185.551828,167.575 C188.93542,170.930395 192.74196,171.80449 197.845544,170.465151 C201.012651,169.497587 203.646166,167.276673 205.134365,164.318293 C206.307366,162.177602 206.705742,159.697713 206.262228,157.297341 C205.359937,150.910811 201.60979,146.272471 196.05506,144.651167 C193.892236,144.163835 191.648077,144.163835 189.485253,144.651167 L189.485253,144.651167 Z M59.7386121,144.721658 C55.4386311,146.075095 52.224219,149.233114 50.5747181,153.730471 C49.7507324,156.080784 49.4617404,158.585381 49.7288202,161.061586 C50.5324232,165.417961 54.0992927,169.379582 58.1596027,170.465151 C63.2631867,171.80449 67.0697273,170.930395 70.453319,167.575 C72.4270808,165.657632 73.4844531,163.979934 74.5559238,161.258963 C75.3313302,159.341594 75.3877234,159.003235 75.3877234,156.282263 L75.4018217,153.363915 L74.3867442,151.277367 C72.8105008,148.018164 69.9088652,145.594143 66.4212056,144.62297 C64.2168359,144.130597 61.927481,144.164406 59.7386121,144.721658 L59.7386121,144.721658 Z M118.725893,172.918255 C116.879016,173.919235 115.581972,176.44283 115.976725,178.317904 C116.413772,180.33396 118.190158,182.378214 120.953424,184.055911 C122.433746,184.944104 122.532434,185.070989 122.602925,185.97328 C122.659318,186.509015 122.461942,188.031631 122.194074,189.399166 C121.912108,190.724406 121.686536,192.134236 121.686536,192.528989 C121.714732,193.572263 122.673417,195.278157 123.702592,196.095858 C124.604884,196.82897 124.774063,196.857166 127.297659,196.927658 C129.609779,196.998149 130.089122,196.941756 131.019609,196.504709 C133.402222,195.348648 134.008449,193.205707 133.134354,189.103102 C132.401243,185.677216 132.542226,185.155578 134.360906,184.098206 C136.292373,182.970342 138.322528,181.010679 138.928755,179.67134 C140.085287,177.120083 138.988734,174.112394 136.461553,172.904157 C135.659591,172.549867 134.785154,172.390439 133.909761,172.438913 C132.133375,172.438913 130.991413,172.861862 128.904865,174.187102 L127.706509,174.934312 L126.959299,174.483167 C123.871772,172.650388 123.30784,172.438913 121.446865,172.46711 C120.516417,172.38756 119.580879,172.542675 118.725893,172.918255 L118.725893,172.918255 Z M124.224229,141.97249 C118.965564,142.480029 117.527538,142.677405 115.003942,143.184944 C110.901337,144.030842 105.417099,145.934112 101.59646,147.809186 C88.3440598,154.294403 79.194264,165.0937 76.4028009,177.612989 C75.838869,180.094289 75.7683775,180.911991 75.7683775,185.085087 C75.7683775,189.229987 75.838869,190.11818 76.3746043,192.472595 C80.0965551,208.826622 95.1535379,220.908863 114.637386,223.108198 C118.866876,223.573442 137.138271,223.573442 141.36776,223.108198 C157.016872,221.345911 170.466649,212.858735 176.514819,200.959771 C178.122025,197.773556 178.897431,195.715204 179.616444,192.472595 C180.166278,190.11818 180.236769,189.229987 180.236769,185.099185 C180.236769,180.911991 180.166278,180.094289 179.602346,177.612989 C175.542036,159.426184 157.905065,145.130509 136.292373,142.409537 C132.287333,142.013669 128.26152,141.867704 124.238328,141.97249 L124.224229,141.97249 Z M133.317632,155.182596 C140.560826,155.966644 147.516637,158.449482 153.619182,162.429121 C156.763102,164.515669 161.189968,168.886142 163.07914,171.762195 C165.419458,175.300868 166.744698,178.924131 167.350925,183.3228 C167.632891,185.338856 167.491908,186.861473 166.744698,190.11818 C165.616834,194.982093 162.064063,200.05748 157.270641,203.610251 C154.248665,205.642057 150.98571,207.29011 147.556913,208.516459 C142.171363,210.236452 138.646789,210.546614 126.057008,210.462024 C117.851799,210.377435 116.385575,210.321041 114.03116,209.869896 C105.995129,208.361378 99.6226986,205.161064 94.9984567,200.283053 C91.2765059,196.335529 89.5706117,192.740463 88.6542223,186.946062 C88.2312734,184.239189 89.0066798,179.770028 90.5856892,176.005783 C92.5030578,171.409737 97.4656589,165.714025 102.371867,162.429121 C108.053481,158.636679 115.539678,155.943904 122.419647,155.210792 C125.056029,154.928827 130.68125,154.928827 133.317632,155.182596 L133.317632,155.182596 Z M55.7346953,0.101312352 C52.2470459,0.750582118 48.9536572,2.18752185 46.1055574,4.30260531 C38.0131341,10.4353652 31.7534896,23.4903896 29.1030095,39.7457277 C28.1161286,45.8925859 27.4253119,54.4079582 27.4253119,60.9354704 C27.4253119,68.6049448 28.327603,78.4173605 29.6105482,85.1986421 C29.8925142,86.70716 30.0475955,88.0464984 29.9348091,88.1310882 C29.0666637,88.8584037 28.187773,89.5727961 27.2984272,90.2740296 C22.2280329,94.4607184 17.7297665,99.2955252 13.919142,104.654294 C7.00374491,114.469576 2.46668664,125.759129 0.666741378,137.630214 C-0.0959911738,143.979429 -0.20464814,150.39019 0.342480512,156.761605 C1.62542568,167.758278 4.92442753,177.034959 10.5919435,185.522134 L12.4247223,188.271302 L11.9030853,189.173594 C8.11064299,195.546024 4.88213263,204.752213 3.37361469,213.591847 C2.18935762,220.584603 2.03427633,222.459676 2.03427633,231.835045 C2.03427633,241.280905 2.16116102,243.155979 3.2749266,249.683491 C4.61426496,257.508046 7.33523657,265.797846 10.3663707,271.310281 C11.3673499,273.114863 13.7922573,276.850912 14.0883216,277.048288 C14.1870096,277.090583 13.8909454,277.992874 13.4397998,279.036148 C9.71086013,287.458809 7.11301674,296.337934 5.71393224,305.442261 C4.83983773,311.321252 4.71295305,313.224522 4.71295305,319.413675 C4.71295305,327.308722 5.1500003,331.143459 6.79950123,337.445399 L7.0391723,338.361788 L27.8764575,338.361788 L27.1715426,337.078843 C22.9843479,329.296582 22.5895955,314.874023 26.2128583,300.465562 C27.8623592,293.811165 29.7374329,288.919055 33.2338109,282.194167 L35.3203591,278.105661 L35.3203591,275.610262 C35.3203591,273.284042 35.2780642,273.016175 34.5167561,271.47946 C33.8166828,270.154673 32.8911549,268.961982 31.7816862,267.954886 C29.4966203,265.776166 27.6536216,263.17682 26.3538412,260.29951 C20.3761627,247.329075 19.2201022,228.070799 23.4213952,211.646281 C25.1695842,204.794508 28.0597354,198.704043 31.0908695,195.376845 C33.0470618,193.368302 34.1703179,190.693643 34.2347901,187.890648 C34.2347901,185.14148 33.2479092,182.885752 31.0767712,180.531337 C24.7931717,173.803356 20.766464,165.281718 19.5584614,156.155378 C17.5846996,142.621012 21.1656674,127.88829 29.2862873,116.200801 C37.2236294,104.724786 48.3612852,97.3654737 60.8241811,95.4058102 C63.6297425,94.9405664 68.8602112,95.0110579 71.7644607,95.5467932 C74.9506762,96.1107252 76.9385363,95.9415456 78.9827896,94.968763 C81.506385,93.7704076 82.7611336,92.2900863 84.2555532,88.8923963 C85.566695,85.8612621 86.5817724,84.1976629 89.3309407,80.7717764 C92.6299425,76.6832698 95.816158,73.8777084 100.919742,70.4941168 C106.742339,66.6875762 113.382638,63.9102114 119.980642,62.5849713 C122.377352,62.0915309 123.505216,62.0210394 128.002573,62.0210394 C132.499931,62.0210394 133.613696,62.0915309 136.024505,62.5849713 C146.120169,64.7567922 155.442628,69.6128481 163.008649,76.6409749 C164.65815,78.1776895 168.619771,83.0838973 169.888618,85.1281506 C170.36796,85.9317536 171.227957,87.6235495 171.749594,88.8923963 C173.229915,92.2900863 174.498762,93.7704076 177.022357,94.9546647 C178.996119,95.913349 181.054471,96.1107252 184.113801,95.5890881 C188.949518,94.7713868 192.671469,94.8418783 197.408497,95.8146609 C213.53695,99.0572695 227.578856,112.351965 233.796205,130.172214 C239.22405,145.793129 237.687336,162.133057 229.623109,174.62415 C228.255574,176.738894 226.902137,178.43069 224.928376,180.531337 C220.684788,185.070989 220.684788,190.710308 224.914277,195.376845 C231.864739,202.975828 236.207014,221.68427 234.895873,238.179279 C234.021778,249.063166 231.230315,258.80509 227.38148,264.317525 C226.429547,265.6139 225.373366,266.830394 224.223461,267.954886 C223.114204,268.962178 222.188706,270.154829 221.488391,271.47946 C220.727083,273.016175 220.684788,273.284042 220.684788,275.610262 L220.684788,278.119759 L222.771336,282.208265 C226.267714,288.919055 228.128689,293.811165 229.792289,300.465562 C233.359158,314.676647 233.048996,328.803142 228.960489,336.85327 C228.724619,337.300192 228.517426,337.761668 228.340164,338.234904 C228.340164,338.319493 232.978504,338.361788 238.660118,338.361788 L248.951876,338.361788 L249.233842,337.318514 L249.741381,335.429342 C250.009249,334.357872 250.544984,331.199853 250.982031,328.15462 C251.390882,325.095289 251.390882,313.830749 250.982031,310.418961 C249.431218,298.082949 246.823033,288.284632 242.565347,279.036148 C242.114202,277.992874 241.818137,277.090583 241.916825,277.048288 C242.029612,276.977797 242.720428,276.005014 243.439442,274.905347 C248.740402,266.883415 251.997109,256.803131 253.64661,243.494338 C254.083657,239.82878 254.083657,224.066882 253.64661,220.542308 C252.476451,211.448905 251.080719,205.287949 248.740402,199.042403 C247.405204,195.657736 245.85596,192.361471 244.102062,189.173594 L243.566326,188.271302 L245.413203,185.536233 C251.080719,177.02086 254.379721,167.74418 255.662666,156.775704 C256.206085,150.399135 256.092703,143.983599 255.324307,137.630214 C253.517617,125.763325 248.986399,114.476297 242.086005,104.654294 C238.270904,99.2947421 233.767875,94.45991 228.692621,90.2740296 C227.807979,89.5727214 226.933788,88.858329 226.070338,88.1310882 C226.029145,87.1428202 226.138482,86.1540345 226.394599,85.1986421 C229.327045,69.8737916 229.228357,50.7564989 226.154928,35.8123025 C223.476251,22.7854746 218.612338,12.4373235 212.338595,6.45964498 C207.347797,1.69442008 202.244213,-0.335734902 196.125552,0.0449191578 C182.083647,0.876718769 170.748615,17.0333689 166.293552,42.4807976 C165.654292,45.8655619 165.197786,49.282298 164.926017,52.7161624 C164.926017,53.2237011 164.827329,53.6466501 164.714543,53.6466501 C163.983505,53.3422533 163.280593,52.9742858 162.613896,52.5469828 C152.158955,46.244864 140.20934,42.8522442 128.002573,42.7204687 C116.272789,42.7204687 104.218744,46.1463553 93.3771523,52.5610811 C92.7150342,52.9877809 92.0168567,53.3557393 91.2906041,53.6607484 C91.1778178,53.6607484 91.0791297,53.2377994 91.0791297,52.7302607 C90.809466,49.3008417 90.3529429,45.8886844 89.7115947,42.5089942 C85.665383,19.6274558 76.360506,4.49998148 63.9962982,0.67934259 C61.2878013,0.101125878 58.5114656,-0.0934549157 55.7487936,0.101312352 L55.7346953,0.101312352 Z M59.8654968,19.8671269 C63.3618748,22.6444917 67.2389069,30.5677354 69.4805364,39.4355652 C69.9034853,41.0286729 70.3264343,42.87555 70.453319,43.5522683 C70.5520071,44.2148884 70.8198747,45.6952097 71.0313492,46.8371719 C71.9759352,51.9830508 72.4129825,57.5518787 72.4693756,64.319062 L72.4975722,71.0157538 L70.8057764,73.4829561 L69.1421772,75.9924532 L65.2228502,75.9924532 C60.6550015,75.9924532 56.1153494,76.5704834 51.7730734,77.7406422 L48.4176784,78.5865401 C47.9524346,78.6852282 47.8819431,78.5442452 47.6140754,76.5563851 C46.1789769,65.6814134 46.254887,54.6602097 47.8396482,43.8060377 C49.5878372,32.6965785 53.6622454,22.6444917 57.6520639,19.683849 C58.5966499,18.978934 58.7658295,18.9930323 59.8654968,19.8671269 L59.8654968,19.8671269 Z M198.38128,19.6979473 C200.77799,21.4743329 203.42847,26.1831646 205.402232,32.2172363 C209.349756,44.2571833 210.47762,60.8085857 208.391072,76.5563851 C208.123204,78.5301469 208.052712,78.6852282 207.587468,78.5865401 L204.232073,77.7406422 C199.844217,76.5739638 195.322603,75.9862487 190.782297,75.9924532 L186.86297,75.9924532 L185.185272,73.4829561 L183.507575,71.0157538 L183.535771,64.3331603 C183.592164,54.9013986 184.466259,47.5561851 186.552807,39.3509754 C188.76624,30.5677354 192.671469,22.6444917 196.13965,19.8671269 C197.239317,18.9930323 197.408497,18.978934 198.38128,19.6979473 L198.38128,19.6979473 Z" fill="currentColor"></path>
+    </g></svg></span><span class="dg-label">Ollama</span></div><div class="dg-node dg-node--pill" data-id="vector-index" style="left: 18px; top: 287px;"><span class="dg-ic" data-icon="ui:database"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14a9 3 0 0 0 18 0V5"></path><path d="M3 12a9 3 0 0 0 18 0"></path></g></svg></span><span class="dg-label">Vector index</span></div><div class="dg-node dg-node--core is-ink is-hit" data-id="agent-pipeline" style="left: 174px; top: 224px;"><span class="dg-ic" data-icon="ui:bot"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2m16 0h2m-7-1v2m-6-2v2"></path></g></svg></span><span class="dg-cap dg-cap--in"><span class="dg-cap__l">Agent pipeline</span></span></div><div class="dg-node dg-node--pill" data-id="lca-advisor" style="left: 317px; top: 243px;"><span class="dg-ic" data-icon="ui:leaf"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8c0 5.5-4.78 10-10 10"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></g></svg></span><span class="dg-label">LCA advisor</span><span class="dg-meta">answers</span></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement mo-wh" id="statement" data-moment="word-highlight" aria-label="Software" data-moment-mounted="1">
+    <div class="wrap">
+      <p class="t-label">Software</p>
+      <p class="mo-wh__text" aria-label="Python and Java back ends with FastAPI and Spring, React front ends, containers on Docker and Kubernetes: I build the whole system, from a research idea to working software."><span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Python</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">and</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Java</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">back</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">ends</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">with</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">FastAPI</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">and</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Spring,</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">React</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">front</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">ends,</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">containers</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">on</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Docker</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">and</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">Kubernetes:</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">I</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">build</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">the</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">whole</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">system,</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">from</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">a</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">research</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">idea</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">to</span></span> <strong><span class="mo-w is-on" aria-hidden="true"><span class="mo-i">working</span></span> <span class="mo-w is-on" aria-hidden="true"><span class="mo-i">software</span></span></strong><span class="mo-w is-on" aria-hidden="true"><span class="mo-i">.</span></span></p>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-7 cv-text">
+          <div class="section-head"><h2 id="work-h">Work history, 2021 to now</h2></div>
+          <ul class="rows">
+            <li><span class="rows__name">Programmer, AI for Sustainability<small>ISTePS institute, SUPSI. LLM agents for EPDs, RAG for LCA.</small></span><span class="rows__value">2023 to now</span></li>
+            <li><span class="rows__name"><a href="https://doi.org/10.1007/978-3-032-39395-1_23">Do Multi-agent Systems Make Better Software?</a><small>Co-author. Lecture Notes in Computer Science, Springer.</small></span><span class="rows__value">2026</span></li>
+            <li><span class="rows__name">Data scientist, project for Hanzenet<small>Deventer, NL. Recognising appliances from energy use.</small></span><span class="rows__value">2022–2023</span></li>
+            <li><span class="rows__name">Software engineer, practice year<small>eXgineering SA, Manno. Cassandra, Solr, Django, Docker.</small></span><span class="rows__value">2021–2022</span></li>
+          </ul>
+        </div>
+        <figure class="cv-photo span-5 start-8">
+          <img src="foto.jpg" alt="Portrait of Mattia Bosetti" width="400" height="400" loading="eager" data-source="client" data-subject="portrait of Mattia Bosetti">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="education" aria-labelledby="education-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="education-h">Education, 2020 to 2026</h2></div>
+      <div class="grid grid--top">
+        <div class="span-7">
+          <ul class="rows">
+          <li><span class="rows__name">MSc in Engineering, Data Science<small class="cv-place">SUPSI, Lugano</small><small>Thesis: “An Advisory Framework for Environmental Product Declarations”</small></span><span class="rows__value">2023–2026</span></li>
+          <li><span class="rows__name">BSc in Computer Engineering<small class="cv-place">SUPSI, Lugano</small><small>Thesis: “Optimization algorithm to determine the best sustainable product”</small></span><span class="rows__value">2020–2023</span></li>
+          <li><span class="rows__name">Exchange semester, Big Data Technologies<small>Saxion University of Applied Sciences, Deventer, NL.</small></span></li>
+          <li><span class="rows__name">Scientific high-school diploma<small>Liceo G. Ferraris, Varese.</small></span><span class="rows__value">76/100</span></li>
+        </ul>
+        </div>
+        <div class="span-5 start-8">
+          <h3 class="cv-sub">Languages</h3>
+          <ul class="rows">
+              <li><span class="rows__name">Italian</span><span class="rows__value">Native</span></li>
+              <li><span class="rows__name">English</span><span class="rows__value">B2</span></li>
+            </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="links" aria-labelledby="links-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="links-h">Tools and public profiles</h2></div>
+      <p class="t-label">Tools I build with</p>
+      <div class="ic-grid ic-grid--mosaic ic-grid--cols-4">
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/python.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">Python</div><div class="ic-cell__meta">Agents, RAG, scikit-learn</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-tall" src="assets/icons/java.svg" alt="" loading="eager" width="30" height="40"></span><div><div class="ic-cell__name">Java and Spring</div><div class="ic-cell__meta">REST back ends</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/fastapi.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">FastAPI</div><div class="ic-cell__meta">REST APIs</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/react.svg" alt="" loading="eager" width="40" height="36"></span><div><div class="ic-cell__name">React</div><div class="ic-cell__meta">Front ends</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-land" src="assets/icons/docker.svg" alt="" loading="eager" width="40" height="29"></span><div><div class="ic-cell__name">Docker and Kubernetes</div><div class="ic-cell__meta">Containers and clusters</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-tall ic-ink" src="assets/icons/ollama.svg" alt="" loading="eager" width="30" height="40"></span><div><div class="ic-cell__name">Ollama and vLLM</div><div class="ic-cell__meta">Local LLMs</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40 ic-tile--wide"><img class="ic ic-40 ic-wide" src="assets/icons/neo4j.svg" alt="" loading="eager" width="40" height="13"></span><div><div class="ic-cell__name">Neo4j</div><div class="ic-cell__meta">Graph database</div></div></div>
+        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/gitlab.svg" alt="" loading="eager" width="40" height="39"></span><div><div class="ic-cell__name">GitLab and GitHub</div><div class="ic-cell__meta">Team work with Git</div></div></div>
+      </div>
+      <p class="t-label">Profiles</p>
+      <div class="ic-grid ic-grid--mosaic ic-grid--cols-4">
+        <a class="ic-cell" href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/googlescholar.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">Google Scholar</div><div class="ic-cell__meta">Papers and citations</div></div></a>
+        <a class="ic-cell" href="https://orcid.org/0009-0006-8725-4557"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/orcid.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">ORCID</div><div class="ic-cell__meta">0009-0006-8725-4557</div></div></a>
+        <a class="ic-cell" href="https://www.linkedin.com/in/mattia-bosetti-a93572223/"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/linkedin.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">LinkedIn</div><div class="ic-cell__meta">Work history</div></div></a>
+        <a class="ic-cell" href="https://github.com/bossforcoding"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-ink" src="assets/icons/github.svg" alt="" loading="eager" width="40" height="39"></span><div><div class="ic-cell__name">GitHub</div><div class="ic-cell__meta">Code</div></div></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Write about research or a project</h2>
+        <p>LLM agents, RAG or AI for sustainability.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"></path><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"></path></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
+          <p class="footer__lede">Programmer and researcher at ISTePS, SUPSI, Lugano.</p>
+        </div>
+        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#research">Research</a></li><li><a href="#work">Work</a></li><li><a href="#education">Education</a></li><li><a href="#links">Tools</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Papers</h3><ul><li><a href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ">Google Scholar</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">ResearchGate</a></li><li><a href="https://orcid.org/0009-0006-8725-4557">ORCID</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="https://www.linkedin.com/in/mattia-bosetti-a93572223/">LinkedIn</a></li><li><a href="https://github.com/bossforcoding">GitHub</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:mattia.bosetti.15@gmail.com">Email</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">Message on ResearchGate</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>© 2026 Mattia Bosetti. Product names and logos are trademarks of their owners.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions" data-bar="hidden" inert="">
+  <a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/diagrams/mount.js"></script>
+
+
+</body></html>
