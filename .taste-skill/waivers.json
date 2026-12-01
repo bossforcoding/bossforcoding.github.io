@@ -15,8 +15,13 @@
     "reason": "The owner asked to remove the hero buttons: the hero shows a short CV summary, the email action stays in the fixed nav and in the closing contact section"
   },
   {
-    "check": "section-gaps",
-    "target": "main#top > section.hero.hero--statement / section#experience",
-    "reason": "On a phone the hero holds the owner's requested CV summary and tools in one screen, so its foot sits close to the work section; every other gap keeps the kit spacing"
+    "check": "moment-none",
+    "target": "(the page)",
+    "reason": "The owner asked for the Software statement, the page's word-highlight moment, to sit in the hero above the tools instead of in its own section"
+  },
+  {
+    "check": "no-visual",
+    "target": "section#master",
+    "reason": "The owner asked for the two theses side by side and no stand-in photographs; the section carries the page's one allowed still diagram, of the master's thesis pipeline"
   }
 ]

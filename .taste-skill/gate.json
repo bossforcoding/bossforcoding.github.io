@@ -1,12 +1,12 @@
 {
- "start": "2026-12-01T13:41:23.947Z",
+ "start": "2026-12-01T14:24:09.763Z",
  "round": 0,
  "idle": 0,
  "errors": 0,
  "status": "pass",
  "history": [
   {
-   "at": "2026-12-01T13:43:17.560Z",
+   "at": "2026-12-01T14:25:46.299Z",
    "mode": "manual",
    "status": "pass",
    "fails": 0,
@@ -15,7 +15,7 @@
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T13:43:23.418Z",
+   "at": "2026-12-01T14:26:29.302Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
@@ -32,17 +32,17 @@
   "category": "AI/LLM engineer",
   "primary": "Email Mattia",
   "rounds": 3,
-  "start": "2026-12-01T13:41:23.947Z",
+  "start": "2026-12-01T14:24:09.763Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "fp": "05bdb5ff872ed6b8",
+ "fp": "71ff53129eb1ffab",
  "page": "index.html",
  "found": {
   "fails": [
    {
     "check": "no-visual",
-    "where": "section#experience \"Work history in detail\"",
+    "where": "section#experience \"Work and education history\"",
     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
     "widths": [
@@ -54,7 +54,24 @@
      "no-visual"
     ],
     "wheres": [
-     "section#experience \"Work history in detail\""
+     "section#experience \"Work and education history\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#master \"Master’s and Bachelor’s thesis history\"",
+    "msg": "pictures, effects and mocks cover 11% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#master \"Master’s and Bachelor’s thesis history\""
     ]
    },
    {
@@ -92,38 +109,28 @@
     ]
    },
    {
-    "check": "section-gaps",
-    "where": "main#top > section.hero.hero--statement / section#experience",
-    "msg": "118px between these sections, -71% against the median 410px of gaps at a change of ground",
-    "fix": "use one gap between sections (all within 25% of each other)",
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
     "widths": [
-     390
+     1440
     ],
     "from": "consistency",
     "ids": [
-     "section-gaps"
+     "moment-none"
     ],
     "wheres": [
-     "main#top > section.hero.hero--statement / section#experience"
+     "(the page)"
     ]
    }
   ],
   "warns": [
    {
-    "check": "flush",
-    "where": "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\"",
-    "msg": "its last line sits 29px above the lower edge of section.hero.hero--statement, where the ground changes to section#experience",
-    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "scroll-reveal",
-    "where": "section#statement > div.wrap > p.mo-wh__text \"Python and Java back ends with FastAPI a\"",
-    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
-    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "check": "cta",
+    "where": "section#experience \"Work and education history\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
     "widths": [
      1440,
      390
@@ -143,7 +150,7 @@
    {
     "check": "section-gaps",
     "where": "main#top > section.hero.hero--statement / section#experience",
-    "msg": "145px between these sections, -53% against the median 311px of gaps at a change of ground",
+    "msg": "169px between these sections, -46% against the median 312px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440,
@@ -154,7 +161,7 @@
    {
     "check": "section-gaps",
     "where": "section#experience / section#master",
-    "msg": "213px between these sections, -32% against the median 311px of gaps at a change of ground",
+    "msg": "468px between these sections, +50% against the median 312px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440,
@@ -164,8 +171,18 @@
    },
    {
     "check": "section-gaps",
-    "where": "section#master / section#education",
-    "msg": "uneven space at the edge of a band: 254px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "where": "section#master / section#skills",
+    "msg": "169px between these sections, -46% against the median 311px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#skills / section#profiles",
+    "msg": "uneven space at the edge of a band: 197px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440,
@@ -174,19 +191,9 @@
     "from": "consistency"
    },
    {
-    "check": "photo-credit",
-    "where": "(the page text)",
-    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
-    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "nav-labels",
     "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Theses\"",
-    "msg": "\"Theses\" opens a section headed \"Master’s thesis on EPD data for LCA\"",
+    "msg": "\"Theses\" opens a section headed \"Master’s and Bachelor’s thesis history\"",
     "fix": "name each nav link after the heading of the section it opens",
     "widths": [
      1440
@@ -214,48 +221,8 @@
     "from": "consistency"
    },
    {
-    "check": "no-visual",
-    "where": "section#master \"Master’s thesis on EPD data for LCA\"",
-    "msg": "pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)",
-    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "no-visual",
-    "where": "section#education \"Bachelor’s thesis and education history\"",
-    "msg": "pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)",
-    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "cta",
-    "where": "section#experience \"Work history in detail\"",
-    "msg": "a section over 1.5 screens long with no link or button in it",
-    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "cta",
-    "where": "section#master \"Master’s thesis on EPD data for LCA\"",
-    "msg": "a section over 1.5 screens long with no link or button in it",
-    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "cta",
-    "where": "section#education \"Bachelor’s thesis and education history\"",
+    "where": "section#master \"Master’s and Bachelor’s thesis history\"",
     "msg": "a section over 1.5 screens long with no link or button in it",
     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
     "widths": [
@@ -274,40 +241,10 @@
     "from": "consistency"
    },
    {
-    "check": "section-gaps",
-    "where": "section#profiles / footer#contact",
-    "msg": "206px between these sections, -50% against the median 410px of gaps at a change of ground",
-    "fix": "use one gap between sections (all within 25% of each other)",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "section-gaps",
-    "where": "section#skills / section#profiles",
-    "msg": "uneven space at the edge of a band: 328px outside its edge, 94px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-    "fix": "use one gap between sections (all within 25% of each other)",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "proximity",
-    "where": "section#master > div.wrap > div.grid.grid--top > div.frame.frame--split \"Master’s thesis on EPD data for LCA Mast\"",
-    "msg": "stacked at this width, the visual starts 15px under the text and buttons above it (\"Master’s thesis on EPD data fo\"): it reads glued to them",
-    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "photo-weight",
-    "where": "div.wrap > div.grid.grid--top > figure.cv-photo.span-5 > img \"photo-f127932941.jpg\"",
-    "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: photo-f127932941.jpg is 1280px (336 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
-    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+    "check": "body-size",
+    "where": "article#isteps > div.cv-entry__body > ul.cv-list > li:nth-of-type(1) \"Design and build of LLM agent pipelines \"",
+    "msg": "14 of 18 paragraphs of running text are set under 16px (14px)",
+    "fix": "set running text at 16px or more",
     "widths": [
      390
     ],
@@ -316,7 +253,7 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 110,
+   "consistency": 93,
    "layout": 3
   }
  },
@@ -324,7 +261,7 @@
  "waived": [
   {
    "check": "no-visual",
-   "where": "section#experience \"Work history in detail\"",
+   "where": "section#experience \"Work and education history\"",
    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
    "widths": [
@@ -336,9 +273,27 @@
     "no-visual"
    ],
    "wheres": [
-    "section#experience \"Work history in detail\""
+    "section#experience \"Work and education history\""
    ],
    "reason": "a CV's work list; each job carries the real icons of the tools it used, and no true photograph of these workplaces exists under a free licence"
+  },
+  {
+   "check": "no-visual",
+   "where": "section#master \"Master’s and Bachelor’s thesis history\"",
+   "msg": "pictures, effects and mocks cover 11% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#master \"Master’s and Bachelor’s thesis history\""
+   ],
+   "reason": "The owner asked for the two theses side by side and no stand-in photographs; the section carries the page's one allowed still diagram, of the master's thesis pipeline"
   },
   {
    "check": "no-visual",
@@ -377,23 +332,23 @@
    "reason": "The owner asked to remove the hero buttons: the hero shows a short CV summary, the email action stays in the fixed nav and in the closing contact section"
   },
   {
-   "check": "section-gaps",
-   "where": "main#top > section.hero.hero--statement / section#experience",
-   "msg": "118px between these sections, -71% against the median 410px of gaps at a change of ground",
-   "fix": "use one gap between sections (all within 25% of each other)",
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
    "widths": [
-    390
+    1440
    ],
    "from": "consistency",
    "ids": [
-    "section-gaps"
+    "moment-none"
    ],
    "wheres": [
-    "main#top > section.hero.hero--statement / section#experience"
+    "(the page)"
    ],
-   "reason": "On a phone the hero holds the owner's requested CV summary and tools in one screen, so its foot sits close to the work section; every other gap keeps the kit spacing"
+   "reason": "The owner asked for the Software statement, the page's word-highlight moment, to sit in the hero above the tools instead of in its own section"
   }
  ],
- "warnCount": 20,
- "at": "2026-12-01T13:43:17.560Z"
+ "warnCount": 12,
+ "at": "2026-12-01T14:25:46.299Z"
 }

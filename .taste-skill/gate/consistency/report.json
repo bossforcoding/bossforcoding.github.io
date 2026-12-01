@@ -1,13 +1,13 @@
 {
  "page": "/home/boss/Projects/links-page/index.html",
  "url": "http://127.0.0.1:5200/index.html",
- "at": "2026-12-01T13:41:24.223Z",
+ "at": "2026-12-01T14:24:10.057Z",
  "out": "/home/boss/Projects/links-page/.taste-skill/gate/consistency",
  "widths": [
   {
    "width": 1440,
    "height": 900,
-   "screens": 10,
+   "screens": 9,
    "held": 0,
    "errors": [],
    "findings": [
@@ -15,10 +15,20 @@
      "check": "no-visual",
      "sev": "FAIL",
      "sel": "section#experience",
-     "text": "Work history in detail",
+     "text": "Work and education history",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 1,
-     "crop": "1440-04-no-visual.jpg",
+     "stop": 2,
+     "crop": "1440-07-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "section#master",
+     "text": "Master’s and Bachelor’s thesis history",
+     "msg": "pictures, effects and mocks cover 11% of this section; a feature section needs a visual (about 25% or more)",
+     "stop": 4,
+     "crop": "1440-12-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -27,8 +37,8 @@
      "sel": "section#skills",
      "text": "Engineering skills and languages",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 6,
-     "crop": "1440-13-no-visual.jpg",
+     "stop": 5,
+     "crop": "1440-14-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -42,24 +52,14 @@
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
-     "check": "flush",
+     "check": "cta",
      "sev": "WARN",
-     "sel": "div.hero__tools > ul > li:nth-of-type(5) > span",
-     "text": "Docker and Kubernetes",
-     "msg": "its last line sits 29px above the lower edge of section.hero.hero--statement, where the ground changes to section#experience",
-     "stop": 1,
-     "crop": "1440-05-flush.jpg",
-     "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)"
-    },
-    {
-     "check": "scroll-reveal",
-     "sev": "WARN",
-     "sel": "section#statement > div.wrap > p.mo-wh__text",
-     "text": "Python and Java back ends with FastAPI and Sprin",
-     "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
-     "stop": 4,
-     "crop": "1440-11-scroll-reveal.jpg",
-     "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
+     "sel": "section#experience",
+     "text": "Work and education history",
+     "msg": "a section over 1.5 screens long with no link or button in it",
+     "stop": 2,
+     "crop": "1440-08-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
      "check": "copy-headings",
@@ -67,8 +67,8 @@
      "sel": "article#liceo > div.cv-entry__head > h3",
      "text": "Scientific high-school diploma, Varese",
      "msg": "\"Scientific high-school diploma, Varese\" names no product, part, place or section (the one brand line a page may have)",
-     "stop": 4,
-     "crop": "1440-12-copy-headings.jpg",
+     "stop": 2,
+     "crop": "1440-09-copy-headings.jpg",
      "fix": "name the thing in every heading: the product, a part, the place or a section noun"
     },
     {
@@ -77,8 +77,8 @@
      "sel": "main#top > section.hero.hero--statement / section#experience",
      "text": "",
      "stop": 1,
-     "msg": "145px between these sections, -53% against the median 311px of gaps at a change of ground",
-     "crop": "1440-06-section-gaps.jpg",
+     "msg": "169px between these sections, -46% against the median 312px of gaps at a change of ground",
+     "crop": "1440-04-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -86,9 +86,19 @@
      "sev": "WARN",
      "sel": "section#experience / section#master",
      "text": "",
-     "stop": 2,
-     "msg": "213px between these sections, -32% against the median 311px of gaps at a change of ground",
-     "crop": "1440-09-section-gaps.jpg",
+     "stop": 3,
+     "msg": "468px between these sections, +50% against the median 312px of gaps at a change of ground",
+     "crop": "1440-10-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "WARN",
+     "sel": "section#master / section#skills",
+     "text": "",
+     "stop": 4,
+     "msg": "169px between these sections, -46% against the median 311px",
+     "crop": "1440-13-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -97,35 +107,36 @@
      "sel": "main#top > section.hero.hero--statement / section#experience",
      "text": "",
      "stop": 1,
-     "msg": "uneven space at the edge of a band: 29px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "1440-07-section-gaps.jpg",
+     "msg": "uneven space at the edge of a band: 53px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "1440-05-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
      "check": "section-gaps",
      "sev": "WARN",
-     "sel": "section#master / section#education",
+     "sel": "section#experience / section#master",
      "text": "",
      "stop": 3,
-     "msg": "uneven space at the edge of a band: 254px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "1440-10-section-gaps.jpg",
+     "msg": "uneven space at the edge of a band: 116px outside its edge, 352px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "1440-11-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
-     "check": "photo-credit",
+     "check": "section-gaps",
      "sev": "WARN",
-     "sel": "(the page text)",
+     "sel": "section#skills / section#profiles",
      "text": "",
-     "stop": null,
-     "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
-     "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it"
+     "stop": 5,
+     "msg": "uneven space at the edge of a band: 197px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "1440-15-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
      "check": "nav-labels",
      "sev": "WARN",
      "sel": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link",
      "text": "Theses",
-     "msg": "\"Theses\" opens a section headed \"Master’s thesis on EPD data for LCA\"",
+     "msg": "\"Theses\" opens a section headed \"Master’s and Bachelor’s thesis history\"",
      "stop": 0,
      "crop": "1440-02-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
@@ -147,8 +158,17 @@
      "text": "",
      "stop": 1,
      "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
-     "crop": "1440-08-nav-current.jpg",
+     "crop": "1440-06-nav-current.jpg",
      "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls"
+    },
+    {
+     "check": "moment-none",
+     "sev": "WARN",
+     "sel": "(the page)",
+     "text": "",
+     "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+     "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+     "stop": null
     }
    ],
    "glAsked": 0
@@ -156,7 +176,7 @@
   {
    "width": 390,
    "height": 844,
-   "screens": 15,
+   "screens": 11,
    "held": 0,
    "errors": [],
    "findings": [
@@ -164,10 +184,20 @@
      "check": "no-visual",
      "sev": "FAIL",
      "sel": "section#experience",
-     "text": "Work history in detail",
+     "text": "Work and education history",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 2,
-     "crop": "390-04-no-visual.jpg",
+     "crop": "390-05-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "section#master",
+     "text": "Master’s and Bachelor’s thesis history",
+     "msg": "pictures, effects and mocks cover 11% of this section; a feature section needs a visual (about 25% or more)",
+     "stop": 4,
+     "crop": "390-08-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -176,8 +206,8 @@
      "sel": "section#skills",
      "text": "Engineering skills and languages",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 10,
-     "crop": "390-15-no-visual.jpg",
+     "stop": 6,
+     "crop": "390-10-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -191,73 +221,23 @@
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
-     "check": "section-gaps",
-     "sev": "FAIL",
-     "sel": "main#top > section.hero.hero--statement / section#experience",
-     "text": "",
-     "stop": 1,
-     "msg": "118px between these sections, -71% against the median 410px of gaps at a change of ground",
-     "crop": "390-02-section-gaps.jpg",
-     "fix": "use one gap between sections (all within 25% of each other)"
-    },
-    {
-     "check": "scroll-reveal",
-     "sev": "WARN",
-     "sel": "section#statement > div.wrap > p.mo-wh__text",
-     "text": "Python and Java back ends with FastAPI and Sprin",
-     "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
-     "stop": 8,
-     "crop": "390-14-scroll-reveal.jpg",
-     "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
-    },
-    {
-     "check": "no-visual",
-     "sev": "WARN",
-     "sel": "section#master",
-     "text": "Master’s thesis on EPD data for LCA",
-     "msg": "pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)",
-     "stop": 4,
-     "crop": "390-07-no-visual.jpg",
-     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
-    },
-    {
-     "check": "no-visual",
-     "sev": "WARN",
-     "sel": "section#education",
-     "text": "Bachelor’s thesis and education history",
-     "msg": "pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)",
-     "stop": 6,
-     "crop": "390-11-no-visual.jpg",
-     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
-    },
-    {
      "check": "cta",
      "sev": "WARN",
      "sel": "section#experience",
-     "text": "Work history in detail",
+     "text": "Work and education history",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 2,
-     "crop": "390-05-cta.jpg",
+     "crop": "390-06-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
      "check": "cta",
      "sev": "WARN",
      "sel": "section#master",
-     "text": "Master’s thesis on EPD data for LCA",
+     "text": "Master’s and Bachelor’s thesis history",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 4,
-     "crop": "390-08-cta.jpg",
-     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
-    },
-    {
-     "check": "cta",
-     "sev": "WARN",
-     "sel": "section#education",
-     "text": "Bachelor’s thesis and education history",
-     "msg": "a section over 1.5 screens long with no link or button in it",
-     "stop": 6,
-     "crop": "390-12-cta.jpg",
+     "crop": "390-09-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -266,18 +246,38 @@
      "sel": "section#skills",
      "text": "Engineering skills and languages",
      "msg": "a section over 1.5 screens long with no link or button in it",
-     "stop": 10,
-     "crop": "390-16-cta.jpg",
+     "stop": 6,
+     "crop": "390-11-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "body-size",
+     "sev": "WARN",
+     "sel": "article#isteps > div.cv-entry__body > ul.cv-list > li:nth-of-type(1)",
+     "text": "Design and build of LLM agent pipelines that ext",
+     "stop": 1,
+     "msg": "14 of 18 paragraphs of running text are set under 16px (14px)",
+     "crop": "390-02-body-size.jpg",
+     "fix": "set running text at 16px or more"
     },
     {
      "check": "section-gaps",
      "sev": "WARN",
-     "sel": "section#profiles / footer#contact",
+     "sel": "main#top > section.hero.hero--statement / section#experience",
      "text": "",
-     "stop": 17,
-     "msg": "206px between these sections, -50% against the median 410px of gaps at a change of ground",
-     "crop": "390-18-section-gaps.jpg",
+     "stop": 1,
+     "msg": "118px between these sections, -50% against the median 235px of gaps at a change of ground",
+     "crop": "390-03-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "WARN",
+     "sel": "section#skills / section#profiles",
+     "text": "",
+     "stop": 11,
+     "msg": "354px between these sections, +51% against the median 235px of gaps at a change of ground",
+     "crop": "390-12-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -287,7 +287,7 @@
      "text": "",
      "stop": 1,
      "msg": "uneven space at the edge of a band: 24px outside its edge, 94px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "390-03-section-gaps.jpg",
+     "crop": "390-04-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -296,49 +296,9 @@
      "sel": "section#experience / section#master",
      "text": "",
      "stop": 3,
-     "msg": "uneven space at the edge of a band: 94px outside its edge, 373px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "390-06-section-gaps.jpg",
+     "msg": "uneven space at the edge of a band: 94px outside its edge, 169px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "390-07-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
-    },
-    {
-     "check": "section-gaps",
-     "sev": "WARN",
-     "sel": "section#master / section#education",
-     "text": "",
-     "stop": 5,
-     "msg": "uneven space at the edge of a band: 316px outside its edge, 94px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "390-10-section-gaps.jpg",
-     "fix": "use one gap between sections (all within 25% of each other)"
-    },
-    {
-     "check": "section-gaps",
-     "sev": "WARN",
-     "sel": "section#skills / section#profiles",
-     "text": "",
-     "stop": 11,
-     "msg": "uneven space at the edge of a band: 328px outside its edge, 94px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "390-17-section-gaps.jpg",
-     "fix": "use one gap between sections (all within 25% of each other)"
-    },
-    {
-     "check": "proximity",
-     "sev": "WARN",
-     "sel": "section#master > div.wrap > div.grid.grid--top > div.frame.frame--split",
-     "text": "Master’s thesis on EPD data for LCA Master of Sc",
-     "msg": "stacked at this width, the visual starts 15px under the text and buttons above it (\"Master’s thesis on EPD data fo\"): it reads glued to them",
-     "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
-     "stop": 4,
-     "crop": "390-09-proximity.jpg"
-    },
-    {
-     "check": "photo-weight",
-     "sev": "WARN",
-     "sel": "div.wrap > div.grid.grid--top > figure.cv-photo.span-5 > img",
-     "text": "photo-f127932941.jpg",
-     "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: photo-f127932941.jpg is 1280px (336 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
-     "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
-     "stop": 7,
-     "crop": "390-13-photo-weight.jpg"
     }
    ],
    "glAsked": 0
@@ -357,7 +317,7 @@
  ],
  "shaders": 0,
  "hidden": {
-  "screens": 16,
+  "screens": 14,
   "quick": true
  },
  "sweep": {
@@ -378,8 +338,8 @@
   "findings": []
  },
  "counts": {
-  "FAIL": 7,
-  "WARN": 25
+  "FAIL": 8,
+  "WARN": 20
  },
  "checks": {
   "assets": "PASS",
@@ -387,7 +347,7 @@
   "gl-fallback": "PASS",
   "empty-visual": "PASS",
   "hero-fill": "PASS",
-  "flush": "WARN",
+  "flush": "PASS",
   "placeholder": "PASS",
   "sample-label": "PASS",
   "caption": "PASS",
@@ -406,7 +366,7 @@
   "fold-cut": "PASS",
   "marquee": "PASS",
   "scroll-linked": "not checked",
-  "scroll-reveal": "WARN",
+  "scroll-reveal": "not checked",
   "pinned": "PASS",
   "loop-pause": "not checked",
   "reduced-motion": "not checked",
@@ -444,16 +404,16 @@
   "tilt": "PASS",
   "contrast": "PASS",
   "text-contrast": "PASS",
-  "body-size": "PASS",
+  "body-size": "WARN",
   "busy-ground": "PASS",
-  "section-gaps": "FAIL",
-  "proximity": "WARN",
+  "section-gaps": "WARN",
+  "proximity": "PASS",
   "hole": "PASS",
   "links": "PASS",
   "forms": "not checked",
   "photo-upscale": "PASS",
   "photo-set": "PASS",
-  "photo-credit": "WARN",
+  "photo-credit": "PASS",
   "nav-family": "PASS",
   "nav-labels": "WARN",
   "link-styles": "PASS",
@@ -466,7 +426,7 @@
   "tab-wrap": "PASS",
   "effects-fit": "PASS",
   "fade-cut": "PASS",
-  "photo-weight": "WARN",
+  "photo-weight": "PASS",
   "copy-length": "PASS",
   "nav-current": "WARN",
   "progress-bar": "PASS",
@@ -488,7 +448,7 @@
   "visual-empty": "PASS",
   "effect-kind": "PASS",
   "hero-enter": "PASS",
-  "moment-none": "PASS",
+  "moment-none": "WARN",
   "street-number": "PASS",
   "postcode": "PASS",
   "coordinates": "PASS",
