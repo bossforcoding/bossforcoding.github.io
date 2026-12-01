@@ -71,42 +71,44 @@
 <style>
   #research .frame--split { --ratio: 0px; min-height: 520px; display: grid; place-items: center; padding: var(--s-6); }
   #research .dg { width: 100%; }
-  :is(#work, #education) .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
-  :is(#work, #education) .rows > li { padding-block: var(--s-5); }
-  :is(#work, #education) .rows > li:first-child { padding-top: 0; }
-  #work .rows__name a { color: inherit; }
-  #work .cv-photo { margin: 0; display: flex; justify-content: flex-end; align-items: flex-start; }
-  #work .cv-photo img { width: 100%; max-width: 410px; height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: var(--r-lg); }
-  #education .cv-sub { font-size: var(--t-card); font-weight: 500; margin: 0 0 var(--s-4); }
-  #links .ic-grid + .t-label { margin-top: var(--s-7); }
-  #links .t-label { margin-bottom: var(--s-4); color: var(--muted); }
-  @media (min-width: 1024px) and (max-width: 1279px) { #links .ic-cell__meta { display: none; } }
-  @media (max-width: 639px) {
-    #links .ic-cell__meta { display: none; }
-    #links .ic-grid + .t-label { margin-top: var(--s-5); }
-    #links .ic-cell { grid-template-columns: auto 1fr; align-items: center; padding: var(--s-4); }
-    #work .cv-photo { display: none; }
-    :is(#work, #education) .rows > li { padding-block: var(--s-3); }
-    :is(#work, #education) .span-7 .rows > li { grid-template-columns: minmax(0, 1fr); }
-    :is(#work, #education) .span-7 .rows__value { grid-column: 1; grid-row: auto; order: -1; text-align: left; max-width: none; font-size: var(--t-small); color: var(--muted); }
-    #education .span-5 { margin-top: var(--s-5); }
-    #education .cv-place, #education .cv-sub { display: none; }
-    #education .rows > li { padding-block: var(--s-2); }
-    .closing__links .footer__col--page, .closing__links .grid > .span-4 { display: none; }
-  }
+  .hero__portrait { margin: 0; display: flex; justify-content: flex-end; align-items: flex-start; }
+  .hero__portrait img { width: 100%; max-width: 400px; height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: var(--r-lg); }
+  .hero__avatar { display: none; }
+  .hero__tools { margin-top: var(--s-7); padding-top: var(--s-5); border-top: 1px solid var(--line); }
+  .hero__tools .t-label { margin: 0 0 var(--s-4); color: var(--muted); }
+  .hero__tools ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-6); }
+  .hero__tools li { display: flex; align-items: center; gap: var(--s-2); font-weight: 500; font-size: var(--t-small); }
+  .hero__tools img { height: 28px; width: auto; max-width: 56px; }
+  #cv .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
+  #cv .rows > li { padding-block: var(--s-4); }
+  #cv .rows > li:first-child { padding-top: 0; }
+  #cv .rows__name a { color: inherit; }
+  #cv .cv-sub { font-size: var(--t-card); font-weight: 500; margin: 0 0 var(--s-4); }
+  #cv .cv-sub--next { margin-top: var(--s-6); }
   @media (min-width: 640px) and (max-width: 1023px) {
     #research .frame--split { min-height: 340px; }
-    :is(#work, #education) .rows > li { padding-block: var(--s-7); }
-    :is(#work, #education) .rows > li:first-child { padding-top: 0; }
-    :is(#work, #education) .grid > .span-7 { grid-column: 1 / span 7; }
-    :is(#work, #education) .grid > .span-5 { grid-column: 8 / -1; }
+    .hero__portrait img { max-width: 300px; }
+    #cv .grid > .span-6 { grid-column: 1 / span 7; }
+    #cv .grid > .span-5 { grid-column: 8 / -1; }
+  }
+  @media (max-width: 639px) {
+    .hero__portrait { display: none; }
+    .hero__avatar { display: block; width: 96px; height: 96px; border-radius: 50%; object-fit: cover; margin-bottom: var(--s-5); }
+    .hero__tools { margin-top: var(--s-5); }
+    .hero__tools li span { display: none; }
+    .hero__tools ul { gap: var(--s-3); flex-wrap: nowrap; justify-content: space-between; }
+    .hero__tools img { height: 26px; max-width: 48px; }
+    #cv .rows > li { padding-block: var(--s-3); grid-template-columns: minmax(0, 1fr); }
+    #cv .rows__value { grid-column: 1; grid-row: auto; order: -1; text-align: left; max-width: none; font-size: var(--t-small); color: var(--muted); }
+    #cv .span-5 { margin-top: var(--s-6); }
+    .closing__links .footer__col--page, .closing__links .grid > .span-4 { display: none; }
   }
 </style>
 </head>
 <body>
 <!-- type: service (a person's CV: a researcher people hire or work with)
      deal: hero statement (photo and film dealt first, re-dealt: the one photograph is a 400px portrait),
-     nav nav-split (no panel: no photographs), close close-type, footer footer-dark, rhythm dark-band (#work),
+     nav nav-split (no panel: no photographs), close close-type, footer footer-dark, rhythm dark-band (#cv),
      buttons block, mark arc, palette swap-pastels, type schibsted, grounds none (kind other)
      moments: word-highlight in #statement (picture-develops dealt first, re-dealt: no photograph large enough) -->
 
@@ -115,9 +117,8 @@
     <a class="skip-link" href="#top">Skip to content</a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
-      <div class="nav__item"><a class="nav__link" href="#work">Work</a></div>
-      <div class="nav__item"><a class="nav__link" href="#education">Education</a></div>
-      <div class="nav__item"><a class="nav__link" href="#links">Profiles</a></div>
+      <div class="nav__item"><a class="nav__link" href="#cv">Work and education</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Profiles</a></div>
     </nav>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
     <div class="nav__actions">
@@ -132,17 +133,30 @@
 <main id="top">
   <section class="hero hero--statement" data-enter aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text hero__in">
-      <div>
-        <h1 id="hero-h">AI programmer for LCA and EPD data at SUPSI</h1>
-        <p class="hero__lead">Computer engineer with a Master’s in Data Science. At the ISTePS institute I build LLM agents and RAG systems that turn environmental product declarations into data for LCA.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#work">See work history</a></div>
+      <div class="grid grid--top hero__top">
+        <div class="span-7">
+          <img class="hero__avatar" src="foto.jpg" alt="" width="96" height="96" fetchpriority="high">
+          <h1 id="hero-h">AI programmer for LCA and EPD data at SUPSI</h1>
+          <p class="hero__lead">Computer engineer with a Master’s in Data Science. At the ISTePS institute I build LLM agents and RAG systems that turn environmental product declarations into data for LCA.</p>
+          <div class="btn-row"><a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#cv">See work and education</a></div>
+        </div>
+        <figure class="hero__portrait span-5 start-8">
+          <img src="foto.jpg" alt="Portrait of Mattia Bosetti" width="400" height="400" fetchpriority="high" data-source="client" data-subject="portrait of Mattia Bosetti">
+        </figure>
       </div>
-      <dl class="hero__facts">
-        <div><dt>Now</dt><dd>ISTePS, SUPSI, since 2023</dd></div>
-        <div><dt>Master’s</dt><dd>Data Science, 2026</dd></div>
-        <div><dt>Bachelor’s</dt><dd>Computer Engineering, 2023</dd></div>
-        <div><dt>Languages</dt><dd>Italian, English B2</dd></div>
-      </dl>
+      <div class="hero__tools">
+        <p class="t-label">Tools I build with</p>
+        <ul>
+          <li><img class="ic" src="assets/icons/python.svg" alt="" width="40" height="40"><span>Python</span></li>
+          <li><img class="ic ic-tall" src="assets/icons/java.svg" alt="" width="30" height="40"><span>Java and Spring</span></li>
+          <li><img class="ic" src="assets/icons/fastapi.svg" alt="" width="40" height="40"><span>FastAPI</span></li>
+          <li><img class="ic" src="assets/icons/react.svg" alt="" width="40" height="36"><span>React</span></li>
+          <li><img class="ic ic-land" src="assets/icons/docker.svg" alt="" width="40" height="29"><span>Docker and Kubernetes</span></li>
+          <li><img class="ic ic-tall ic-ink" src="assets/icons/ollama.svg" alt="" width="30" height="40"><span>Ollama and vLLM</span></li>
+          <li><img class="ic ic-wide" src="assets/icons/neo4j.svg" alt="" width="40" height="13"><span>Neo4j</span></li>
+          <li><img class="ic" src="assets/icons/gitlab.svg" alt="" width="40" height="39"><span>GitLab and GitHub</span></li>
+        </ul>
+      </div>
     </div></div>
   </section>
 
@@ -174,11 +188,12 @@
     </div>
   </section>
 
-  <section class="section ground-inverse" id="work" aria-labelledby="work-h">
+  <section class="section ground-inverse" id="cv" style="--hm: 2" aria-labelledby="cv-h">
     <div class="wrap">
+      <div class="section-head"><h2 id="cv-h">Work and education, 2020 to now</h2></div>
       <div class="grid grid--top">
-        <div class="span-7 cv-text">
-          <div class="section-head"><h2 id="work-h">Work history, 2021 to now</h2></div>
+        <div class="span-6">
+          <h3 class="cv-sub">Work history</h3>
           <ul class="rows">
             <li><span class="rows__name">Programmer, AI for Sustainability<small>ISTePS institute, SUPSI. LLM agents for EPDs, RAG for LCA.</small></span><span class="rows__value">2023 to now</span></li>
             <li><span class="rows__name"><a href="https://doi.org/10.1007/978-3-032-39395-1_23">Do Multi-agent Systems Make Better Software?</a><small>Co-author. Lecture Notes in Computer Science, Springer.</small></span><span class="rows__value">2026</span></li>
@@ -186,56 +201,20 @@
             <li><span class="rows__name">Software engineer, practice year<small>eXgineering SA, Manno. Cassandra, Solr, Django, Docker.</small></span><span class="rows__value">2021–2022</span></li>
           </ul>
         </div>
-        <figure class="cv-photo span-5 start-8">
-          <img src="foto.jpg" alt="Portrait of Mattia Bosetti" width="400" height="400" loading="lazy" data-source="client" data-subject="portrait of Mattia Bosetti">
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="education" aria-labelledby="education-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="education-h">Education, 2020 to 2026</h2></div>
-      <div class="grid grid--top">
-        <div class="span-7">
-          <ul class="rows">
-          <li><span class="rows__name">MSc in Engineering, Data Science<small class="cv-place">SUPSI, Lugano</small><small>Thesis: “An Advisory Framework for Environmental Product Declarations”</small></span><span class="rows__value">2023–2026</span></li>
-          <li><span class="rows__name">BSc in Computer Engineering<small class="cv-place">SUPSI, Lugano</small><small>Thesis: “Optimization algorithm to determine the best sustainable product”</small></span><span class="rows__value">2020–2023</span></li>
-          <li><span class="rows__name">Exchange semester, Big Data Technologies<small>Saxion University of Applied Sciences, Deventer, NL.</small></span></li>
-          <li><span class="rows__name">Scientific high-school diploma<small>Liceo G. Ferraris, Varese.</small></span><span class="rows__value">76/100</span></li>
-        </ul>
-        </div>
         <div class="span-5 start-8">
-          <h3 class="cv-sub">Languages</h3>
+          <h3 class="cv-sub">Education at SUPSI and Saxion</h3>
           <ul class="rows">
-              <li><span class="rows__name">Italian</span><span class="rows__value">Native</span></li>
-              <li><span class="rows__name">English</span><span class="rows__value">B2</span></li>
-            </ul>
+            <li><span class="rows__name">MSc in Engineering, Data Science<small>SUPSI, Lugano. Thesis: “An Advisory Framework for Environmental Product Declarations”</small></span><span class="rows__value">2023–2026</span></li>
+            <li><span class="rows__name">BSc in Computer Engineering<small>SUPSI, Lugano. Thesis: “Optimization algorithm to determine the best sustainable product”</small></span><span class="rows__value">2020–2023</span></li>
+            <li><span class="rows__name">Exchange semester, Big Data Technologies<small>Saxion University of Applied Sciences, Deventer, NL.</small></span></li>
+            <li><span class="rows__name">Scientific high-school diploma<small>Liceo G. Ferraris, Varese.</small></span><span class="rows__value">76/100</span></li>
+          </ul>
+          <h3 class="cv-sub cv-sub--next">Italian and English levels</h3>
+          <ul class="rows">
+            <li><span class="rows__name">Italian</span><span class="rows__value">Native</span></li>
+            <li><span class="rows__name">English</span><span class="rows__value">B2</span></li>
+          </ul>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="links" aria-labelledby="links-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="links-h">Tools and public profiles</h2></div>
-      <p class="t-label">Tools I build with</p>
-      <div class="ic-grid ic-grid--mosaic ic-grid--cols-4">
-        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/python.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">Python</div><div class="ic-cell__meta">Agents, RAG, scikit-learn</div></div></div>
-        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-tall" src="assets/icons/java.svg" alt="" loading="lazy" width="30" height="40"></span><div><div class="ic-cell__name">Java and Spring</div><div class="ic-cell__meta">REST back ends</div></div></div>
-        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/fastapi.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">FastAPI</div><div class="ic-cell__meta">REST APIs</div></div></div>
-        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/react.svg" alt="" loading="lazy" width="40" height="36"></span><div><div class="ic-cell__name">React</div><div class="ic-cell__meta">Front ends</div></div></div>
-        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-land" src="assets/icons/docker.svg" alt="" loading="lazy" width="40" height="29"></span><div><div class="ic-cell__name">Docker and Kubernetes</div><div class="ic-cell__meta">Containers and clusters</div></div></div>
-        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-tall ic-ink" src="assets/icons/ollama.svg" alt="" loading="lazy" width="30" height="40"></span><div><div class="ic-cell__name">Ollama and vLLM</div><div class="ic-cell__meta">Local LLMs</div></div></div>
-        <div class="ic-cell"><span class="ic-tile ic-tile--40 ic-tile--wide"><img class="ic ic-40 ic-wide" src="assets/icons/neo4j.svg" alt="" loading="lazy" width="40" height="13"></span><div><div class="ic-cell__name">Neo4j</div><div class="ic-cell__meta">Graph database</div></div></div>
-        <div class="ic-cell"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/gitlab.svg" alt="" loading="lazy" width="40" height="39"></span><div><div class="ic-cell__name">GitLab and GitHub</div><div class="ic-cell__meta">Team work with Git</div></div></div>
-      </div>
-      <p class="t-label">Profiles</p>
-      <div class="ic-grid ic-grid--mosaic ic-grid--cols-4">
-        <a class="ic-cell" href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/googlescholar.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">Google Scholar</div><div class="ic-cell__meta">Papers and citations</div></div></a>
-        <a class="ic-cell" href="https://orcid.org/0009-0006-8725-4557"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/orcid.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">ORCID</div><div class="ic-cell__meta">0009-0006-8725-4557</div></div></a>
-        <a class="ic-cell" href="https://www.linkedin.com/in/mattia-bosetti-a93572223/"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/linkedin.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">LinkedIn</div><div class="ic-cell__meta">Work history</div></div></a>
-        <a class="ic-cell" href="https://github.com/bossforcoding"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-ink" src="assets/icons/github.svg" alt="" loading="lazy" width="40" height="39"></span><div><div class="ic-cell__name">GitHub</div><div class="ic-cell__meta">Code</div></div></a>
       </div>
     </div>
   </section>
@@ -256,7 +235,7 @@
           <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
           <p class="footer__lede">Programmer and researcher at ISTePS, SUPSI, Lugano.</p>
         </div>
-        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#research">Research</a></li><li><a href="#work">Work</a></li><li><a href="#education">Education</a></li><li><a href="#links">Tools</a></li></ul></div>
+        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#research">Research</a></li><li><a href="#cv">Work and education</a></li><li><a href="#top">Tools</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Papers</h3><ul><li><a href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ">Google Scholar</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">ResearchGate</a></li><li><a href="https://orcid.org/0009-0006-8725-4557">ORCID</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="https://www.linkedin.com/in/mattia-bosetti-a93572223/">LinkedIn</a></li><li><a href="https://github.com/bossforcoding">GitHub</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:mattia.bosetti.15@gmail.com">Email</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">Message on ResearchGate</a></li></ul></div>

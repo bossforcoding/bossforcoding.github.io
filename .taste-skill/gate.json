@@ -1,21 +1,39 @@
 {
- "start": "2026-11-30T17:04:45.924Z",
- "round": 0,
+ "start": "2026-12-01T06:58:13.567Z",
+ "round": 3,
  "idle": 0,
  "errors": 0,
- "status": "pass",
+ "status": "open",
  "history": [
   {
-   "at": "2026-11-30T17:29:44.889Z",
+   "at": "2026-12-01T06:59:38.658Z",
    "mode": "manual",
-   "status": "pass",
-   "fails": 0,
-   "round": 0,
+   "status": "fail",
+   "fails": 2,
+   "round": 1,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-11-30T17:30:58.604Z",
+   "at": "2026-12-01T07:01:09.668Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 1,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-01T07:02:39.947Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 1,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-01T07:03:40.467Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
@@ -32,17 +50,21 @@
   "category": "AI programmer",
   "primary": "Email Mattia",
   "rounds": 3,
-  "start": "2026-11-30T17:04:45.924Z",
+  "start": "2026-12-01T06:58:13.567Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "fp": "454e337efaab867a",
+ "roundKey": "665f4fc18e4079f2:5e32c73a",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "665f4fc18e4079f2",
  "page": "index.html",
  "found": {
   "fails": [
    {
     "check": "no-visual",
-    "where": "section#education \"Education, 2020 to 2026\"",
+    "where": "section#cv \"Work and education, 2020 to now\"",
     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
     "widths": [
@@ -54,24 +76,39 @@
      "no-visual"
     ],
     "wheres": [
-     "section#education \"Education, 2020 to 2026\""
+     "section#cv \"Work and education, 2020 to now\""
     ]
    },
    {
-    "check": "no-visual",
-    "where": "section#links \"Tools and public profiles\"",
-    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "check": "copy-headings",
+    "where": "div.wrap > div.grid.grid--top > div.span-5.start-8 > h3.cv-sub:nth-of-type(1) \"Education at SUPSI and Saxion\"",
+    "msg": "\"Education at SUPSI and Saxion\" names no product, part, place or section (2 headings like it; at most one brand line per page) (and 1 more like it: \"Italian and English leve\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
     "widths": [
-     1440,
-     390
+     1440
     ],
     "from": "consistency",
     "ids": [
-     "no-visual"
+     "copy-headings"
     ],
     "wheres": [
-     "section#links \"Tools and public profiles\""
+     "div.wrap > div.grid.grid--top > div.span-5.start-8 > h3.cv-sub:nth-of-type(1) \"Education at SUPSI and Saxion\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\"",
+    "msg": "1 text block starts on a left line at x 116, 36px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\""
     ]
    },
    {
@@ -88,38 +125,6 @@
     ],
     "wheres": [
      "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\""
-    ]
-   },
-   {
-    "check": "no-visual",
-    "where": "section#work \"Work history, 2021 to now\"",
-    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
-    "widths": [
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "no-visual"
-    ],
-    "wheres": [
-     "section#work \"Work history, 2021 to now\""
-    ]
-   },
-   {
-    "check": "section-gaps",
-    "where": "main#top > section.hero.hero--statement / section#research",
-    "msg": "491px between these sections, +85% against the median 266px",
-    "fix": "use one gap between sections (all within 25% of each other)",
-    "widths": [
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "section-gaps"
-    ],
-    "wheres": [
-     "main#top > section.hero.hero--statement / section#research"
     ]
    }
   ],
@@ -146,33 +151,22 @@
     "from": "consistency"
    },
    {
-    "check": "copy-headings",
-    "where": "h2#links-h \"Tools and public profiles\"",
-    "msg": "\"Tools and public profiles\" names no product, part, place or section (the one brand line a page may have)",
-    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "check": "links",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Profiles\"",
+    "msg": "\"Profiles\" goes to #contact, in the footer",
+    "fix": "point every link at a real section, page or file",
     "widths": [
      1440
     ],
     "from": "consistency"
    },
    {
-    "check": "section-gaps",
-    "where": "main#top > section.hero.hero--statement / section#research",
-    "msg": "183px between these sections, -45% against the median 333px",
-    "fix": "use one gap between sections (all within 25% of each other)",
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Profiles\"",
+    "msg": "\"Profiles\" opens a section headed \"Write about research or a project\"",
+    "fix": "name each nav link after the heading of the section it opens",
     "widths": [
      1440
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "section-gaps",
-    "where": "section#work / section#education",
-    "msg": "449px between these sections, +35% against the median 333px of gaps at a change of ground",
-    "fix": "use one gap between sections (all within 25% of each other)",
-    "widths": [
-     1440,
-     390
     ],
     "from": "consistency"
    },
@@ -189,7 +183,7 @@
    {
     "check": "nav-current",
     "where": "header.nav.nav--split",
-    "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
     "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
     "widths": [
      1440
@@ -207,27 +201,54 @@
     "from": "consistency"
    },
    {
-    "check": "section-air",
-    "where": "section#work \"Work history, 2021 to now Programmer, AI\"",
-    "msg": "the content fills 50.1% of the section's height (451 of 900px): 55% or more (40% WARN) (SR-3)",
-    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--statement / section#research",
+    "msg": "118px between these sections, -51% against the median 240px",
+    "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
-     1440
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#cv / footer#contact",
+    "msg": "361px between these sections, +51% against the median 240px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
     ],
     "from": "consistency"
    }
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 95,
+   "consistency": 82,
    "layout": 3
   }
  },
- "open": [],
+ "open": [
+  {
+   "check": "copy-headings",
+   "where": "div.wrap > div.grid.grid--top > div.span-5.start-8 > h3.cv-sub:nth-of-type(1) \"Education at SUPSI and Saxion\"",
+   "msg": "\"Education at SUPSI and Saxion\" names no product, part, place or section (2 headings like it; at most one brand line per page) (and 1 more like it: \"Italian and English leve\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "div.wrap > div.grid.grid--top > div.span-5.start-8 > h3.cv-sub:nth-of-type(1) \"Education at SUPSI and Saxion\""
+   ]
+  }
+ ],
  "waived": [
   {
    "check": "no-visual",
-   "where": "section#education \"Education, 2020 to 2026\"",
+   "where": "section#cv \"Work and education, 2020 to now\"",
    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
    "widths": [
@@ -239,27 +260,26 @@
     "no-visual"
    ],
    "wheres": [
-    "section#education \"Education, 2020 to 2026\""
+    "section#cv \"Work and education, 2020 to now\""
    ],
-   "reason": "a CV's education list is a specs-style table; no real photograph of the SUPSI DTI campus exists under a free licence and a stand-in would misrepresent the school"
+   "reason": "a CV's work and education list is a specs-style table; the portrait now leads the hero, and no free photograph of the SUPSI DTI campus exists"
   },
   {
-   "check": "no-visual",
-   "where": "section#links \"Tools and public profiles\"",
-   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "check": "container-edges",
+   "where": "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\"",
+   "msg": "1 text block starts on a left line at x 116, 36px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
    "widths": [
-    1440,
-    390
+    1440
    ],
    "from": "consistency",
    "ids": [
-    "no-visual"
+    "container-edges"
    ],
    "wheres": [
-    "section#links \"Tools and public profiles\""
+    "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\""
    ],
-   "reason": "the section's picture is the real full-colour tool and profile icons (sections.md section 1 lists real icons as a section's visual)"
+   "reason": "each tool name follows its own real icon inline in a chip row; the row itself starts on the container's left"
   },
   {
    "check": "scroll-reveal",
@@ -277,42 +297,9 @@
     "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\""
    ],
    "reason": "the kit's diagram.js lights its core node when on screen; the diagram is held still (pulse none, data-dg-still) and no page script adds motion"
-  },
-  {
-   "check": "no-visual",
-   "where": "section#work \"Work history, 2021 to now\"",
-   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "no-visual"
-   ],
-   "wheres": [
-    "section#work \"Work history, 2021 to now\""
-   ],
-   "reason": "on the phone the portrait is hidden so the work list fits one screen; on desktop the portrait is this section's picture"
-  },
-  {
-   "check": "section-gaps",
-   "where": "main#top > section.hero.hero--statement / section#research",
-   "msg": "491px between these sections, +85% against the median 266px",
-   "fix": "use one gap between sections (all within 25% of each other)",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "section-gaps"
-   ],
-   "wheres": [
-    "main#top > section.hero.hero--statement / section#research"
-   ],
-   "reason": "the statement hero is exactly one phone screen by design and its facts are hidden under 640px by layout.css, which leaves its foot empty"
   }
  ],
  "warnCount": 9,
- "at": "2026-11-30T17:29:44.890Z"
+ "at": "2026-12-01T07:02:39.947Z",
+ "openTold": true
 }
