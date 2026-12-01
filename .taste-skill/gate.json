@@ -1,21 +1,39 @@
 {
- "start": "2026-12-01T10:07:12.353Z",
- "round": 0,
+ "start": "2026-12-01T12:03:22.565Z",
+ "round": 3,
  "idle": 0,
  "errors": 0,
- "status": "pass",
+ "status": "open",
  "history": [
   {
-   "at": "2026-12-01T10:09:06.195Z",
+   "at": "2026-12-01T12:05:17.439Z",
    "mode": "manual",
-   "status": "pass",
-   "fails": 0,
-   "round": 0,
+   "status": "fail",
+   "fails": 3,
+   "round": 1,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T10:09:13.301Z",
+   "at": "2026-12-01T12:07:18.471Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 1,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-01T12:09:22.528Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 1,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-01T12:09:58.025Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
@@ -32,11 +50,15 @@
   "category": "AI programmer",
   "primary": "Email Mattia",
   "rounds": 3,
-  "start": "2026-12-01T10:07:12.353Z",
+  "start": "2026-12-01T12:03:22.565Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "fp": "4154b6b79adf3cb5",
+ "roundKey": "12d3a665f0620ac0:791ae7ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "12d3a665f0620ac0",
  "page": "index.html",
  "found": {
   "fails": [
@@ -72,6 +94,39 @@
     ],
     "wheres": [
      "section#skills \"Programmer skills and languages\""
+    ]
+   },
+   {
+    "check": "cta",
+    "where": "main#top > section.hero.hero--statement",
+    "msg": "the hero has no button (the nav's does not count)",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cta"
+    ],
+    "wheres": [
+     "main#top > section.hero.hero--statement"
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "div.hero__tools > ul > li:nth-of-type(4) > span \"React\"",
+    "msg": "left edge at 519px, 4px off a common edge of its section at 515px (4 elements, like dd)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div.hero__tools > ul > li:nth-of-type(4) > span \"React\""
     ]
    },
    {
@@ -174,16 +229,6 @@
     "from": "consistency"
    },
    {
-    "check": "action-repeat",
-    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"email mattia\"",
-    "msg": "\"email mattia\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
-    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "no-visual",
     "where": "section#master \"Master’s thesis on EPD data for LCA\"",
     "msg": "pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)",
@@ -274,6 +319,16 @@
     "from": "consistency"
    },
    {
+    "check": "orphan",
+    "where": "div.span-7 > dl.hero-cv > div:nth-of-type(2) > dd \"MSc Data Science, SUPSI, 2026 BSc Comput\"",
+    "msg": "its last line holds only \"2023\"",
+    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "photo-weight",
     "where": "div.wrap > div.grid.grid--top > figure.cv-photo.span-5 > img \"photo-f127932941.jpg\"",
     "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: photo-f127932941.jpg is 1280px (336 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
@@ -286,11 +341,28 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 111,
+   "consistency": 112,
    "layout": 3
   }
  },
- "open": [],
+ "open": [
+  {
+   "check": "off-grid",
+   "where": "div.hero__tools > ul > li:nth-of-type(4) > span \"React\"",
+   "msg": "left edge at 519px, 4px off a common edge of its section at 515px (4 elements, like dd)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div.hero__tools > ul > li:nth-of-type(4) > span \"React\""
+   ]
+  }
+ ],
  "waived": [
   {
    "check": "no-visual",
@@ -329,6 +401,24 @@
    "reason": "a CV's skills table; each row carries the real icons of its tools, which is the section's picture"
   },
   {
+   "check": "cta",
+   "where": "main#top > section.hero.hero--statement",
+   "msg": "the hero has no button (the nav's does not count)",
+   "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cta"
+   ],
+   "wheres": [
+    "main#top > section.hero.hero--statement"
+   ],
+   "reason": "The owner asked to remove the hero buttons: the hero shows a short CV summary, the email action stays in the fixed nav and in the closing contact section"
+  },
+  {
    "check": "container-edges",
    "where": "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\"",
    "msg": "1 text block starts on a left line at x 116, 36px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
@@ -347,5 +437,6 @@
   }
  ],
  "warnCount": 19,
- "at": "2026-12-01T10:09:06.195Z"
+ "at": "2026-12-01T12:09:22.528Z",
+ "openTold": true
 }

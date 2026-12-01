@@ -73,6 +73,13 @@
   .hero__portrait { margin: 0; display: flex; justify-content: flex-end; align-items: flex-start; }
   .hero__portrait img { width: 100%; max-width: 400px; height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: var(--r-lg); }
   .hero__avatar { display: none; }
+  .hero-cv { margin: var(--s-6) 0 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--s-4) var(--gutter); }
+  .hero-cv > div:nth-child(odd) { grid-column: 1 / span 4; }
+  .hero-cv > div:nth-child(even) { grid-column: 5 / -1; }
+  @media (max-width: 1023px) { .hero-cv { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hero-cv > div:nth-child(n) { grid-column: auto; } }
+  .hero-cv > div { border-top: 1px solid var(--line); padding-top: var(--s-3); }
+  .hero-cv dt { font-size: var(--t-small); color: var(--muted); margin: 0 0 var(--s-1); }
+  .hero-cv dd { margin: 0; font-weight: 500; font-size: var(--t-small); line-height: 1.45; }
   .hero__tools { margin-top: var(--s-7); padding-top: var(--s-5); border-top: 1px solid var(--line); }
   .hero__tools .t-label { margin: 0 0 var(--s-4); color: var(--muted); }
   .hero__tools ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-6); }
@@ -125,11 +132,14 @@
   @media (min-width: 640px) and (max-width: 1023px) {
     #master .frame--split { min-height: 340px; }
     #profiles .ic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .hero__portrait img { max-width: 300px; }
+    .hero__top > .span-7 { grid-column: 1 / span 8; }
+    .hero__top > .hero__portrait { grid-column: 9 / -1; }
+    .hero__portrait img { max-width: none; }
   }
   @media (max-width: 639px) {
     .hero__portrait { display: none; }
-    .hero__avatar { display: block; width: 96px; height: 96px; border-radius: 50%; object-fit: cover; margin-bottom: var(--s-5); }
+    .hero__avatar { display: block; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; margin-bottom: var(--s-4); }
+    .hero-cv { margin-top: var(--s-5); row-gap: var(--s-3); }
     .hero__tools { margin-top: var(--s-5); }
     .hero__tools li span { display: none; }
     .hero__tools ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--s-2); justify-items: center; }
@@ -175,7 +185,12 @@
           <img class="hero__avatar" src="foto.jpg" alt="" width="96" height="96" fetchpriority="high">
           <h1 id="hero-h">AI programmer for LCA and EPD data at SUPSI</h1>
           <p class="hero__lead">Computer engineer with a Master’s in Data Science. At the ISTePS institute I build LLM agents and RAG systems that turn environmental product declarations into data for LCA.</p>
-          <div class="btn-row"><a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"></path><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"></path></svg></a><a class="btn btn--secondary" href="#experience">See work history</a></div>
+          <dl class="hero-cv">
+            <div><dt>Now</dt><dd>Programmer, ISTePS institute, SUPSI</dd></div>
+            <div><dt>Education</dt><dd>MSc Data Science, SUPSI, 2026<br>BSc Computer Engineering, SUPSI, 2023</dd></div>
+            <div><dt>Exchange</dt><dd>Saxion University, Deventer</dd></div>
+            <div><dt>Languages</dt><dd>Italian, native<br>English, B2</dd></div>
+          </dl>
         </div>
         <figure class="hero__portrait span-5 start-8">
           <img src="foto.jpg" alt="Portrait of Mattia Bosetti" width="400" height="400" fetchpriority="high" data-source="client" data-subject="portrait of Mattia Bosetti">

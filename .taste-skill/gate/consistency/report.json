@@ -1,7 +1,7 @@
 {
  "page": "/home/boss/Projects/links-page/index.html",
  "url": "http://127.0.0.1:5200/index.html",
- "at": "2026-12-01T10:07:12.638Z",
+ "at": "2026-12-01T12:07:27.578Z",
  "out": "/home/boss/Projects/links-page/.taste-skill/gate/consistency",
  "widths": [
   {
@@ -18,7 +18,7 @@
      "text": "Work history in detail",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 2,
-     "crop": "1440-05-no-visual.jpg",
+     "crop": "1440-07-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -28,8 +28,28 @@
      "text": "Programmer skills and languages",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 6,
-     "crop": "1440-10-no-visual.jpg",
+     "crop": "1440-12-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main#top > section.hero.hero--statement",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "1440-01-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "div.hero__tools > ul > li:nth-of-type(4) > span",
+     "text": "React",
+     "stop": 0,
+     "msg": "left edge at 519px, 4px off a common edge of its section at 515px (4 elements, like dd)",
+     "crop": "1440-02-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
     },
     {
      "check": "copy-headline",
@@ -38,7 +58,7 @@
      "text": "AI programmer for LCA and EPD data at SUPSI",
      "msg": "the h1 has 9 words (2 to 8 read at a glance)",
      "stop": 0,
-     "crop": "1440-01-copy-headline.jpg",
+     "crop": "1440-03-copy-headline.jpg",
      "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words"
     },
     {
@@ -48,7 +68,7 @@
      "text": "",
      "stop": 3,
      "msg": "213px between these sections, -32% against the median 311px of gaps at a change of ground",
-     "crop": "1440-06-section-gaps.jpg",
+     "crop": "1440-08-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -58,7 +78,7 @@
      "text": "",
      "stop": 5,
      "msg": "191px between these sections, -39% against the median 311px of gaps at a change of ground",
-     "crop": "1440-08-section-gaps.jpg",
+     "crop": "1440-10-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -68,7 +88,7 @@
      "text": "",
      "stop": 4,
      "msg": "uneven space at the edge of a band: 254px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "1440-07-section-gaps.jpg",
+     "crop": "1440-09-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -78,7 +98,7 @@
      "text": "",
      "stop": 5,
      "msg": "uneven space at the edge of a band: 116px outside its edge, 75px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "1440-09-section-gaps.jpg",
+     "crop": "1440-11-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -97,7 +117,7 @@
      "text": "Theses",
      "msg": "\"Theses\" opens a section headed \"Master’s thesis on EPD data for LCA\"",
      "stop": 0,
-     "crop": "1440-02-nav-labels.jpg",
+     "crop": "1440-04-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
     },
     {
@@ -107,7 +127,7 @@
      "text": "Mattia Bosetti",
      "msg": "\"Mattia Bosetti\" opens a section headed \"AI programmer for LCA and EPD data at SUPSI\"",
      "stop": 0,
-     "crop": "1440-03-nav-labels.jpg",
+     "crop": "1440-05-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
     },
     {
@@ -117,18 +137,8 @@
      "text": "",
      "stop": 1,
      "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
-     "crop": "1440-04-nav-current.jpg",
+     "crop": "1440-06-nav-current.jpg",
      "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls"
-    },
-    {
-     "check": "action-repeat",
-     "sev": "WARN",
-     "sel": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary",
-     "text": "email mattia",
-     "stop": 13,
-     "msg": "\"email mattia\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
-     "crop": "1440-11-action-repeat.jpg",
-     "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once"
     },
     {
      "check": "container-edges",
@@ -157,7 +167,7 @@
      "text": "Work history in detail",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 3,
-     "crop": "390-01-no-visual.jpg",
+     "crop": "390-03-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -167,8 +177,18 @@
      "text": "Programmer skills and languages",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 10,
-     "crop": "390-10-no-visual.jpg",
+     "crop": "390-12-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main#top > section.hero.hero--statement",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "390-01-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
      "check": "no-visual",
@@ -177,7 +197,7 @@
      "text": "Master’s thesis on EPD data for LCA",
      "msg": "pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)",
      "stop": 5,
-     "crop": "390-04-no-visual.jpg",
+     "crop": "390-06-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -187,7 +207,7 @@
      "text": "Bachelor’s thesis and education history",
      "msg": "pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)",
      "stop": 7,
-     "crop": "390-07-no-visual.jpg",
+     "crop": "390-09-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -197,7 +217,7 @@
      "text": "Work history in detail",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 3,
-     "crop": "390-02-cta.jpg",
+     "crop": "390-04-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -207,7 +227,7 @@
      "text": "Master’s thesis on EPD data for LCA",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 5,
-     "crop": "390-05-cta.jpg",
+     "crop": "390-07-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -217,7 +237,7 @@
      "text": "Bachelor’s thesis and education history",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 8,
-     "crop": "390-08-cta.jpg",
+     "crop": "390-10-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -227,7 +247,7 @@
      "text": "Programmer skills and languages",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 10,
-     "crop": "390-11-cta.jpg",
+     "crop": "390-13-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -237,7 +257,7 @@
      "text": "",
      "stop": 18,
      "msg": "206px between these sections, -51% against the median 422px of gaps at a change of ground",
-     "crop": "390-13-section-gaps.jpg",
+     "crop": "390-15-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -247,7 +267,7 @@
      "text": "",
      "stop": 4,
      "msg": "uneven space at the edge of a band: 94px outside its edge, 373px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "390-03-section-gaps.jpg",
+     "crop": "390-05-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -257,7 +277,7 @@
      "text": "",
      "stop": 11,
      "msg": "uneven space at the edge of a band: 328px outside its edge, 94px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
-     "crop": "390-12-section-gaps.jpg",
+     "crop": "390-14-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -268,7 +288,17 @@
      "msg": "stacked at this width, the visual starts 15px under the text and buttons above it (\"Master’s thesis on EPD data fo\"): it reads glued to them",
      "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
      "stop": 6,
-     "crop": "390-06-proximity.jpg"
+     "crop": "390-08-proximity.jpg"
+    },
+    {
+     "check": "orphan",
+     "sev": "WARN",
+     "sel": "div.span-7 > dl.hero-cv > div:nth-of-type(2) > dd",
+     "text": "MSc Data Science, SUPSI, 2026 BSc Computer Engin",
+     "msg": "its last line holds only \"2023\"",
+     "stop": 0,
+     "crop": "390-02-orphan.jpg",
+     "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word"
     },
     {
      "check": "photo-weight",
@@ -278,7 +308,7 @@
      "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: photo-f127932941.jpg is 1280px (336 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
      "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
      "stop": 8,
-     "crop": "390-09-photo-weight.jpg"
+     "crop": "390-11-photo-weight.jpg"
     }
    ],
    "glAsked": 0
@@ -318,7 +348,7 @@
   "findings": []
  },
  "counts": {
-  "FAIL": 5,
+  "FAIL": 8,
   "WARN": 21
  },
  "checks": {
@@ -367,7 +397,7 @@
   "button-shape": "PASS",
   "same-action": "PASS",
   "button-picture": "PASS",
-  "cta": "WARN",
+  "cta": "FAIL",
   "pricing-tiers": "PASS",
   "copy-headline": "WARN",
   "copy-fact": "PASS",
@@ -377,7 +407,7 @@
   "heading-scale": "PASS",
   "stagger": "PASS",
   "top-stagger": "PASS",
-  "off-grid": "PASS",
+  "off-grid": "FAIL",
   "col-edge": "PASS",
   "right-edge": "PASS",
   "centre-axis": "PASS",
@@ -401,7 +431,7 @@
   "label-centre": "PASS",
   "fake-button": "PASS",
   "stranded-action": "PASS",
-  "orphan": "PASS",
+  "orphan": "WARN",
   "unit-break": "PASS",
   "tab-wrap": "PASS",
   "effects-fit": "PASS",
@@ -460,7 +490,7 @@
   "lang": "PASS",
   "page-meta": "PASS",
   "share-meta": "PASS",
-  "action-repeat": "WARN",
+  "action-repeat": "PASS",
   "map-link": "PASS",
   "open-now": "PASS",
   "assumed": "PASS",

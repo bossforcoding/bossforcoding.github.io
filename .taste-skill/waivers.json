@@ -1,17 +1,22 @@
 [
- {
-  "check": "container-edges",
-  "target": "div.hero__tools > ul > li",
-  "reason": "each tool name follows its own real icon inline in a chip row; the row itself starts on the container's left"
- },
- {
-  "check": "no-visual",
-  "target": "section#experience",
-  "reason": "a CV's work list; each job carries the real icons of the tools it used, and no true photograph of these workplaces exists under a free licence"
- },
- {
-  "check": "no-visual",
-  "target": "section#skills",
-  "reason": "a CV's skills table; each row carries the real icons of its tools, which is the section's picture"
- }
+  {
+    "check": "container-edges",
+    "target": "div.hero__tools > ul > li",
+    "reason": "each tool name follows its own real icon inline in a chip row; the row itself starts on the container's left"
+  },
+  {
+    "check": "no-visual",
+    "target": "section#experience",
+    "reason": "a CV's work list; each job carries the real icons of the tools it used, and no true photograph of these workplaces exists under a free licence"
+  },
+  {
+    "check": "no-visual",
+    "target": "section#skills",
+    "reason": "a CV's skills table; each row carries the real icons of its tools, which is the section's picture"
+  },
+  {
+    "check": "cta",
+    "target": "main#top > section.hero.hero--statement",
+    "reason": "The owner asked to remove the hero buttons: the hero shows a short CV summary, the email action stays in the fixed nav and in the closing contact section"
+  }
 ]
