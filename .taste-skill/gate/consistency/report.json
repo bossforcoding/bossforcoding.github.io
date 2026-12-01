@@ -1,13 +1,13 @@
 {
  "page": "/home/boss/Projects/links-page/index.html",
  "url": "http://127.0.0.1:5200/index.html",
- "at": "2026-12-01T07:01:14.732Z",
+ "at": "2026-12-01T07:37:43.537Z",
  "out": "/home/boss/Projects/links-page/.taste-skill/gate/consistency",
  "widths": [
   {
    "width": 1440,
    "height": 900,
-   "screens": 6,
+   "screens": 7,
    "held": 0,
    "errors": [],
    "findings": [
@@ -18,18 +18,8 @@
      "text": "Work and education, 2020 to now",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 4,
-     "crop": "1440-08-no-visual.jpg",
+     "crop": "1440-05-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
-    },
-    {
-     "check": "copy-headings",
-     "sev": "FAIL",
-     "sel": "div.wrap > div.grid.grid--top > div.span-5.start-8 > h3.cv-sub:nth-of-type(1)",
-     "text": "Education at SUPSI and Saxion",
-     "msg": "\"Education at SUPSI and Saxion\" names no product, part, place or section (2 headings like it; at most one brand line per page) (and 1 more like it: \"Italian and English leve\")",
-     "stop": 3,
-     "crop": "1440-07-copy-headings.jpg",
-     "fix": "name the thing in every heading: the product, a part, the place or a section noun"
     },
     {
      "check": "scroll-reveal",
@@ -38,7 +28,7 @@
      "text": "Python and Java back ends with FastAPI and Sprin",
      "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
      "stop": 2,
-     "crop": "1440-06-scroll-reveal.jpg",
+     "crop": "1440-04-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
@@ -52,24 +42,24 @@
      "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words"
     },
     {
-     "check": "links",
+     "check": "section-gaps",
      "sev": "WARN",
-     "sel": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link",
-     "text": "Profiles",
-     "msg": "\"Profiles\" goes to #contact, in the footer",
-     "stop": 0,
-     "crop": "1440-02-links.jpg",
-     "fix": "point every link at a real section, page or file"
+     "sel": "section#profiles / footer#contact",
+     "text": "",
+     "stop": 5,
+     "msg": "311px between these sections, +32% against the median 235px of gaps at a change of ground",
+     "crop": "1440-06-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
-     "check": "nav-labels",
+     "check": "section-gaps",
      "sev": "WARN",
-     "sel": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link",
-     "text": "Profiles",
-     "msg": "\"Profiles\" opens a section headed \"Write about research or a project\"",
-     "stop": 0,
-     "crop": "1440-03-nav-labels.jpg",
-     "fix": "name each nav link after the heading of the section it opens"
+     "sel": "section#profiles / footer#contact",
+     "text": "",
+     "stop": 5,
+     "msg": "uneven space at the edge of a band: 195px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "1440-07-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
      "check": "nav-labels",
@@ -78,7 +68,7 @@
      "text": "Mattia Bosetti",
      "msg": "\"Mattia Bosetti\" opens a section headed \"AI programmer for LCA and EPD data at SUPSI\"",
      "stop": 0,
-     "crop": "1440-04-nav-labels.jpg",
+     "crop": "1440-02-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
     },
     {
@@ -88,7 +78,7 @@
      "text": "",
      "stop": 1,
      "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
-     "crop": "1440-05-nav-current.jpg",
+     "crop": "1440-03-nav-current.jpg",
      "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls"
     },
     {
@@ -96,9 +86,9 @@
      "sev": "WARN",
      "sel": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary",
      "text": "email mattia",
-     "stop": 7,
+     "stop": 8,
      "msg": "\"email mattia\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
-     "crop": "1440-09-action-repeat.jpg",
+     "crop": "1440-08-action-repeat.jpg",
      "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once"
     },
     {
@@ -117,7 +107,7 @@
   {
    "width": 390,
    "height": 844,
-   "screens": 9,
+   "screens": 10,
    "held": 0,
    "errors": [],
    "findings": [
@@ -129,6 +119,16 @@
      "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on div.dg-node.dg-node--core",
      "stop": 2,
      "crop": "390-02-scroll-reveal.jpg",
+     "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
+    },
+    {
+     "check": "scroll-reveal",
+     "sev": "FAIL",
+     "sel": "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a",
+     "text": "Email",
+     "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+     "stop": 9,
+     "crop": "390-06-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
@@ -152,23 +152,33 @@
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
+     "check": "cta",
+     "sev": "WARN",
+     "sel": "section#cv",
+     "text": "Work and education, 2020 to now",
+     "msg": "a section over 1.5 screens long with no link or button in it",
+     "stop": 5,
+     "crop": "390-05-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
      "check": "section-gaps",
      "sev": "WARN",
      "sel": "main#top > section.hero.hero--statement / section#research",
      "text": "",
      "stop": 1,
-     "msg": "118px between these sections, -51% against the median 240px",
+     "msg": "118px between these sections, -43% against the median 206px",
      "crop": "390-01-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
      "check": "section-gaps",
      "sev": "WARN",
-     "sel": "section#cv / footer#contact",
+     "sel": "section#cv / section#profiles",
      "text": "",
-     "stop": 10,
-     "msg": "361px between these sections, +51% against the median 240px",
-     "crop": "390-05-section-gaps.jpg",
+     "stop": 11,
+     "msg": "303px between these sections, +47% against the median 206px of gaps at a change of ground",
+     "crop": "390-07-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     }
    ],
@@ -188,7 +198,7 @@
  ],
  "shaders": 0,
  "hidden": {
-  "screens": 10,
+  "screens": 12,
   "quick": true
  },
  "sweep": {
@@ -210,7 +220,7 @@
  },
  "counts": {
   "FAIL": 5,
-  "WARN": 10
+  "WARN": 11
  },
  "checks": {
   "assets": "PASS",
@@ -258,11 +268,11 @@
   "button-shape": "PASS",
   "same-action": "PASS",
   "button-picture": "PASS",
-  "cta": "PASS",
+  "cta": "WARN",
   "pricing-tiers": "PASS",
   "copy-headline": "WARN",
   "copy-fact": "PASS",
-  "copy-headings": "FAIL",
+  "copy-headings": "PASS",
   "copy-buttons": "PASS",
   "copy-actions": "PASS",
   "heading-scale": "PASS",
@@ -280,7 +290,7 @@
   "section-gaps": "WARN",
   "proximity": "PASS",
   "hole": "PASS",
-  "links": "WARN",
+  "links": "PASS",
   "forms": "not checked",
   "photo-upscale": "PASS",
   "photo-set": "PASS",

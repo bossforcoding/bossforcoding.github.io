@@ -81,11 +81,16 @@
   #cv .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
   #cv .rows > li { padding-block: var(--s-4); }
   #cv .rows > li:first-child { padding-top: 0; }
-  #cv .rows__name a { color: inherit; }
+  #profiles .rows__name a { color: inherit; }
+  #profiles .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
+  #profiles .profiles-paper { margin-bottom: var(--s-7); }
+  #profiles .profiles-paper > li { border: 0; padding-bottom: 0; }
+  @media (min-width: 640px) { #profiles .ic-cell { padding: var(--s-7) var(--s-6); } }
   #cv .cv-sub { font-size: var(--t-card); font-weight: 500; margin: 0 0 var(--s-4); }
   #cv .cv-sub--next { margin-top: var(--s-6); }
   @media (min-width: 640px) and (max-width: 1023px) {
     #research .frame--split { min-height: 340px; }
+    #profiles .ic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero__portrait img { max-width: 300px; }
     #cv .grid > .span-6 { grid-column: 1 / span 7; }
     #cv .grid > .span-5 { grid-column: 8 / -1; }
@@ -95,10 +100,12 @@
     .hero__avatar { display: block; width: 96px; height: 96px; border-radius: 50%; object-fit: cover; margin-bottom: var(--s-5); }
     .hero__tools { margin-top: var(--s-5); }
     .hero__tools li span { display: none; }
-    .hero__tools ul { gap: var(--s-4); }
-    #cv .rows > li { padding-block: var(--s-3); grid-template-columns: minmax(0, 1fr); }
+    .hero__tools ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--s-2); justify-items: center; }
+    .hero__tools li { min-width: 0; }
+    .hero__tools img { height: auto; max-height: 26px; max-width: 100%; }
+    #cv .rows > li { padding-block: var(--s-5); grid-template-columns: minmax(0, 1fr); }
     #cv .rows__value { grid-column: 1; grid-row: auto; order: -1; text-align: left; max-width: none; font-size: var(--t-small); color: var(--muted); }
-    #cv .span-5 { margin-top: var(--s-6); }
+    #cv .span-5 { margin-top: var(--s-8); }
     .closing__links .footer__col--page, .closing__links .grid > .span-4 { display: none; }
   }
 </style>
@@ -116,7 +123,7 @@
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
       <div class="nav__item"><a class="nav__link" href="#cv">Work and education</a></div>
-      <div class="nav__item"><a class="nav__link" href="#contact">Profiles</a></div>
+      <div class="nav__item"><a class="nav__link" href="#profiles">Profiles</a></div>
     </nav>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
     <div class="nav__actions">
@@ -196,25 +203,40 @@
           <h3 class="cv-sub">Work history</h3>
           <ul class="rows">
             <li><span class="rows__name">Programmer, AI for Sustainability<small>ISTePS institute, SUPSI. LLM agents for EPDs, RAG for LCA.</small></span><span class="rows__value">2023 to now</span></li>
-            <li><span class="rows__name"><a href="https://doi.org/10.1007/978-3-032-39395-1_23">Do Multi-agent Systems Make Better Software?</a><small>Co-author. Lecture Notes in Computer Science, Springer.</small></span><span class="rows__value">2026</span></li>
             <li><span class="rows__name">Data scientist, project for Hanzenet<small>Deventer, NL. Recognising appliances from energy use.</small></span><span class="rows__value">2022–2023</span></li>
             <li><span class="rows__name">Software engineer, practice year<small>eXgineering SA, Manno. Cassandra, Solr, Django, Docker.</small></span><span class="rows__value">2021–2022</span></li>
           </ul>
         </div>
         <div class="span-5 start-8">
-          <h3 class="cv-sub">Education at SUPSI and Saxion</h3>
+          <h3 class="cv-sub">Education history</h3>
           <ul class="rows">
             <li><span class="rows__name">MSc in Engineering, Data Science<small>SUPSI, Lugano. Thesis: “An Advisory Framework for Environmental Product Declarations”</small></span><span class="rows__value">2023–2026</span></li>
             <li><span class="rows__name">BSc in Computer Engineering<small>SUPSI, Lugano. Thesis: “Optimization algorithm to determine the best sustainable product”</small></span><span class="rows__value">2020–2023</span></li>
             <li><span class="rows__name">Exchange semester, Big Data Technologies<small>Saxion University of Applied Sciences, Deventer, NL.</small></span></li>
             <li><span class="rows__name">Scientific high-school diploma<small>Liceo G. Ferraris, Varese.</small></span><span class="rows__value">76/100</span></li>
           </ul>
-          <h3 class="cv-sub cv-sub--next">Italian and English levels</h3>
+          <p class="cv-sub cv-sub--next">Languages</p>
           <ul class="rows">
             <li><span class="rows__name">Italian</span><span class="rows__value">Native</span></li>
             <li><span class="rows__name">English</span><span class="rows__value">B2</span></li>
           </ul>
         </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="profiles" aria-labelledby="profiles-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="profiles-h">Papers, profiles and contact</h2></div>
+      <ul class="rows profiles-paper">
+        <li><span class="rows__name"><a href="https://doi.org/10.1007/978-3-032-39395-1_23">Do Multi-agent Systems Make Better Software?</a><small>Co-author. Lecture Notes in Computer Science, Springer.</small></span><span class="rows__value">2026</span></li>
+      </ul>
+      <div class="ic-grid ic-grid--mosaic ic-grid--cols-3">
+              <a class="ic-cell" href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/googlescholar.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">Google Scholar</div><div class="ic-cell__meta">Papers and citations</div></div></a>
+              <a class="ic-cell" href="https://www.researchgate.net/profile/Mattia-Bosetti"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/researchgate.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">ResearchGate</div><div class="ic-cell__meta">Papers and messages</div></div></a>
+              <a class="ic-cell" href="https://orcid.org/0009-0006-8725-4557"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/orcid.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">ORCID</div><div class="ic-cell__meta">0009-0006-8725-4557</div></div></a>
+              <a class="ic-cell" href="https://www.linkedin.com/in/mattia-bosetti-a93572223/"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/linkedin.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">LinkedIn</div><div class="ic-cell__meta">Work history</div></div></a>
+              <a class="ic-cell" href="https://github.com/bossforcoding"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-ink" src="assets/icons/github.svg" alt="" loading="eager" width="40" height="40"></span><div><div class="ic-cell__name">GitHub</div><div class="ic-cell__meta">Code</div></div></a>
+        <a class="ic-cell" href="mailto:mattia.bosetti.15@gmail.com"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-land" src="assets/icons/gmail.svg" alt="" loading="eager" width="40" height="32"></span><div><div class="ic-cell__name">Email</div><div class="ic-cell__meta">Write about a project</div></div></a>
       </div>
     </div>
   </section>
@@ -235,7 +257,7 @@
           <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
           <p class="footer__lede">Programmer and researcher at ISTePS, SUPSI, Lugano.</p>
         </div>
-        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#research">Research</a></li><li><a href="#cv">Work and education</a></li><li><a href="#top">Tools</a></li></ul></div>
+        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#research">Research</a></li><li><a href="#cv">Work and education</a></li><li><a href="#top">Tools</a></li><li><a href="#profiles">Profiles</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Papers</h3><ul><li><a href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ">Google Scholar</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">ResearchGate</a></li><li><a href="https://orcid.org/0009-0006-8725-4557">ORCID</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="https://www.linkedin.com/in/mattia-bosetti-a93572223/">LinkedIn</a></li><li><a href="https://github.com/bossforcoding">GitHub</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:mattia.bosetti.15@gmail.com">Email</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">Message on ResearchGate</a></li></ul></div>

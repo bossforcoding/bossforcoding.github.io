@@ -1,21 +1,30 @@
 {
- "start": "2026-12-01T06:58:13.567Z",
+ "start": "2026-12-01T07:33:56.885Z",
  "round": 3,
  "idle": 0,
  "errors": 0,
  "status": "open",
  "history": [
   {
-   "at": "2026-12-01T06:59:38.658Z",
+   "at": "2026-12-01T07:35:30.008Z",
    "mode": "manual",
    "status": "fail",
-   "fails": 2,
+   "fails": 7,
    "round": 1,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T07:01:09.668Z",
+   "at": "2026-12-01T07:35:32.429Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 7,
+   "round": 1,
+   "reused": true,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-01T07:37:34.487Z",
    "mode": "manual",
    "status": "fail",
    "fails": 1,
@@ -24,7 +33,7 @@
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T07:02:39.947Z",
+   "at": "2026-12-01T07:39:15.350Z",
    "mode": "manual",
    "status": "open",
    "fails": 1,
@@ -33,7 +42,7 @@
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T07:03:40.467Z",
+   "at": "2026-12-01T07:39:38.656Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
@@ -50,15 +59,15 @@
   "category": "AI programmer",
   "primary": "Email Mattia",
   "rounds": 3,
-  "start": "2026-12-01T06:58:13.567Z",
+  "start": "2026-12-01T07:33:56.885Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "665f4fc18e4079f2:5e32c73a",
+ "roundKey": "bec9956601dea562:5e32c73a",
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "fp": "665f4fc18e4079f2",
+ "fp": "bec9956601dea562",
  "page": "index.html",
  "found": {
   "fails": [
@@ -77,22 +86,6 @@
     ],
     "wheres": [
      "section#cv \"Work and education, 2020 to now\""
-    ]
-   },
-   {
-    "check": "copy-headings",
-    "where": "div.wrap > div.grid.grid--top > div.span-5.start-8 > h3.cv-sub:nth-of-type(1) \"Education at SUPSI and Saxion\"",
-    "msg": "\"Education at SUPSI and Saxion\" names no product, part, place or section (2 headings like it; at most one brand line per page) (and 1 more like it: \"Italian and English leve\")",
-    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
-    "widths": [
-     1440
-    ],
-    "from": "consistency",
-    "ids": [
-     "copy-headings"
-    ],
-    "wheres": [
-     "div.wrap > div.grid.grid--top > div.span-5.start-8 > h3.cv-sub:nth-of-type(1) \"Education at SUPSI and Saxion\""
     ]
    },
    {
@@ -126,6 +119,22 @@
     "wheres": [
      "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\""
     ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\"",
+    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\""
+    ]
    }
   ],
   "warns": [
@@ -151,20 +160,10 @@
     "from": "consistency"
    },
    {
-    "check": "links",
-    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Profiles\"",
-    "msg": "\"Profiles\" goes to #contact, in the footer",
-    "fix": "point every link at a real section, page or file",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "nav-labels",
-    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Profiles\"",
-    "msg": "\"Profiles\" opens a section headed \"Write about research or a project\"",
-    "fix": "name each nav link after the heading of the section it opens",
+    "check": "section-gaps",
+    "where": "section#profiles / footer#contact",
+    "msg": "311px between these sections, +32% against the median 235px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
     ],
@@ -201,9 +200,19 @@
     "from": "consistency"
    },
    {
+    "check": "cta",
+    "where": "section#cv \"Work and education, 2020 to now\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "section-gaps",
     "where": "main#top > section.hero.hero--statement / section#research",
-    "msg": "118px between these sections, -51% against the median 240px",
+    "msg": "118px between these sections, -43% against the median 206px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -212,8 +221,8 @@
    },
    {
     "check": "section-gaps",
-    "where": "section#cv / footer#contact",
-    "msg": "361px between these sections, +51% against the median 240px",
+    "where": "section#cv / section#profiles",
+    "msg": "303px between these sections, +47% against the median 206px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -223,25 +232,25 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 82,
+   "consistency": 89,
    "layout": 3
   }
  },
  "open": [
   {
-   "check": "copy-headings",
-   "where": "div.wrap > div.grid.grid--top > div.span-5.start-8 > h3.cv-sub:nth-of-type(1) \"Education at SUPSI and Saxion\"",
-   "msg": "\"Education at SUPSI and Saxion\" names no product, part, place or section (2 headings like it; at most one brand line per page) (and 1 more like it: \"Italian and English leve\")",
-   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "check": "scroll-reveal",
+   "where": "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\"",
+   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
    "widths": [
-    1440
+    390
    ],
    "from": "consistency",
    "ids": [
-    "copy-headings"
+    "scroll-reveal"
    ],
    "wheres": [
-    "div.wrap > div.grid.grid--top > div.span-5.start-8 > h3.cv-sub:nth-of-type(1) \"Education at SUPSI and Saxion\""
+    "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\""
    ]
   }
  ],
@@ -300,6 +309,6 @@
   }
  ],
  "warnCount": 9,
- "at": "2026-12-01T07:02:39.947Z",
+ "at": "2026-12-01T07:39:15.350Z",
  "openTold": true
 }
