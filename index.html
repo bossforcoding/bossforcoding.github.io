@@ -61,13 +61,10 @@
   --ly-scale: 0.98;
 }
 </style>
-<link rel="stylesheet" href="assets/diagrams/diagram.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
 <!-- page CSS: inside visuals and lists only -->
 <style>
-  #master .frame--split { --ratio: 0px; min-height: 520px; display: grid; place-items: center; padding: var(--s-6); }
-  #master .dg { width: 100%; }
   .hero__portrait { margin: 0; }
   .hero__portrait img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 30%; display: block; border-radius: var(--r-lg); }
   .hero__avatar { display: none; }
@@ -86,7 +83,6 @@
   .cv-thesis-head { font-size: var(--t-card); font-weight: 500; margin-top: var(--s-6) !important; }
   .cv-thesis-text > .cv-thesis-head:first-child { margin-top: 0 !important; }
   #master > .wrap > h2 { margin-bottom: var(--s-6); }
-  #master .frame--split { min-height: 220px !important; margin-top: var(--s-5); padding: var(--s-4); }
   @media (max-width: 1023px) { .cv-theses > .cv-thesis-text { grid-column: 1 / -1; } .cv-theses > .cv-thesis-text + .cv-thesis-text { margin-top: var(--s-7); } }
   .hero__tools .t-label { margin: 0 0 var(--s-4); color: var(--muted); }
   .hero--statement h1 { max-width: 24ch; }
@@ -127,15 +123,13 @@
   @media (min-width: 640px) { #skills .rows__name { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem; align-items: center; gap: var(--s-4); } #skills .rows__name .cv-stack { margin: 0; justify-content: flex-start; } }
   @media (max-width: 1279px) { .cv-entry { padding-block: var(--s-5); } .hero__tools img { height: 36px; } }
   #experience { --h: 2; }
-  @media (min-width: 640px) and (max-width: 819px) { #master { --h: 2; } #master .frame--split { min-height: 520px !important; } }
-  @media (max-width: 639px) { #experience, #master, #skills { --hm: 2; } #master .frame--split { min-height: 300px; padding: var(--s-4); } }
+  @media (max-width: 639px) { #experience, #master, #skills { --hm: 2; } }
   @media (max-width: 1023px) {
     .cv-entry__head { grid-column: 1 / -1; margin-bottom: var(--s-4); }
     .cv-entry__body { grid-column: 1 / -1; }
   }
   @media (min-width: 640px) and (max-width: 1023px) {
-    #master .frame--split { min-height: 340px; }
-    #profiles .ic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      #profiles .ic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero__top > .span-7 { grid-column: 1 / span 8; }
     .hero__top > .hero__side { grid-column: 9 / -1; }
     .hero__portrait img { aspect-ratio: 1; }
@@ -151,8 +145,7 @@
     #experience .cv-stack-row, #msc-degree .cv-entry__body, #bsc-degree .cv-entry__body { display: none; }
     #experience .cv-group { margin-top: var(--s-6); }
     #skills .rows > li { padding-block: var(--s-4); }
-    #master .frame--split { min-height: 180px !important; padding: var(--s-3) !important; }
-    #experience .cv-entry__body, #master .cv-thesis-text p, #master .cv-list { font-size: var(--t-small); }
+      #experience .cv-entry__body, #master .cv-thesis-text p, #master .cv-list { font-size: var(--t-small); }
     #experience .cv-entry { padding-block: var(--s-4); }
     #experience .cv-entry__head { margin-bottom: var(--s-2); }
     .cv-thesis-text > * + * { margin-top: var(--s-3); }
@@ -325,9 +318,6 @@
             <li>A review of optimisation algorithms in the literature, then a comparison to pick the best one for the problem.</li>
             <li>Deployed with a GitOps approach for continuous deployment in the cluster.</li>
           </ul>
-          <div class="frame frame--split">
-            <div class="dg" data-dg-still data-diagram='{"layout":"fanin","alt":"EPD files, a local LLM and a vector index feed an agent pipeline whose data drives an LCA advisor.","ground":"none","motion":{"pulse":"none"},"sources":[{"label":"EPD files","icon":"pdf","sub":"PDF"},{"label":"Ollama","icon":"ollama","sub":"Local LLM"},{"label":"Vector index","icon":"ui:database","sub":"RAG"}],"target":{"label":"Agent pipeline","icon":"ui:bot"},"then":{"label":"LCA advisor","icon":"ui:leaf","meta":"answers"}}'></div>
-          </div>
         </article>
       </div>
     </div>
@@ -361,21 +351,14 @@
               <a class="ic-cell" href="https://orcid.org/0009-0006-8725-4557"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/orcid.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">ORCID</div><div class="ic-cell__meta">0009-0006-8725-4557</div></div></a>
               <a class="ic-cell" href="https://www.linkedin.com/in/mattia-bosetti-a93572223/"><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/linkedin.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">LinkedIn</div><div class="ic-cell__meta">Work history</div></div></a>
               <a class="ic-cell" href="https://github.com/bossforcoding"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-ink" src="assets/icons/github.svg" alt="" loading="lazy" width="40" height="40"></span><div><div class="ic-cell__name">GitHub</div><div class="ic-cell__meta">Code</div></div></a>
-        <a class="ic-cell" href="mailto:mattia.bosetti.15@gmail.com"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-land" src="assets/icons/gmail.svg" alt="" loading="lazy" width="40" height="32"></span><div><div class="ic-cell__name">Email</div><div class="ic-cell__meta">Write about a project</div></div></a>
+        <a class="ic-cell" href="mailto:mattia.bosetti.15@gmail.com"><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-land" src="assets/icons/gmail.svg" alt="" loading="lazy" width="40" height="32"></span><div><div class="ic-cell__name">Email</div><div class="ic-cell__meta">Send a message</div></div></a>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+<footer class="footer footer--dark ground-inverse" id="contact" aria-label="Contact and links">
   <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head">
-        <h2 id="close-h">Write about research or a project</h2>
-        <p>LLM agents, RAG or AI for sustainability.</p>
-      </div>
-      <a class="btn btn--primary btn--xl btn--wide" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-    </div>
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
@@ -401,6 +384,5 @@
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
-<script type="module" src="assets/diagrams/mount.js"></script>
 </body>
 </html>
