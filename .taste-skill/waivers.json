@@ -1,8 +1,13 @@
 [
   {
     "check": "container-edges",
-    "target": "div.hero__tools > ul > li",
+    "target": "div.hero__tools > ul > li:nth-of-type(1) > span",
     "reason": "each tool name follows its own real icon inline in a chip row; the row itself starts on the container's left"
+  },
+  {
+    "check": "container-edges",
+    "target": "div.hero__tools > ul > li:nth-of-type(5) > span",
+    "reason": "each tool name follows its own real icon inline in a four-column chip grid; every chip starts on a page column line"
   },
   {
     "check": "no-visual",

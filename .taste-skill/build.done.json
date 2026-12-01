@@ -3,9 +3,9 @@
  "url": null,
  "root": null,
  "kind": "service",
- "category": "AI programmer",
+ "category": "AI/LLM engineer",
  "primary": "Email Mattia",
  "rounds": 3,
- "start": "2026-12-01T12:03:22.565Z",
+ "start": "2026-12-01T12:47:12.026Z",
  "by": "gate.mjs --start"
 }

@@ -1,12 +1,12 @@
 {
- "start": "2026-12-01T12:03:22.565Z",
- "round": 3,
+ "start": "2026-12-01T12:47:12.026Z",
+ "round": 1,
  "idle": 0,
  "errors": 0,
- "status": "open",
+ "status": "pass",
  "history": [
   {
-   "at": "2026-12-01T12:05:17.439Z",
+   "at": "2026-12-01T12:49:07.816Z",
    "mode": "manual",
    "status": "fail",
    "fails": 3,
@@ -15,41 +15,16 @@
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T12:07:18.471Z",
+   "at": "2026-12-01T12:51:12.857Z",
    "mode": "manual",
-   "status": "fail",
-   "fails": 1,
-   "round": 2,
+   "status": "pass",
+   "fails": 0,
+   "round": 1,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T12:09:22.528Z",
-   "mode": "manual",
-   "status": "open",
-   "fails": 1,
-   "round": 3,
-   "reused": false,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-01T12:09:58.025Z",
-   "mode": "hook",
-   "host": "claude",
-   "decision": "allow",
-   "reason": "no build is active here",
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-01T12:12:02.282Z",
-   "mode": "hook",
-   "host": "claude",
-   "decision": "allow",
-   "reason": "no build is active here",
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-01T12:21:08.323Z",
+   "at": "2026-12-01T12:51:19.367Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
@@ -63,18 +38,18 @@
   "url": null,
   "root": null,
   "kind": "service",
-  "category": "AI programmer",
+  "category": "AI/LLM engineer",
   "primary": "Email Mattia",
   "rounds": 3,
-  "start": "2026-12-01T12:03:22.565Z",
+  "start": "2026-12-01T12:47:12.026Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "12d3a665f0620ac0:791ae7ee",
+ "roundKey": "50767118c1760da2:791ae7ee",
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "fp": "12d3a665f0620ac0",
+ "fp": "379d5fb234af67bb",
  "page": "index.html",
  "found": {
   "fails": [
@@ -97,7 +72,7 @@
    },
    {
     "check": "no-visual",
-    "where": "section#skills \"Programmer skills and languages\"",
+    "where": "section#skills \"Engineering skills and languages\"",
     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
     "widths": [
@@ -109,7 +84,7 @@
      "no-visual"
     ],
     "wheres": [
-     "section#skills \"Programmer skills and languages\""
+     "section#skills \"Engineering skills and languages\""
     ]
    },
    {
@@ -130,25 +105,25 @@
     ]
    },
    {
-    "check": "off-grid",
-    "where": "div.hero__tools > ul > li:nth-of-type(4) > span \"React\"",
-    "msg": "left edge at 519px, 4px off a common edge of its section at 515px (4 elements, like dd)",
-    "fix": "move it onto the page margin, or the column edge its section uses",
+    "check": "container-edges",
+    "where": "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\"",
+    "msg": "1 text block starts on a left line at x 153, 73px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
     "widths": [
      1440
     ],
     "from": "consistency",
     "ids": [
-     "off-grid"
+     "container-edges"
     ],
     "wheres": [
-     "div.hero__tools > ul > li:nth-of-type(4) > span \"React\""
+     "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\""
     ]
    },
    {
     "check": "container-edges",
     "where": "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\"",
-    "msg": "1 text block starts on a left line at x 116, 36px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+    "msg": "1 text block starts on a left line at x 136, 56px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
     "fix": "start the text on the container's left, or on the one split line every split shares",
     "widths": [
      1440
@@ -164,10 +139,10 @@
   ],
   "warns": [
    {
-    "check": "copy-headline",
-    "where": "h1#hero-h \"AI programmer for LCA and EPD data at SU\"",
-    "msg": "the h1 has 9 words (2 to 8 read at a glance)",
-    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "check": "copy-headings",
+    "where": "article#liceo > div.cv-entry__head > h3 \"Scientific high-school diploma, Varese\"",
+    "msg": "\"Scientific high-school diploma, Varese\" names no product, part, place or section (the one brand line a page may have)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
     "widths": [
      1440
     ],
@@ -227,7 +202,7 @@
    {
     "check": "nav-labels",
     "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo \"Mattia Bosetti\"",
-    "msg": "\"Mattia Bosetti\" opens a section headed \"AI programmer for LCA and EPD data at SUPSI\"",
+    "msg": "\"Mattia Bosetti\" opens a section headed \"AI/LLM engineer and full-stack developer\"",
     "fix": "name each nav link after the heading of the section it opens",
     "widths": [
      1440
@@ -296,7 +271,7 @@
    },
    {
     "check": "cta",
-    "where": "section#skills \"Programmer skills and languages\"",
+    "where": "section#skills \"Engineering skills and languages\"",
     "msg": "a section over 1.5 screens long with no link or button in it",
     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
     "widths": [
@@ -335,16 +310,6 @@
     "from": "consistency"
    },
    {
-    "check": "orphan",
-    "where": "div.span-7 > dl.hero-cv > div:nth-of-type(2) > dd \"MSc Data Science, SUPSI, 2026 BSc Comput\"",
-    "msg": "its last line holds only \"2023\"",
-    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "photo-weight",
     "where": "div.wrap > div.grid.grid--top > figure.cv-photo.span-5 > img \"photo-f127932941.jpg\"",
     "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: photo-f127932941.jpg is 1280px (336 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
@@ -361,24 +326,7 @@
    "layout": 3
   }
  },
- "open": [
-  {
-   "check": "off-grid",
-   "where": "div.hero__tools > ul > li:nth-of-type(4) > span \"React\"",
-   "msg": "left edge at 519px, 4px off a common edge of its section at 515px (4 elements, like dd)",
-   "fix": "move it onto the page margin, or the column edge its section uses",
-   "widths": [
-    1440
-   ],
-   "from": "consistency",
-   "ids": [
-    "off-grid"
-   ],
-   "wheres": [
-    "div.hero__tools > ul > li:nth-of-type(4) > span \"React\""
-   ]
-  }
- ],
+ "open": [],
  "waived": [
   {
    "check": "no-visual",
@@ -400,7 +348,7 @@
   },
   {
    "check": "no-visual",
-   "where": "section#skills \"Programmer skills and languages\"",
+   "where": "section#skills \"Engineering skills and languages\"",
    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
    "widths": [
@@ -412,7 +360,7 @@
     "no-visual"
    ],
    "wheres": [
-    "section#skills \"Programmer skills and languages\""
+    "section#skills \"Engineering skills and languages\""
    ],
    "reason": "a CV's skills table; each row carries the real icons of its tools, which is the section's picture"
   },
@@ -436,8 +384,25 @@
   },
   {
    "check": "container-edges",
+   "where": "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\"",
+   "msg": "1 text block starts on a left line at x 153, 73px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.hero__tools > ul > li:nth-of-type(5) > span \"Docker and Kubernetes\""
+   ],
+   "reason": "each tool name follows its own real icon inline in a four-column chip grid; every chip starts on a page column line"
+  },
+  {
+   "check": "container-edges",
    "where": "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\"",
-   "msg": "1 text block starts on a left line at x 116, 36px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+   "msg": "1 text block starts on a left line at x 136, 56px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
    "fix": "start the text on the container's left, or on the one split line every split shares",
    "widths": [
     1440
@@ -452,7 +417,6 @@
    "reason": "each tool name follows its own real icon inline in a chip row; the row itself starts on the container's left"
   }
  ],
- "warnCount": 19,
- "at": "2026-12-01T12:09:22.528Z",
- "openTold": true
+ "warnCount": 18,
+ "at": "2026-12-01T12:51:12.857Z"
 }
