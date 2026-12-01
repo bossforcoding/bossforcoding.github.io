@@ -1,12 +1,12 @@
 {
- "start": "2026-12-01T09:34:42.614Z",
+ "start": "2026-12-01T10:07:12.353Z",
  "round": 0,
  "idle": 0,
  "errors": 0,
  "status": "pass",
  "history": [
   {
-   "at": "2026-12-01T09:36:16.528Z",
+   "at": "2026-12-01T10:09:06.195Z",
    "mode": "manual",
    "status": "pass",
    "fails": 0,
@@ -15,7 +15,7 @@
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T09:36:25.676Z",
+   "at": "2026-12-01T10:09:13.301Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
@@ -32,17 +32,17 @@
   "category": "AI programmer",
   "primary": "Email Mattia",
   "rounds": 3,
-  "start": "2026-12-01T09:34:42.614Z",
+  "start": "2026-12-01T10:07:12.353Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "fp": "bfc503a4b9f29b71",
+ "fp": "4154b6b79adf3cb5",
  "page": "index.html",
  "found": {
   "fails": [
    {
     "check": "no-visual",
-    "where": "section#cv \"Work and education, 2020 to now\"",
+    "where": "section#experience \"Work history in detail\"",
     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
     "widths": [
@@ -54,7 +54,24 @@
      "no-visual"
     ],
     "wheres": [
-     "section#cv \"Work and education, 2020 to now\""
+     "section#experience \"Work history in detail\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#skills \"Programmer skills and languages\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#skills \"Programmer skills and languages\""
     ]
    },
    {
@@ -72,52 +89,9 @@
     "wheres": [
      "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\""
     ]
-   },
-   {
-    "check": "scroll-reveal",
-    "where": "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\"",
-    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on div.dg-node.dg-node--core",
-    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-    "widths": [
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "scroll-reveal"
-    ],
-    "wheres": [
-     "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\""
-    ]
-   },
-   {
-    "check": "scroll-reveal",
-    "where": "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\"",
-    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-    "widths": [
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "scroll-reveal"
-    ],
-    "wheres": [
-     "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\""
-    ]
    }
   ],
   "warns": [
-   {
-    "check": "scroll-reveal",
-    "where": "section#statement > div.wrap > p.mo-wh__text \"Python and Java back ends with FastAPI a\"",
-    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
-    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency"
-   },
    {
     "check": "copy-headline",
     "where": "h1#hero-h \"AI programmer for LCA and EPD data at SU\"",
@@ -130,9 +104,50 @@
    },
    {
     "check": "section-gaps",
-    "where": "section#profiles / footer#contact",
-    "msg": "311px between these sections, +32% against the median 235px of gaps at a change of ground",
+    "where": "section#experience / section#master",
+    "msg": "213px between these sections, -32% against the median 311px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#education / section#skills",
+    "msg": "191px between these sections, -39% against the median 311px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#master / section#education",
+    "msg": "uneven space at the edge of a band: 254px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Theses\"",
+    "msg": "\"Theses\" opens a section headed \"Master’s thesis on EPD data for LCA\"",
+    "fix": "name each nav link after the heading of the section it opens",
     "widths": [
      1440
     ],
@@ -151,7 +166,7 @@
    {
     "check": "nav-current",
     "where": "header.nav.nav--split",
-    "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
     "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
     "widths": [
      1440
@@ -169,10 +184,100 @@
     "from": "consistency"
    },
    {
+    "check": "no-visual",
+    "where": "section#master \"Master’s thesis on EPD data for LCA\"",
+    "msg": "pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#education \"Bachelor’s thesis and education history\"",
+    "msg": "pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#experience \"Work history in detail\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#master \"Master’s thesis on EPD data for LCA\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#education \"Bachelor’s thesis and education history\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#skills \"Programmer skills and languages\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "section-gaps",
-    "where": "main#top > section.hero.hero--statement / section#research",
-    "msg": "118px between these sections, -43% against the median 206px",
+    "where": "section#profiles / footer#contact",
+    "msg": "206px between these sections, -51% against the median 422px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#skills / section#profiles",
+    "msg": "uneven space at the edge of a band: 328px outside its edge, 94px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "section#master > div.wrap > div.grid.grid--top > div.frame.frame--split \"Master’s thesis on EPD data for LCA Mast\"",
+    "msg": "stacked at this width, the visual starts 15px under the text and buttons above it (\"Master’s thesis on EPD data fo\"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-weight",
+    "where": "div.wrap > div.grid.grid--top > figure.cv-photo.span-5 > img \"photo-f127932941.jpg\"",
+    "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: photo-f127932941.jpg is 1280px (336 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
+    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
     "widths": [
      390
     ],
@@ -181,7 +286,7 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 91,
+   "consistency": 111,
    "layout": 3
   }
  },
@@ -189,7 +294,7 @@
  "waived": [
   {
    "check": "no-visual",
-   "where": "section#cv \"Work and education, 2020 to now\"",
+   "where": "section#experience \"Work history in detail\"",
    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
    "widths": [
@@ -201,9 +306,27 @@
     "no-visual"
    ],
    "wheres": [
-    "section#cv \"Work and education, 2020 to now\""
+    "section#experience \"Work history in detail\""
    ],
-   "reason": "a CV's work and education list is a specs-style table; the portrait now leads the hero, and no free photograph of the SUPSI DTI campus exists"
+   "reason": "a CV's work list; each job carries the real icons of the tools it used, and no true photograph of these workplaces exists under a free licence"
+  },
+  {
+   "check": "no-visual",
+   "where": "section#skills \"Programmer skills and languages\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#skills \"Programmer skills and languages\""
+   ],
+   "reason": "a CV's skills table; each row carries the real icons of its tools, which is the section's picture"
   },
   {
    "check": "container-edges",
@@ -221,42 +344,8 @@
     "div.hero__tools > ul > li:nth-of-type(1) > span \"Python\""
    ],
    "reason": "each tool name follows its own real icon inline in a chip row; the row itself starts on the container's left"
-  },
-  {
-   "check": "scroll-reveal",
-   "where": "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\"",
-   "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on div.dg-node.dg-node--core",
-   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "scroll-reveal"
-   ],
-   "wheres": [
-    "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\""
-   ],
-   "reason": "the kit's diagram.js lights its core node when on screen; the diagram is held still (pulse none, data-dg-still) and no page script adds motion"
-  },
-  {
-   "check": "scroll-reveal",
-   "where": "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\"",
-   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "scroll-reveal"
-   ],
-   "wheres": [
-    "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\""
-   ],
-   "reason": "the kit's system.js actionbar() observes this mailto link as a twin of the phone bar's Email button to hide the bar; no reveal animation is on the link itself"
   }
  ],
- "warnCount": 7,
- "at": "2026-12-01T09:36:16.528Z"
+ "warnCount": 19,
+ "at": "2026-12-01T10:09:06.195Z"
 }

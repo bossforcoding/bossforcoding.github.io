@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mattia Bosetti: AI programmer for sustainability, LCA and EPD data at SUPSI</title>
-<meta name="description" content="CV of Mattia Bosetti: LLM agents and RAG systems for environmental product declarations and LCA at the ISTePS institute, SUPSI. Work, education, tools and profiles.">
+<meta name="description" content="CV of Mattia Bosetti: LLM agents and RAG for EPDs and LCA at the ISTePS institute, SUPSI. Earlier work in Manno and Deventer, school in Varese; theses, skills and profiles.">
 <meta name="author" content="Mattia Bosetti">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Mattia Bosetti: AI programmer for sustainability">
@@ -69,8 +69,8 @@
 <link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
 <!-- page CSS: inside visuals and lists only -->
 <style>
-  #research .frame--split { --ratio: 0px; min-height: 520px; display: grid; place-items: center; padding: var(--s-6); }
-  #research .dg { width: 100%; }
+  #master .frame--split { --ratio: 0px; min-height: 520px; display: grid; place-items: center; padding: var(--s-6); }
+  #master .dg { width: 100%; }
   .hero__portrait { margin: 0; display: flex; justify-content: flex-end; align-items: flex-start; }
   .hero__portrait img { width: 100%; max-width: 400px; height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: var(--r-lg); }
   .hero__avatar { display: none; }
@@ -79,23 +79,54 @@
   .hero__tools ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-6); }
   .hero__tools li { display: flex; align-items: center; gap: var(--s-2); font-weight: 500; font-size: var(--t-small); }
   .hero__tools img { height: 28px; width: auto; max-width: 56px; }
-  #cv .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
-  #cv .rows > li { padding-block: var(--s-4); }
-  #cv .rows > li:first-child { padding-top: 0; }
-  :is(#profiles, #cv) .rows__name a { color: inherit; }
-  #cv .cv-more { margin-top: var(--s-5); }
   #profiles .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
   #profiles .profiles-paper { margin-bottom: var(--s-7); }
   #profiles .profiles-paper > li { border: 0; padding-bottom: 0; }
   @media (min-width: 640px) { #profiles .ic-cell { padding: var(--s-7) var(--s-6); } }
-  #cv .cv-sub { font-size: var(--t-card); font-weight: 500; margin: 0 0 var(--s-4); }
-  #cv .cv-sub--next { margin-top: var(--s-6); }
+  #profiles .rows__name a { color: inherit; }
+  .cv-entry { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); padding-block: var(--s-6); border-top: 1px solid var(--line); scroll-margin-top: 96px; }
+  .cv-entry:first-of-type { border-top: 0; padding-top: 0; }
+  .cv-entry__head { grid-column: 1 / span 6; }
+  .cv-entry__head h3 { font-size: var(--t-card); font-weight: 500; margin: 0 0 var(--s-2); }
+  .cv-entry__meta { color: var(--muted); font-size: var(--t-small); margin: 0; }
+  .cv-entry__body { grid-column: 8 / -1; }
+  .cv-entry__body p { margin: 0; max-width: 60ch; }
+  .cv-entry--stack { display: block; }
+  .cv-entry--stack .cv-entry__body { margin-top: var(--s-4); }
+  .cv-stack-row { margin: var(--s-4) 0 0; }
+  .cv-stack { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); }
+  .cv-stack img { height: 28px; width: auto; max-width: 64px; }
+  .ground-inverse .cv-stack img { box-sizing: content-box; height: 24px; max-width: 56px; padding: 6px; background: #f3f6f8; border-radius: var(--r-sm, 8px); }
+  .cv-list { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--s-2); }
+  .cv-thesis { font-weight: 500; }
+  .cv-thesis-meta { font-weight: 500; }
+  .cv-entry__body > * + * { margin-top: var(--s-3); }
+  .cv-thesis-text > * + * { margin-top: var(--s-4); }
+  .cv-thesis-text h2 { margin-bottom: var(--s-5); }
+  #master, #experience, #education { scroll-margin-top: 0; }
+  #education .span-7 > h2 { margin-bottom: var(--s-5); }
+  #education .cv-photo { margin: 0; position: relative; align-self: stretch; min-height: 420px; }
+  #education .cv-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: var(--r-lg); display: block; }
+  #skills .rows > li { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gutter); align-items: baseline; }
+  #skills .cv-stack { margin-top: var(--s-2); }
+  #skills .cv-stack img { height: 22px; }
+  #skills .rows > li { padding-block: var(--s-3); }
+  @media (min-width: 640px) { #skills .rows__name { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem; align-items: center; gap: var(--s-4); } #skills .rows__name .cv-stack { margin: 0; justify-content: flex-start; } }
+  #education .cv-entry { padding-block: var(--s-4); }
+  #education .cv-entry:first-of-type { padding-top: 0; }
+  @media (max-width: 1279px) { .cv-entry { padding-block: var(--s-5); } }
+  @media (min-width: 640px) and (max-width: 1023px) { #education { --h: 2; } }
+  @media (max-width: 639px) { #experience, #master, #education, #skills { --hm: 2; } #master .frame--split { min-height: 300px; padding: var(--s-4); } }
+  @media (max-width: 1023px) {
+    .cv-entry__head { grid-column: 1 / -1; margin-bottom: var(--s-4); }
+    .cv-entry__body { grid-column: 1 / -1; }
+    #education .cv-photo { min-height: 0; margin-top: var(--s-6); }
+    #education .cv-photo img { position: static; aspect-ratio: 4 / 3; height: auto; }
+  }
   @media (min-width: 640px) and (max-width: 1023px) {
-    #research .frame--split { min-height: 340px; }
+    #master .frame--split { min-height: 340px; }
     #profiles .ic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero__portrait img { max-width: 300px; }
-    #cv .grid > .span-6 { grid-column: 1 / span 7; }
-    #cv .grid > .span-5 { grid-column: 8 / -1; }
   }
   @media (max-width: 639px) {
     .hero__portrait { display: none; }
@@ -105,17 +136,16 @@
     .hero__tools ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--s-2); justify-items: center; }
     .hero__tools li { min-width: 0; }
     .hero__tools img { height: auto; max-height: 26px; max-width: 100%; }
-    #cv .rows > li { padding-block: var(--s-5); grid-template-columns: minmax(0, 1fr); }
-    #cv .rows__value { grid-column: 1; grid-row: auto; order: -1; text-align: left; max-width: none; font-size: var(--t-small); color: var(--muted); }
-    #cv .span-5 { margin-top: var(--s-8); }
     .closing__links .footer__col--page, .closing__links .grid > .span-4 { display: none; }
+    #skills .rows > li { grid-template-columns: minmax(0, 1fr); gap: var(--s-2); }
+    #skills .rows > li > .cv-skill { grid-column: 1; grid-row: auto; }
   }
 </style>
 </head>
 <body>
 <!-- type: service (a person's CV: a researcher people hire or work with)
      deal: hero statement (photo and film dealt first, re-dealt: the one photograph is a 400px portrait),
-     nav nav-split (no panel: no photographs), close close-type, footer footer-dark, rhythm dark-band (#cv),
+     nav nav-split (no panel: no photographs), close close-type, footer footer-dark, rhythm dark-band (#experience, #education),
      buttons block, mark arc, palette swap-pastels, type schibsted, grounds none (kind other)
      moments: word-highlight in #statement (picture-develops dealt first, re-dealt: no photograph large enough) -->
 
@@ -123,11 +153,11 @@
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
     <nav class="nav__links" aria-label="Main">
-      <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
-      <div class="nav__item"><a class="nav__link" href="#cv">Work and education</a></div>
+      <div class="nav__item"><a class="nav__link" href="#experience">Work</a></div>
+      <div class="nav__item"><a class="nav__link" href="#master">Theses</a></div>
+      <div class="nav__item"><a class="nav__link" href="#skills">Skills</a></div>
       <div class="nav__item"><a class="nav__link" href="#profiles">Profiles</a></div>
-      <div class="nav__item"><a class="nav__link" href="cv.html">Full CV</a></div>
-    </nav>
+          </nav>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
     <div class="nav__actions">
       <a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia</a>
@@ -146,7 +176,7 @@
           <img class="hero__avatar" src="foto.jpg" alt="" width="96" height="96" fetchpriority="high">
           <h1 id="hero-h">AI programmer for LCA and EPD data at SUPSI</h1>
           <p class="hero__lead">Computer engineer with a Master’s in Data Science. At the ISTePS institute I build LLM agents and RAG systems that turn environmental product declarations into data for LCA.</p>
-          <div class="btn-row"><a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#cv">See work and education</a></div>
+          <div class="btn-row"><a class="btn btn--primary" href="mailto:mattia.bosetti.15@gmail.com">Email Mattia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#experience">See work history</a></div>
         </div>
         <figure class="hero__portrait span-5 start-8">
           <img src="foto.jpg" alt="Portrait of Mattia Bosetti" width="400" height="400" fetchpriority="high" data-source="client" data-subject="portrait of Mattia Bosetti">
@@ -168,19 +198,69 @@
     </div></div>
   </section>
 
-  <section class="section" id="research" style="--hm: 2" aria-labelledby="research-h">
+  <section class="section statement" id="statement" data-moment="word-highlight" aria-label="Software">
+    <div class="wrap">
+      <p class="t-label">Software</p>
+      <p class="mo-wh__text">Python and Java back ends with FastAPI and Spring, React front ends, containers on Docker and Kubernetes: I build the whole system, from a research idea to <strong>working software</strong>.</p>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="experience" aria-labelledby="experience-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="experience-h">Work history in detail</h2></div>
+        <article class="cv-entry" id="isteps">
+          <div class="cv-entry__head">
+            <h3>Programmer, AI for Sustainability</h3>
+            <p class="cv-entry__meta">ISTePS institute, SUPSI, Switzerland<br>2023 to now</p>
+            <p class="cv-stack-row"><span class="cv-stack"><img class="ic" src="assets/icons/python.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/java.svg" alt="" loading="lazy" width="30" height="40"><img class="ic" src="assets/icons/spring.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/fastapi.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/react.svg" alt="" loading="lazy" width="40" height="36"><img class="ic" src="assets/icons/docker.svg" alt="" loading="lazy" width="40" height="29"><img class="ic" src="assets/icons/kubernetes.svg" alt="" loading="lazy" width="40" height="39"><img class="ic" src="assets/icons/ollama.svg" alt="" loading="lazy" width="30" height="40"></span></p>
+          </div>
+          <div class="cv-entry__body">
+            <ul class="cv-list">
+              <li>Design and build of LLM agent pipelines that extract data automatically from environmental product declarations (EPDs).</li>
+              <li>RAG systems for decision support in LCA analysis.</li>
+              <li>Back ends in Python and Java, with REST APIs in FastAPI and Spring, and front ends in React.</li>
+              <li>Containerised applications on Docker, orchestrated on Kubernetes clusters; LLMs run locally with Ollama and vLLM.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="cv-entry" id="hanzenet">
+          <div class="cv-entry__head">
+            <h3>Data scientist, academic project for Hanzenet</h3>
+            <p class="cv-entry__meta">Deventer, Netherlands<br>September 2022 to February 2023</p>
+            <p class="cv-stack-row"><span class="cv-stack"><img class="ic" src="assets/icons/python.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/scikitlearn.svg" alt="" loading="lazy" width="40" height="23"></span></p>
+          </div>
+          <div class="cv-entry__body">
+            <p>Time-series analysis of household appliances’ energy use: data cleaning and pre-processing, feature extraction, and machine-learning models trained to recognise the type of appliance automatically.</p>
+          </div>
+        </article>
+        <article class="cv-entry" id="exgineering">
+          <div class="cv-entry__head">
+            <h3>Software engineer at eXgineering SA, Manno</h3>
+            <p class="cv-entry__meta">Assisted practice year (APA), Switzerland<br>September 2021 to July 2022</p>
+            <p class="cv-stack-row"><span class="cv-stack"><img class="ic" src="assets/icons/cassandra.svg" alt="" loading="lazy" width="40" height="26"><img class="ic" src="assets/icons/solr.svg" alt="" loading="lazy" width="40" height="20"><img class="ic" src="assets/icons/django.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/docker.svg" alt="" loading="lazy" width="40" height="29"></span></p>
+          </div>
+          <div class="cv-entry__body">
+            <p>Design and build of a prototype company data platform: storage on Apache Cassandra (NoSQL), full-text search with Apache Solr, a web interface in Django, and the whole infrastructure in Docker containers.</p>
+          </div>
+        </article>
+    </div>
+  </section>
+
+  <section class="section" id="master" aria-labelledby="master-h">
     <div class="wrap">
       <div class="grid grid--top">
-        <div class="span-6 stack-5">
-          <h2 id="research-h">Research on AI agents for product declarations</h2>
-          <p class="t-lead">Environmental product declarations hold a product’s impact data in long PDF files. My agent pipelines read them and extract the figures, and RAG systems answer LCA questions from them.</p>
-          <ul class="rows">
-            <li><span class="rows__name">Agent pipelines that extract data from EPDs</span></li>
-            <li><span class="rows__name">RAG decision support for LCA analysis</span></li>
-            <li><span class="rows__name">Local LLMs served with Ollama and vLLM</span></li>
-            <li><span class="rows__name">RAG evaluation with RAGAS and DeepEval</span></li>
-          </ul>
-          <p><a class="link" href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ">See papers on Google Scholar</a></p>
+        <div class="span-7 cv-thesis-text" id="msc">
+          <h2 id="master-h">Master’s thesis on EPD data for LCA</h2>
+          <p class="cv-thesis-meta">Master of Science in Engineering, Data Science. SUPSI, Lugano, 2023 to 2026.</p>
+        <p class="cv-thesis">Thesis: “An Advisory Framework for Environmental Product Declarations”</p>
+        <p>EPDs are standardised by ISO 14025 and EN 15804, but most are still published as PDFs, each with its own template and tables. That keeps their verified data out of LCA and BIM work. The framework turns existing EPDs into structured inputs for modelling composite products.</p>
+        <ul class="cv-list">
+          <li>An extraction workflow of specialised AI agents, each held to a narrow output schema, turns EPD PDFs into structured, machine-readable data.</li>
+          <li>A RAG advisory system built on Product Category Rules and related standards finds and explains the rules behind each modelling decision.</li>
+          <li>Both run on self-hosted models inside an existing LCA platform, so unpublished declaration data stays in the organisation.</li>
+          <li>Tested on 30 real EPDs from four programme operators: vLLM with AWQ ran about twice as fast as Ollama, and 252 retrieval pipelines were compared with an LLM-as-judge protocol.</li>
+          <li>Domain knowledge comes from schemas, agent decomposition and PCR-aware retrieval, not fine-tuning, so a general open-weight model reads EPDs without task training.</li>
+        </ul>
         </div>
         <div class="frame frame--split span-5 start-8">
           <div class="dg" data-dg-still data-diagram='{"layout":"fanin","alt":"EPD files, a local LLM and a vector index feed an agent pipeline whose data drives an LCA advisor.","ground":"none","motion":{"pulse":"none"},"sources":[{"label":"EPD files","icon":"pdf","sub":"PDF"},{"label":"Ollama","icon":"ollama","sub":"Local LLM"},{"label":"Vector index","icon":"ui:database","sub":"RAG"}],"target":{"label":"Agent pipeline","icon":"ui:bot"},"then":{"label":"LCA advisor","icon":"ui:leaf","meta":"answers"}}'></div>
@@ -189,44 +269,63 @@
     </div>
   </section>
 
-  <section class="section statement" id="statement" data-moment="word-highlight" aria-label="Software">
+  <section class="section ground-inverse" id="education" aria-labelledby="education-h">
     <div class="wrap">
-      <p class="t-label">Software</p>
-      <p class="mo-wh__text">Python and Java back ends with FastAPI and Spring, React front ends, containers on Docker and Kubernetes: I build the whole system, from a research idea to <strong>working software</strong>.</p>
-    </div>
-  </section>
-
-  <section class="section ground-inverse" id="cv" style="--hm: 2" aria-labelledby="cv-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="cv-h">Work and education, 2020 to now</h2></div>
       <div class="grid grid--top">
-        <div class="span-6">
-          <h3 class="cv-sub">Work history</h3>
-          <ul class="rows">
-            <li><span class="rows__name"><a href="cv.html#isteps">Programmer, AI for Sustainability</a><small>ISTePS institute, SUPSI. LLM agents for EPDs, RAG for LCA.</small></span><span class="rows__value">2023 to now</span></li>
-            <li><span class="rows__name"><a href="cv.html#hanzenet">Data scientist, project for Hanzenet</a><small>Deventer, NL. Recognising appliances from energy use.</small></span><span class="rows__value">2022–2023</span></li>
-            <li><span class="rows__name"><a href="cv.html#exgineering">Software engineer, practice year</a><small>eXgineering SA, Manno. Cassandra, Solr, Django, Docker.</small></span><span class="rows__value">2021–2022</span></li>
-          </ul>
-          <p class="cv-more"><a class="link" href="cv.html">Read the full CV with projects and theses</a></p>
+        <div class="span-7">
+          <h2 id="education-h">Bachelor’s thesis and education history</h2>
+          <article class="cv-entry cv-entry--stack" id="bsc">
+            <div class="cv-entry__head">
+              <h3>Bachelor in Computer Engineering</h3>
+              <p class="cv-entry__meta">SUPSI, Lugano<br>2020 to 2023</p>
+            </div>
+            <div class="cv-entry__body">
+              <p class="cv-thesis">Thesis: “Optimization algorithm to determine the best sustainable product”</p>
+              <p>An algorithm that finds how a company can change its processes and products to be more sustainable: the product customisation scenario that best balances environmental impact, profit and the company’s own priorities.</p>
+              <ul class="cv-list">
+                <li>A service of GRETA (GREen Targets), a micro-services platform on Kubernetes that computes a product’s impacts across its life cycle and supply chain.</li>
+                <li>A review of optimisation algorithms in the literature, then a comparison to pick the best one for the problem.</li>
+                <li>Deployed with a GitOps approach for continuous deployment in the cluster.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="cv-entry cv-entry--stack" id="saxion">
+            <div class="cv-entry__head">
+              <h3>Exchange semester, Big Data Technologies</h3>
+              <p class="cv-entry__meta">Saxion University of Applied Sciences<br>Deventer, Netherlands</p>
+            </div>
+          </article>
+          <article class="cv-entry cv-entry--stack" id="liceo">
+            <div class="cv-entry__head">
+              <h3>Scientific high-school diploma, Varese</h3>
+              <p class="cv-entry__meta">Liceo G. Ferraris<br>Grade 76/100</p>
+            </div>
+          </article>
         </div>
-        <div class="span-5 start-8">
-          <h3 class="cv-sub">Education history</h3>
-          <ul class="rows">
-            <li><span class="rows__name"><a href="cv.html#master">MSc in Engineering, Data Science</a><small>SUPSI, Lugano. Thesis: “An Advisory Framework for Environmental Product Declarations”</small></span><span class="rows__value">2023–2026</span></li>
-            <li><span class="rows__name"><a href="cv.html#bsc">BSc in Computer Engineering</a><small>SUPSI, Lugano. Thesis: “Optimization algorithm to determine the best sustainable product”</small></span><span class="rows__value">2020–2023</span></li>
-            <li><span class="rows__name"><a href="cv.html#saxion">Exchange semester, Big Data Technologies</a><small>Saxion University of Applied Sciences, Deventer, NL.</small></span></li>
-            <li><span class="rows__name">Scientific high-school diploma<small>Liceo G. Ferraris, Varese.</small></span><span class="rows__value">76/100</span></li>
-          </ul>
-          <p class="cv-sub cv-sub--next">Languages</p>
-          <ul class="rows">
-            <li><span class="rows__name">Italian</span><span class="rows__value">Native</span></li>
-            <li><span class="rows__name">English</span><span class="rows__value">B2</span></li>
-          </ul>
-        </div>
+        <figure class="cv-photo span-5 start-8">
+          <img src="assets/img/photo-f127932941.jpg" width="1280" height="948" alt="The Saxion University of Applied Sciences building in Deventer, across the water" decoding="async" data-source="stand-in" data-subject="Saxion campus, Deventer">
+        </figure>
       </div>
     </div>
   </section>
-  <section class="section" id="profiles" aria-labelledby="profiles-h">
+
+  <section class="section" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="skills-h">Programmer skills and languages</h2></div>
+      <ul class="rows">
+          <li><span class="rows__name">AI and LLMs<span class="cv-stack"><img class="ic ic-ink" src="assets/icons/ollama.svg" alt="" loading="lazy" width="30" height="40"><img class="ic" src="assets/icons/python.svg" alt="" loading="lazy" width="40" height="40"></span></span><span class="cv-skill">AI agents and RAG pipelines with dedicated Python libraries; local LLMs with Ollama and vLLM; RAG evaluation with RAGAS and DeepEval.</span></li>
+          <li><span class="rows__name">Machine learning<span class="cv-stack"><img class="ic" src="assets/icons/scikitlearn.svg" alt="" loading="lazy" width="40" height="23"></span></span><span class="cv-skill">Python ML and data-science libraries such as scikit-learn, for pre-processing, classification and data analysis.</span></li>
+          <li><span class="rows__name">Programming<span class="cv-stack"><img class="ic" src="assets/icons/python.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/java.svg" alt="" loading="lazy" width="30" height="40"></span></span><span class="cv-skill">Python, Java and SQL.</span></li>
+          <li><span class="rows__name">APIs<span class="cv-stack"><img class="ic" src="assets/icons/fastapi.svg" alt="" loading="lazy" width="40" height="40"><img class="ic" src="assets/icons/spring.svg" alt="" loading="lazy" width="40" height="40"></span></span><span class="cv-skill">REST services with FastAPI and Spring.</span></li>
+          <li><span class="rows__name">Databases<span class="cv-stack"><img class="ic" src="assets/icons/neo4j.svg" alt="" loading="lazy" width="40" height="13"></span></span><span class="cv-skill">Relational, vector and document databases; the Neo4j graph database.</span></li>
+          <li><span class="rows__name">Front end<span class="cv-stack"><img class="ic" src="assets/icons/react.svg" alt="" loading="lazy" width="40" height="36"><img class="ic" src="assets/icons/html-5.svg" alt="" loading="lazy" width="28" height="40"></span></span><span class="cv-skill">React, HTML, CSS and JavaScript.</span></li>
+          <li><span class="rows__name">DevOps<span class="cv-stack"><img class="ic" src="assets/icons/docker.svg" alt="" loading="lazy" width="40" height="29"><img class="ic" src="assets/icons/kubernetes.svg" alt="" loading="lazy" width="40" height="39"><img class="ic" src="assets/icons/git.svg" alt="" loading="lazy" width="40" height="40"></span></span><span class="cv-skill">Containers on Docker, deploys on Kubernetes clusters, team work with Git on GitHub and GitLab.</span></li>
+          <li><span class="rows__name">Operating systems<span class="cv-stack"><img class="ic" src="assets/icons/linux-tux.svg" alt="" loading="lazy" width="34" height="40"><img class="ic" src="assets/icons/windows.svg" alt="" loading="lazy" width="40" height="40"></span></span><span class="cv-skill">Windows and Linux.</span></li>
+          <li><span class="rows__name">Languages</span><span class="cv-skill">Italian, native. English, B2.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="section ground-surface" id="profiles" aria-labelledby="profiles-h">
     <div class="wrap">
       <div class="section-head"><h2 id="profiles-h">Papers, profiles and contact</h2></div>
       <ul class="rows profiles-paper">
@@ -259,13 +358,14 @@
           <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
           <p class="footer__lede">Programmer and researcher at ISTePS, SUPSI, Lugano.</p>
         </div>
-        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#research">Research</a></li><li><a href="#cv">Work and education</a></li><li><a href="#top">Tools</a></li><li><a href="#profiles">Profiles</a></li><li><a href="cv.html">Full CV</a></li></ul></div>
+        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#experience">Work</a></li><li><a href="#master">Theses</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#profiles">Profiles</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Papers</h3><ul><li><a href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ">Google Scholar</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">ResearchGate</a></li><li><a href="https://orcid.org/0009-0006-8725-4557">ORCID</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="https://www.linkedin.com/in/mattia-bosetti-a93572223/">LinkedIn</a></li><li><a href="https://github.com/bossforcoding">GitHub</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:mattia.bosetti.15@gmail.com">Email</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">Message on ResearchGate</a></li></ul></div>
       </div>
       <div class="footer__legal">
         <span>&copy; 2026 Mattia Bosetti. Product names and logos are trademarks of their owners.</span>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
       </div>
     </div>
   </div>
