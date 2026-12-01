@@ -13,5 +13,10 @@
   "check": "container-edges",
   "target": "div.hero__tools > ul > li",
   "reason": "each tool name follows its own real icon inline in a chip row; the row itself starts on the container's left"
+ },
+ {
+  "check": "scroll-reveal",
+  "target": "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a",
+  "reason": "the kit's system.js actionbar() observes this mailto link as a twin of the phone bar's Email button to hide the bar; no reveal animation is on the link itself"
  }
 ]

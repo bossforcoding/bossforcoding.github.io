@@ -81,7 +81,8 @@
   #cv .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
   #cv .rows > li { padding-block: var(--s-4); }
   #cv .rows > li:first-child { padding-top: 0; }
-  #profiles .rows__name a { color: inherit; }
+  :is(#profiles, #cv) .rows__name a { color: inherit; }
+  #cv .cv-more { margin-top: var(--s-5); }
   #profiles .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
   #profiles .profiles-paper { margin-bottom: var(--s-7); }
   #profiles .profiles-paper > li { border: 0; padding-bottom: 0; }
@@ -124,6 +125,7 @@
       <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
       <div class="nav__item"><a class="nav__link" href="#cv">Work and education</a></div>
       <div class="nav__item"><a class="nav__link" href="#profiles">Profiles</a></div>
+      <div class="nav__item"><a class="nav__link" href="cv.html">Full CV</a></div>
     </nav>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
     <div class="nav__actions">
@@ -202,17 +204,18 @@
         <div class="span-6">
           <h3 class="cv-sub">Work history</h3>
           <ul class="rows">
-            <li><span class="rows__name">Programmer, AI for Sustainability<small>ISTePS institute, SUPSI. LLM agents for EPDs, RAG for LCA.</small></span><span class="rows__value">2023 to now</span></li>
-            <li><span class="rows__name">Data scientist, project for Hanzenet<small>Deventer, NL. Recognising appliances from energy use.</small></span><span class="rows__value">2022–2023</span></li>
-            <li><span class="rows__name">Software engineer, practice year<small>eXgineering SA, Manno. Cassandra, Solr, Django, Docker.</small></span><span class="rows__value">2021–2022</span></li>
+            <li><span class="rows__name"><a href="cv.html#isteps">Programmer, AI for Sustainability</a><small>ISTePS institute, SUPSI. LLM agents for EPDs, RAG for LCA.</small></span><span class="rows__value">2023 to now</span></li>
+            <li><span class="rows__name"><a href="cv.html#hanzenet">Data scientist, project for Hanzenet</a><small>Deventer, NL. Recognising appliances from energy use.</small></span><span class="rows__value">2022–2023</span></li>
+            <li><span class="rows__name"><a href="cv.html#exgineering">Software engineer, practice year</a><small>eXgineering SA, Manno. Cassandra, Solr, Django, Docker.</small></span><span class="rows__value">2021–2022</span></li>
           </ul>
+          <p class="cv-more"><a class="link" href="cv.html">Read the full CV with projects and theses</a></p>
         </div>
         <div class="span-5 start-8">
           <h3 class="cv-sub">Education history</h3>
           <ul class="rows">
-            <li><span class="rows__name">MSc in Engineering, Data Science<small>SUPSI, Lugano. Thesis: “An Advisory Framework for Environmental Product Declarations”</small></span><span class="rows__value">2023–2026</span></li>
-            <li><span class="rows__name">BSc in Computer Engineering<small>SUPSI, Lugano. Thesis: “Optimization algorithm to determine the best sustainable product”</small></span><span class="rows__value">2020–2023</span></li>
-            <li><span class="rows__name">Exchange semester, Big Data Technologies<small>Saxion University of Applied Sciences, Deventer, NL.</small></span></li>
+            <li><span class="rows__name"><a href="cv.html#master">MSc in Engineering, Data Science</a><small>SUPSI, Lugano. Thesis: “An Advisory Framework for Environmental Product Declarations”</small></span><span class="rows__value">2023–2026</span></li>
+            <li><span class="rows__name"><a href="cv.html#bsc">BSc in Computer Engineering</a><small>SUPSI, Lugano. Thesis: “Optimization algorithm to determine the best sustainable product”</small></span><span class="rows__value">2020–2023</span></li>
+            <li><span class="rows__name"><a href="cv.html#saxion">Exchange semester, Big Data Technologies</a><small>Saxion University of Applied Sciences, Deventer, NL.</small></span></li>
             <li><span class="rows__name">Scientific high-school diploma<small>Liceo G. Ferraris, Varese.</small></span><span class="rows__value">76/100</span></li>
           </ul>
           <p class="cv-sub cv-sub--next">Languages</p>
@@ -257,7 +260,7 @@
           <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Mattia Bosetti</a>
           <p class="footer__lede">Programmer and researcher at ISTePS, SUPSI, Lugano.</p>
         </div>
-        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#research">Research</a></li><li><a href="#cv">Work and education</a></li><li><a href="#top">Tools</a></li><li><a href="#profiles">Profiles</a></li></ul></div>
+        <div class="span-2 footer__col footer__col--page"><h3>Page</h3><ul><li><a href="#research">Research</a></li><li><a href="#cv">Work and education</a></li><li><a href="#top">Tools</a></li><li><a href="#profiles">Profiles</a></li><li><a href="cv.html">Full CV</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Papers</h3><ul><li><a href="https://scholar.google.com/citations?hl=en&amp;user=ZazukiIAAAAJ">Google Scholar</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">ResearchGate</a></li><li><a href="https://orcid.org/0009-0006-8725-4557">ORCID</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="https://www.linkedin.com/in/mattia-bosetti-a93572223/">LinkedIn</a></li><li><a href="https://github.com/bossforcoding">GitHub</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:mattia.bosetti.15@gmail.com">Email</a></li><li><a href="https://www.researchgate.net/profile/Mattia-Bosetti">Message on ResearchGate</a></li></ul></div>

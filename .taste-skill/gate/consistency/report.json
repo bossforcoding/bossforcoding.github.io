@@ -1,7 +1,7 @@
 {
  "page": "/home/boss/Projects/links-page/index.html",
  "url": "http://127.0.0.1:5200/index.html",
- "at": "2026-12-01T07:37:43.537Z",
+ "at": "2026-12-01T09:34:42.874Z",
  "out": "/home/boss/Projects/links-page/.taste-skill/gate/consistency",
  "widths": [
   {
@@ -128,7 +128,7 @@
      "text": "Email",
      "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
      "stop": 9,
-     "crop": "390-06-scroll-reveal.jpg",
+     "crop": "390-05-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
@@ -152,16 +152,6 @@
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
-     "check": "cta",
-     "sev": "WARN",
-     "sel": "section#cv",
-     "text": "Work and education, 2020 to now",
-     "msg": "a section over 1.5 screens long with no link or button in it",
-     "stop": 5,
-     "crop": "390-05-cta.jpg",
-     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
-    },
-    {
      "check": "section-gaps",
      "sev": "WARN",
      "sel": "main#top > section.hero.hero--statement / section#research",
@@ -169,16 +159,6 @@
      "stop": 1,
      "msg": "118px between these sections, -43% against the median 206px",
      "crop": "390-01-section-gaps.jpg",
-     "fix": "use one gap between sections (all within 25% of each other)"
-    },
-    {
-     "check": "section-gaps",
-     "sev": "WARN",
-     "sel": "section#cv / section#profiles",
-     "text": "",
-     "stop": 11,
-     "msg": "303px between these sections, +47% against the median 206px of gaps at a change of ground",
-     "crop": "390-07-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     }
    ],
@@ -220,7 +200,7 @@
  },
  "counts": {
   "FAIL": 5,
-  "WARN": 11
+  "WARN": 9
  },
  "checks": {
   "assets": "PASS",
@@ -268,7 +248,7 @@
   "button-shape": "PASS",
   "same-action": "PASS",
   "button-picture": "PASS",
-  "cta": "WARN",
+  "cta": "PASS",
   "pricing-tiers": "PASS",
   "copy-headline": "WARN",
   "copy-fact": "PASS",

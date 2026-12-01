@@ -1,48 +1,21 @@
 {
- "start": "2026-12-01T07:33:56.885Z",
- "round": 3,
+ "start": "2026-12-01T09:34:42.614Z",
+ "round": 0,
  "idle": 0,
  "errors": 0,
- "status": "open",
+ "status": "pass",
  "history": [
   {
-   "at": "2026-12-01T07:35:30.008Z",
+   "at": "2026-12-01T09:36:16.528Z",
    "mode": "manual",
-   "status": "fail",
-   "fails": 7,
-   "round": 1,
+   "status": "pass",
+   "fails": 0,
+   "round": 0,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T07:35:32.429Z",
-   "mode": "manual",
-   "status": "fail",
-   "fails": 7,
-   "round": 1,
-   "reused": true,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-01T07:37:34.487Z",
-   "mode": "manual",
-   "status": "fail",
-   "fails": 1,
-   "round": 2,
-   "reused": false,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-01T07:39:15.350Z",
-   "mode": "manual",
-   "status": "open",
-   "fails": 1,
-   "round": 3,
-   "reused": false,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-01T07:39:38.656Z",
+   "at": "2026-12-01T09:36:25.676Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
@@ -59,15 +32,11 @@
   "category": "AI programmer",
   "primary": "Email Mattia",
   "rounds": 3,
-  "start": "2026-12-01T07:33:56.885Z",
+  "start": "2026-12-01T09:34:42.614Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "bec9956601dea562:5e32c73a",
- "roundFree": false,
- "idleFree": false,
- "blockKey": null,
- "fp": "bec9956601dea562",
+ "fp": "bfc503a4b9f29b71",
  "page": "index.html",
  "found": {
   "fails": [
@@ -200,29 +169,9 @@
     "from": "consistency"
    },
    {
-    "check": "cta",
-    "where": "section#cv \"Work and education, 2020 to now\"",
-    "msg": "a section over 1.5 screens long with no link or button in it",
-    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "section-gaps",
     "where": "main#top > section.hero.hero--statement / section#research",
     "msg": "118px between these sections, -43% against the median 206px",
-    "fix": "use one gap between sections (all within 25% of each other)",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "section-gaps",
-    "where": "section#cv / section#profiles",
-    "msg": "303px between these sections, +47% against the median 206px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -232,28 +181,11 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 89,
+   "consistency": 91,
    "layout": 3
   }
  },
- "open": [
-  {
-   "check": "scroll-reveal",
-   "where": "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\"",
-   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "scroll-reveal"
-   ],
-   "wheres": [
-    "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\""
-   ]
-  }
- ],
+ "open": [],
  "waived": [
   {
    "check": "no-visual",
@@ -306,9 +238,25 @@
     "div.wrap > div.grid.grid--top > div.frame.frame--split > div.dg \"Agent pipeline LCA advisor\""
    ],
    "reason": "the kit's diagram.js lights its core node when on screen; the diagram is held still (pulse none, data-dg-still) and no page script adds motion"
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\"",
+   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.span-2.footer__col:nth-of-type(5) > ul > li:nth-of-type(1) > a \"Email\""
+   ],
+   "reason": "the kit's system.js actionbar() observes this mailto link as a twin of the phone bar's Email button to hide the bar; no reveal animation is on the link itself"
   }
  ],
- "warnCount": 9,
- "at": "2026-12-01T07:39:15.350Z",
- "openTold": true
+ "warnCount": 7,
+ "at": "2026-12-01T09:36:16.528Z"
 }
