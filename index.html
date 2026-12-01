@@ -64,9 +64,6 @@
 <link rel="stylesheet" href="assets/diagrams/diagram.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
 <!-- page CSS: inside visuals and lists only -->
 <style>
   #master .frame--split { --ratio: 0px; min-height: 520px; display: grid; place-items: center; padding: var(--s-6); }
@@ -81,11 +78,13 @@
   .hero-cv > div { border-top: 1px solid var(--line); padding-top: var(--s-3); }
   .hero-cv dt { font-size: var(--t-small); color: var(--muted); margin: 0 0 var(--s-1); }
   .hero-cv dd { margin: 0; font-weight: 500; font-size: var(--t-small); line-height: 1.45; }
-  .hero__tools { margin-top: var(--s-7); padding-top: var(--s-5); border-top: 1px solid var(--line); }
-  .hero__tools .t-label { margin: 0 0 var(--s-4); color: var(--muted); }
-  .hero__tools ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-6); }
-  .hero__tools li { display: flex; align-items: center; gap: var(--s-2); font-weight: 500; font-size: var(--t-small); }
-  .hero__tools img { height: 28px; width: auto; max-width: 56px; }
+  .hero__tools { margin-top: var(--s-6); padding-top: var(--s-5); border-top: 1px solid var(--line); }
+  .hero__stack-line { margin: 0 0 var(--s-5); max-width: 46ch; font-size: var(--t-lead, 1.25rem); line-height: 1.45; }
+  .hero__tools ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-4) var(--gutter); }
+  .hero__tools li { display: flex; align-items: center; gap: var(--s-3); font-weight: 500; font-size: var(--t-body); }
+  .hero__tools img { height: 44px; width: auto; max-width: 84px; }
+  @media (min-width: 640px) and (max-width: 1279px) { .hero__tools ul { grid-template-columns: repeat(8, minmax(0, 1fr)); } .hero__tools li { flex-direction: column; align-items: flex-start; gap: var(--s-2); font-size: var(--t-small); } .hero__tools img { max-width: 100%; } }
+  @media (min-width: 1024px) and (max-height: 860px) { .hero__tools ul { grid-template-columns: repeat(8, minmax(0, 1fr)); } .hero__tools li span { display: none; } .hero__tools { margin-top: var(--s-5); padding-top: var(--s-4); } .hero__stack-line { margin-bottom: var(--s-4); } .hero__tools img { height: 32px; } }
   #profiles .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: var(--s-1); }
   #profiles .profiles-paper { margin-bottom: var(--s-7); }
   #profiles .profiles-paper > li { border: 0; padding-bottom: 0; }
@@ -121,7 +120,7 @@
   @media (min-width: 640px) { #skills .rows__name { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem; align-items: center; gap: var(--s-4); } #skills .rows__name .cv-stack { margin: 0; justify-content: flex-start; } }
   #education .cv-entry { padding-block: var(--s-4); }
   #education .cv-entry:first-of-type { padding-top: 0; }
-  @media (max-width: 1279px) { .cv-entry { padding-block: var(--s-5); } }
+  @media (max-width: 1279px) { .cv-entry { padding-block: var(--s-5); } .hero__tools img { height: 36px; } .hero-cv { margin-top: var(--s-5); } }
   @media (min-width: 640px) and (max-width: 1023px) { #education { --h: 2; } }
   @media (max-width: 639px) { #experience, #master, #education, #skills { --hm: 2; } #master .frame--split { min-height: 300px; padding: var(--s-4); } }
   @media (max-width: 1023px) {
@@ -142,6 +141,7 @@
     .hero__avatar { display: block; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; margin-bottom: var(--s-4); }
     .hero-cv { margin-top: var(--s-5); row-gap: var(--s-3); }
     .hero__tools { margin-top: var(--s-5); }
+    .hero__stack-line { display: none; }
     .hero__tools li span { display: none; }
     .hero__tools ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--s-2); justify-items: center; }
     .hero__tools li { min-width: 0; }
@@ -157,7 +157,7 @@
      deal: hero statement (photo and film dealt first, re-dealt: the one photograph is a 400px portrait),
      nav nav-split (no panel: no photographs), close close-type, footer footer-dark, rhythm dark-band (#experience, #education),
      buttons block, mark arc, palette swap-pastels, type schibsted, grounds none (kind other)
-     moments: word-highlight in #statement (picture-develops dealt first, re-dealt: no photograph large enough) -->
+     moments: none (the Software line moved into the hero on the owner's request) -->
 
 <header class="nav nav--split">
   <div class="wrap nav__bar">
@@ -187,8 +187,8 @@
           <h1 id="hero-h">AI programmer for LCA and EPD data at SUPSI</h1>
           <p class="hero__lead">Computer engineer with a Master’s in Data Science. At the ISTePS institute I build LLM agents and RAG systems that turn environmental product declarations into data for LCA.</p>
           <dl class="hero-cv">
-            <div><dt>Now</dt><dd>Programmer, ISTePS institute, SUPSI</dd></div>
-            <div><dt>Education</dt><dd>MSc Data Science, SUPSI, 2026<br>BSc Computer Engineering, SUPSI, 2023</dd></div>
+            <div><dt>Education, SUPSI</dt><dd>MSc Data Science, 2026<br>BSc Computer Engineering, 2023</dd></div>
+            <div><dt>Now</dt><dd>Programmer, ISTePS, SUPSI</dd></div>
             <div><dt>Exchange</dt><dd>Saxion University, Deventer</dd></div>
             <div><dt>Languages</dt><dd>Italian, native<br>English, B2</dd></div>
           </dl>
@@ -198,7 +198,7 @@
         </figure>
       </div>
       <div class="hero__tools">
-        <p class="t-label">Tools I build with</p>
+        <p class="hero__stack-line">Python and Java back ends with FastAPI and Spring, React front ends, containers on Docker and Kubernetes: I build the whole system, from a research idea to working software.</p>
         <ul>
           <li><img class="ic" src="assets/icons/python.svg" alt="" width="40" height="40"><span>Python</span></li>
           <li><img class="ic ic-tall" src="assets/icons/java.svg" alt="" width="30" height="40"><span>Java and Spring</span></li>
@@ -211,13 +211,6 @@
         </ul>
       </div>
     </div></div>
-  </section>
-
-  <section class="section statement" id="statement" data-moment="word-highlight" aria-label="Software">
-    <div class="wrap">
-      <p class="t-label">Software</p>
-      <p class="mo-wh__text">Python and Java back ends with FastAPI and Spring, React front ends, containers on Docker and Kubernetes: I build the whole system, from a research idea to <strong>working software</strong>.</p>
-    </div>
   </section>
 
   <section class="section ground-inverse" id="experience" aria-labelledby="experience-h">
